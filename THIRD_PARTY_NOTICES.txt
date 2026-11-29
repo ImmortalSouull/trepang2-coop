@@ -1,0 +1,5 @@
+THIRD-PARTY NOTICES for Trepang2 Co-op
+============================================================
+
+RE-UE4SS (Unreal Engine scripting system) - https://github.com/UE4SS-RE/RE-UE4SS
+MIT License. Shipped unmodified (apart from its settings file); its own license text is in ue4ss/LICENSE.

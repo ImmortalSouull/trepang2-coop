@@ -1,4 +1,4 @@
-[color=#9a948e][i]Unofficial mod. Version 1.0.9: Horde and the whole story campaign are playable together, up to 4 players - every map, arena and side mission has been played in co-op. Showcase video with four players on the page.[/i][/color]
+[color=#9a948e][i]Unofficial mod. Version 1.0.10: Horde and the whole story campaign are playable together, up to 4 players - every map, arena and side mission has been played in co-op. Showcase video with four players on the page.[/i][/color]
 
 Trepang2 is a single-player game. This mod switches on Unreal Engine's own networking and adds everything the game is missing for up to 4 players: [b]Horde / Survival[/b] together and the [b]story campaign[/b] together.
 

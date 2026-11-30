@@ -1,0 +1,113 @@
+[color=#9a948e][i]Unofficial mod. Version 1.0.9: Horde and the whole story campaign are playable together, up to 4 players - every map, arena and side mission has been played in co-op. Showcase video with four players on the page.[/i][/color]
+
+Trepang2 is a single-player game. This mod switches on Unreal Engine's own networking and adds everything the game is missing for up to 4 players: [b]Horde / Survival[/b] together and the [b]story campaign[/b] together.
+
+[size=4][b][color=#c0473a]Campaign co-op[/color][/b][/size]
+[list]
+[*]Play the campaign as usual. In the safehouse or in a mission the host opens the co-op menu ([b]F4[/b]) and presses [b]HOST[/b] - the level reloads from the last checkpoint with the server on - and friends join.
+[*][b]The host leads the group[/b]: picking a mission at the safehouse map, the helicopter ride, the next level, loading a checkpoint, restarting - wherever the host goes, friends follow automatically.
+[*][b]Cutscenes for everyone[/b]: a cutscene waits until every player has come to where it starts ("WAITING FOR PLAYERS 1/2" at the top of the screen and a "GATHER HERE" marker), then plays for all players at the same moment. Partners are not written into the scene; afterwards everyone continues together.
+[*][b]Radio and dialogue[/b] lines with the speaker's portrait and subtitles are heard by all.
+[*][b]Story events are shared[/b]: objectives, doors, scripted triggers - a friend walking into a trigger sets it off for everyone. Doors the story locks or unlocks match on every machine.
+[*][b]Level pieces move for everyone[/b]: elevators (a partner riding one goes along), elevator doors, roll-up doors, laser gates and collapsing walls change on every machine.
+[*][b]Fell off the map?[/b] You're brought back to the host automatically.
+[*][b]Interactions are shared[/b]: terminals, buttons, levers, elevators and scripted scenes (like forcing the cultists' heavy doors) - whoever presses F, the story moves for everyone, and things the story switches on or off match for all players.
+[*][b]Objective markers[/b] the story shows ("find the Enforcer", distance through walls) appear for every player.
+[*][b]Side missions[/b] work the same way: start one, F4 - HOST, friends join.
+[*][b]Mission loadout[/b]: a friend joining a mission finds the host's mission weapon at their feet (hold F); the gas mask (KillGhosts) goes on and off for everyone together.
+[*]Enemy squads come from the host and are the same for everybody.
+[*][b]Boss health bars[/b] show for every player, not just the host.
+[*][b]Tougher enemies for more players[/b]: +50% health for every extra player (campaign and Horde). The host picks it in the F4 menu - ENEMY HEALTH: from +0% to +200% per extra player.
+[*]Checkpoints are saved by the host only - friends' own campaign saves are left alone. [b]Progress counts for friends too[/b]: missions finished, HVTs killed, weapon customizations and dual wield are added to every player's own unlocks. Crashed? Restart the game and join again - you're put back next to the host. When the level moves the host far away (the Backrooms, scene cuts), friends are brought along.
+[*][b]Down & revive[/b]: drop below 30% HP and you go down; a partner standing next to you revives you. While down you watch through your partner's eyes (left click switches to your own view). If everyone is down, the group goes back to the last checkpoint.
+[/list]
+
+[size=4][b][color=#c0473a]Horde co-op[/color][/b][/size]
+[list]
+[*]Host any Horde arena from the F4 menu (also custom community Horde maps: load the map, press HOST).
+[*]Enemies, waves and money run on the host; the Horde HUD (wave, enemies left, money, timer) for everyone.
+[*]Partner bullets, shotgun pellets, headshots, grenades, kicks, dropkicks, melee strikes and sword hurt enemies; partner kills earn Horde money.
+[*]Guns dropped by enemies or bought by the host can be picked up by anyone.
+[*][b]The shop works for partners[/b]: they see the shared money and buy for themselves (the item lands right behind them); squads they buy join the fight for everyone.
+[*][b]Human shields[/b]: a partner can grab an enemy, hold it, let it go or throw it - the real enemy follows, everyone sees it.
+[*][b]Fire[/b]: a partner's incendiary rounds and molotovs set the real enemies on fire; burning enemies burn on every screen.
+[*]Down & revive; if everyone is down the arena restarts and everyone reconnects automatically.
+[/list]
+
+[size=4][b][color=#c0473a]Players[/color][/b][/size]
+[list]
+[*][b]Your look is shared[/b]: every player appears exactly as they dressed in the safehouse - the game's own outfits (106, Patriarch, 107 and the others you unlocked) and the customization (jacket, gloves, pants, shoes, colours and camo). Change it at the safehouse station like in single player. Or [b]dress up as an enemy[/b]: in the F4 menu pick any of 300 enemy variants from about 30 factions (Mall Cops, Cultists, Horizon guards / elite / TTMF with night vision / Black Ops, Bad Oil bandits, Lawyer Thugs, Replicas, 107 and more) - with a turning preview of how the others will see you. Real enemy gear, everyone sees it.
+[*][b]Fully animated partners[/b]: walking, sprinting, crouching, sliding, jumping, dropkick, aiming up and down, the right grip for every weapon, dual wielding - and reloading, weapon melee strikes (also on enemies on the ground), grenade throws and weapon switches.
+[*]Partners' and the host's shots are seen and heard by everyone (gun animation, sound, muzzle flash). Flashlights too: in a dark level you see your partner's beam.
+[*][b]Slow-mo for everyone[/b]: when the host or a partner uses slow-mo (Q), time slows down for all players together (a partner's lasts 5 s, Q again ends it).
+[*][b]Invisibility (E) works in co-op[/b]: an invisible partner disappears for everyone (body, enemy look and gun) and the enemies stop seeing them.
+[*]Steam names over partner markers (with distance, visible through walls) with their health ("Name 60%", "Name - DOWN"), "joined" / "left" notices.
+[*]Up to 4 players - every feature tested with 1, 2, 3 and 4 players.
+[/list]
+
+[size=4][b][color=#c0473a]Connecting[/color][/b][/size]
+[list]
+[*][b]IP mode[/b] (default): the host opens UDP port 7777 on the router, or both players use a virtual LAN (Porthole, Radmin VPN, ZeroTier). The friend types the host's IP in the F4 menu and clicks JOIN.
+[*][b]Steam mode[/b] (experimental, no port forwarding): both switch it in the F4 menu and restart the game. The host presses [b]INVITE (STEAM)[/b] and picks the friend in the Steam overlay; the friend accepts and joins automatically (or uses "Join game" in the Steam friends list).
+[/list]
+
+[size=4][b][color=#c0473a]Installation (every player)[/color][/b][/size]
+[list=1]
+[*]Close the game.
+[*]Unpack the archive anywhere (Desktop is fine) and run [b]install.bat[/b] - it finds Trepang2 through Steam and installs the UE4SS mod loader (included) and the mod. You don't copy anything into the game folder yourself.
+[*]Start the game once. If the mod says "restart the game once" - restart it.
+[*]Press [b]F4[/b] in the game. README.txt in the archive has the full guide.
+[/list]
+
+[size=4][b][color=#c0473a]Controls[/color][/b][/size]
+[list]
+[*][b]F4[/b] - the co-op menu in three short tabs. [b]CO-OP[/b]: host, join, leave, Horde arena, players with their health and ping, TO THE HOST (stuck somewhere? it puts you next to the host), network mode, Steam invite. [b]LOOK[/b]: how the others see you. [b]EXTRAS[/b]: enemy health and optional tweaks just for you - health regen up to 50/75/100%, max armor 100/200/300, auto resupply (ammo, a grenade and focus every 60 or 30 s), resupply on every kill, heal on execution, keep your weapon mods on guns you pick up, remember your cheats between launches, randomizer (random weapon mods and colours). Everything is off by default.
+[*][b]F6[/b] - quick access: weapon mods anywhere; in the safehouse missions, outfit, combat simulator and cheats; in Horde the shop. No more running around.
+[*][b]F7[/b] - something went wrong? Press it right then: your log and your partner's go to the mod author with one report number. Then say on the Posts tab what happened and give the number.
+[*][b]X[/b] (gamepad: d-pad left) - ping: a marker with your name where you look, for everyone, 8 seconds. On an enemy it sticks to them and says ENEMY.
+[/list]
+
+[size=4][b][color=#c0473a]Known issues[/color][/b][/size]
+[list]
+[*][b]Over the internet (VPN, ping 60+ ms)[/b] (player report on v1.0.7): v1.0.8 fixes the joining player's weapon pickup, guns falling when switching, missing bullets / hits, executions, safehouse airlock doors - reproduced and checked in the game. Not reproduced yet: enemy ragdolls stretched or flying off, sound gone when a player leaves. When something like that happens, press [b]F7[/b] - both players' logs reach the mod author - and say on the Posts tab what you saw. Experimental: [i]net_batch=1[/i] in config.txt sends co-op messages in batches - worth a try over a VPN.
+[*]Boss fights are shared like every other enemy, but their scripted scenes have not been played start to finish in co-op yet - please report how they go.
+[*]Checked in co-op: every campaign map (join, level restarts, checkpoint reloads), the Safehouse betrayal, the credits and the end of the game, side missions, all Horde arenas.
+[*]A partner's gun shows without its attachments and skin on the others' screens.
+[*]After a level change friends reconnect on their own a few seconds after the host's level is up (about 15 seconds on a restart).
+[*]Dual wielding shows both guns but with a two-handed pose.
+[*]Ammo and health pickups are separate for each player.
+[*]Steam mode is not yet tested between two different Steam accounts (players report the joining player stuck on the title screen - use IP mode with Radmin VPN / ZeroTier meanwhile; a failed Steam join now sends a report with the logs automatically, so one try in Steam mode with v1.0.7 helps); players on a non-Steam copy can only use IP mode.
+[*]While installed, the game's online subsystem is set to "Null" (needed to host). To undo: delete the [OnlineSubsystem] section from %LOCALAPPDATA%\CPPFPS\Saved\Config\WindowsNoEditor\Engine.ini
+[/list]
+
+[size=4][b][color=#c0473a]Roadmap[/color][/b][/size]
+[list]
+[*][b]v0.7.4[/b] - done: interactions (terminals, buttons, scenes), objective markers, human shields, partner fire
+[*][b]v0.8.0-0.8.4[/b] - done: boss health bars for all, enemy health setting in the menu, side missions, mission weapon and gas mask for friends
+[*][b]v0.8.x[/b] - bosses' special mechanics, special levels, side missions
+[*][b]v0.9[/b] - done: spectating while down, progress for every player, rejoining, elevators and level pieces, end of the game
+[*][b]v1.0[/b] - done: the whole Trepang2 campaign + Horde playable in co-op
+[*][b]v1.0.0-1.0.5[/b] - done: co-op for up to 4 players, friends can join any time, Steam joins, smoother over VPN, partner animations, loadouts carry over, enemy voices for everyone
+[*][b]v1.0.6-1.0.8[/b] - done: error and crash reports, F7 bug report, the joining player can pick up weapons, sees their own bullets, executions work, safehouse airlock doors per player
+[*][b]v1.0.6-1.0.8[/b] - done: automatic error and crash reports, no intro replay for joining friends, customization menus close in co-op, connection diagnostics, released hostages stay put, messages in batches (experimental)
+[*][b]v1.0.9[/b] - done: fixes from the automatic crash reports - the mod loads fully on the first start, no host/join before the needed restart, fewer crashes on level changes, no endless intro-cutscene pause
+[*][b]next[/b] - sync over laggy connections (ragdolls, hostage throws, hits), Steam joins between two accounts
+[/list]
+
+[size=4][b][color=#c0473a]Error and crash reports[/color][/b][/size]
+Since v1.0.6 the mod sends an automatic report when it hits an error, when a join doesn't get in within 90 seconds, when a menu gets stuck, and on the next start after a game crash: the error text, the mod's and the game's log of that session and the crash dump. No personal data (your Windows user name, the second half of IP addresses and SteamIDs are cut out). [b]F7[/b] sends the logs of both players right away. While you're in a co-op game the mod also sends the new part of its log every 10 minutes (at most 4 times per game start); [i]auto_logs=0[/i] turns just that off. To turn all reports off: [i]send_reports=0[/i] in [i]ue4ss\Mods\T2Coop\config.txt[/i]. Reports go to the mod author's Sentry and help fix bugs players never write about.
+
+[size=4][b][color=#c0473a]Uninstall[/color][/b][/size]
+Delete [i]dwmapi.dll[/i] and the [i]ue4ss[/i] folder from [i]Trepang2\CPPFPS\Binaries\Win64[/i].
+
+[size=4][b][color=#c0473a]Credits[/color][/b][/size]
+[list]
+[*]UE4SS (RE-UE4SS team, MIT license) - the mod loader bundled with this mod
+[*]All versions and release notes: [url=https://github.com/ImmortalSouull/trepang2-coop/releases]GitHub releases[/url]
+[/list]
+[i]This mod was made with the help of AI (Claude). It is not affiliated with Trepang Studios or Team17. No game files are included.[/i]
+
+[size=4][b][color=#c0473a]License[/color][/b][/size]
+© 2026 ImmortalSouull. All rights reserved - not open source. Official downloads only: this page and [url=https://github.com/ImmortalSouull/trepang2-coop]GitHub[/url]. Videos and streams are welcome if you name the mod, its author and link the page you got it from. Re-uploads and modified versions need my permission (Discord: immortal_souul).
+
+[center][color=#9a948e]Official pages: [url=https://github.com/ImmortalSouull/trepang2-coop]GitHub[/url] · [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url] · more mods: [url=https://www.nexusmods.com/profile/ImmortalSouull/mods]ImmortalSouull[/url][/color][/center]

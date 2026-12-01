@@ -1,4 +1,4 @@
-[color=#9a948e][i]Unofficial mod. Version 1.0.13: Horde and the whole story campaign are playable together, up to 4 players - every map, arena and side mission has been played in co-op. Showcase video with four players on the page.[/i][/color]
+[color=#9a948e][i]Unofficial mod. Version 1.0.14: Horde and the whole story campaign are playable together, up to 4 players - every map, arena and side mission has been played in co-op. Showcase video with four players on the page.[/i][/color]
 
 Trepang2 is a single-player game. This mod switches on Unreal Engine's own networking and adds everything the game is missing for up to 4 players: [b]Horde / Survival[/b] together and the [b]story campaign[/b] together.
 
@@ -95,7 +95,7 @@ Trepang2 is a single-player game. This mod switches on Unreal Engine's own netwo
 [/list]
 
 [size=4][b][color=#c0473a]Error and crash reports[/color][/b][/size]
-Since v1.0.6 the mod sends an automatic report when it hits an error, when a join doesn't get in within 90 seconds, when a menu gets stuck, and on the next start after a game crash: the error text, the mod's and the game's log of that session and the crash dump. No personal data (your Windows user name, the second half of IP addresses and SteamIDs are cut out). [b]F7[/b] sends the logs of both players right away. While you're in a co-op game the mod also sends the new part of its log every 10 minutes (at most 4 times per game start); [i]auto_logs=0[/i] turns just that off. To turn all reports off: [i]send_reports=0[/i] in [i]ue4ss\Mods\T2Coop\config.txt[/i]. Reports go to the mod author's Sentry and help fix bugs players never write about.
+Since v1.0.6 the mod sends an automatic report when it hits an error, when a join doesn't get in within 90 seconds, when a menu gets stuck, and on the next start after a game crash: the error text, the mod's and the game's log of that session and the crash dump. Cut out of the texts and logs: your Windows user name, the second half of IP addresses, SteamIDs and, since v1.0.14, the player names we know the logs contain (older versions could leave a Steam friend's name in the log). The crash dump is a small copy of the game's memory and is sent as it is. [b]F7[/b] sends the logs of both players right away. While you're in a co-op game the mod also sends the new part of its log every 10 minutes (at most 4 times per game start); [i]auto_logs=0[/i] turns just that off. To turn all reports off: [i]send_reports=0[/i] in [i]ue4ss\Mods\T2Coop\config.txt[/i]. Reports go to the mod author's Sentry and help fix bugs players never write about.
 
 [size=4][b][color=#c0473a]Uninstall[/color][/b][/size]
 Delete [i]dwmapi.dll[/i] and the [i]ue4ss[/i] folder from [i]Trepang2\CPPFPS\Binaries\Win64[/i].

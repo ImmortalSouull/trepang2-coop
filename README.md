@@ -17,7 +17,7 @@ Built on Unreal Engine's own networking plus the [UE4SS](https://github.com/UE4S
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios /
 > Team17. No game files are stored or distributed here.
 
-**Current version: v1.0.13** — download it from [Releases](../../releases).
+**Current version: v1.0.14** — download it from [Releases](../../releases).
 Notes for every version are in [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
@@ -84,15 +84,17 @@ the story for everyone - and story objective markers show for every player.
 ## Known issues
 See [docs/releases](docs/releases). v1.0: every campaign map, Horde arena and side mission has been played in co-op with joins, restarts, checkpoint reloads, mission ends and the credits. Boss fights are shared like every other enemy, but their scripted scenes have not been played start to finish in co-op yet - reports welcome.
 
-Up to 4 players: every feature was run through big automated test passes with 1, 2, 3 and 4 game copies. v1.0.1: friends can join one after another at any time. v1.0.3: smoother partners over VPN / internet, partner hits count as seen on their screen, no ghost enemies. v1.0.8: the joining player can pick up weapons, sees their own bullets, executions work, safehouse airlock doors per player. v1.0.9: fixes from the automatic crash reports (first start, level changes, cutscene hold). v1.0.10: extra checks when a partner's body changes its look (one such crash still came from that version, cause not found yet). v1.0.11: the outfit preview crash, mod tasks no longer run inside other game code, the reconnect counter works. v1.0.12: LOOK in the main menu no longer crashes the game (the real cause of the body-look crash), mod tasks run only on the main game thread. v1.0.13: the installer turns off UE4SS's stock `BPModLoaderMod` when no blueprint mods (.pak files in `CPPFPS/Content/Paks/LogicMods`) are installed: it fits one crash report, not proven. If you add a blueprint mod later, set `BPModLoaderMod : 1` in `CPPFPS/Binaries/Win64/ue4ss/Mods/mods.txt`. Not reproduced yet: ragdolls stretched / flying off, sound gone when a player leaves - press F7 when it happens.
+Up to 4 players: every feature was run through big automated test passes with 1, 2, 3 and 4 game copies. v1.0.1: friends can join one after another at any time. v1.0.3: smoother partners over VPN / internet, partner hits count as seen on their screen, no ghost enemies. v1.0.8: the joining player can pick up weapons, sees their own bullets, executions work, safehouse airlock doors per player. v1.0.9: fixes from the automatic crash reports (first start, level changes, cutscene hold). v1.0.10: extra checks when a partner's body changes its look (one such crash still came from that version, cause not found yet). v1.0.11: the outfit preview crash, mod tasks no longer run inside other game code, the reconnect counter works. v1.0.12: LOOK in the main menu no longer crashes the game (the real cause of the body-look crash), mod tasks run only on the main game thread. v1.0.13: the installer turns off UE4SS's stock `BPModLoaderMod` when no blueprint mods (.pak files in `CPPFPS/Content/Paks/LogicMods`) are installed: it fits one crash report, not proven. If you add a blueprint mod later, set `BPModLoaderMod : 1` in `CPPFPS/Binaries/Win64/ue4ss/Mods/mods.txt`. v1.0.14: names of Steam friends no longer get into the log or reports, every connection attempt gets its full time (not proven to be what failed for players), a hint when the host doesn't answer for 45 seconds. Not reproduced yet: ragdolls stretched / flying off, sound gone when a player leaves - press F7 when it happens.
 
 Steam mode: joining by SteamID needs Steam mode on both sides (F4 - IP / STEAM MODE, then restart the game). v1.0.2 says so instead of retrying forever, and no longer cuts a slow Steam connection short. If a Steam join still fails, IP mode with Radmin VPN / ZeroTier works; a UE4SS.log from the joining player helps.
 
 ## Error and crash reports
 Since v1.0.6 the mod sends an automatic report when it hits an error, when a join doesn't get through within
 90 s (or reconnecting gives up), and on the next start after a game crash: the error text, the mod's and the
-game's log of that session and the crash dump - no personal data (C:\Users\<name>, the second half of IP addresses
-and SteamIDs are cut out). `send_reports=0`
+game's log of that session and the crash dump.
+Cut out of the texts and logs: C:\Users\<name>, the second half of IP addresses, SteamIDs and, since
+v1.0.14, the player names we know the logs contain (older versions could leave a Steam friend's name in the log). The
+crash dump is a small copy of the game's memory and is sent as it is. `send_reports=0`
 in `ue4ss\Mods\T2Coop\config.txt` turns it off. The upload is done by `modsentry.dll`.
 
 **F7 - send a bug report** (since v1.0.8): press it the moment something goes wrong. The mod sends this game's

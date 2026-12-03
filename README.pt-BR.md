@@ -1,0 +1,78 @@
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="trepang2-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/trepang2-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/trepang2-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Trepang2-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/trepang2/mods/327"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
+
+[English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português (BR)** · [简体中文](README.zh-CN.md)
+
+Um mod não oficial que adiciona ao **Trepang2** um **modo cooperativo para até 4 jogadores**: o modo **Horda (Survival)**
+e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unreal Engine e o carregador de mods
+[UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
+
+> O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
+> Nenhum arquivo do jogo é guardado ou distribuído aqui.
+
+**Versão atual: v1.0.16** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+
+![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
+
+## Instalação (cada jogador)
+1. Feche o jogo, descompacte o arquivo da versão e execute `install.bat` (ele encontra o Trepang2 pela Steam).
+2. Inicie o jogo uma vez. Se o mod disser "restart the game once", reinicie.
+3. Todos precisam da mesma versão do mod.
+
+## Como jogar
+Tudo fica em um menu: **F4** (no menu principal ou em uma fase).
+- **HOST** cria uma partida, **JOIN** conecta a um endereço, **LEAVE** sai; NEXT ARENA escolhe a arena da Horda.
+- **Modo de rede:** IP (o anfitrião abre a **porta UDP 7777**, ou todos usam Porthole / Radmin VPN / ZeroTier) ou Steam
+  (sem abrir portas: o anfitrião aperta **INVITE (STEAM)** e escolhe um amigo na sobreposição da Steam; o amigo aceita ou
+  clica no anfitrião em "Steam friends hosting" no menu F4). Trocar o modo exige reiniciar o jogo.
+- **ENEMY HEALTH:** inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
+- **LOOK:** como os outros te veem — sua roupa do esconderijo ou qualquer um de 300 visuais de inimigos em 30 facções, com prévia.
+- **EXTRAS** (cada jogador tem os seus, desligado = o jogo como é): regeneração de vida, mais armadura, reabastecimento
+  automático, reabastecimento por abate, cura por execução, manter as modificações em armas pegas, lembrar trapaças,
+  randomizador.
+- **F6:** modificações de armas em qualquer lugar; no esconderijo missões, roupa, simulador de combate e trapaças; na Horda a loja.
+- **X:** um marcador para todos. **F7:** enviar um relatório de erro (veja abaixo).
+
+## Campanha
+Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta **F4 → HOST** (a fase recarrega do último
+checkpoint) e os amigos entram. Para onde a partida do anfitrião for (início de missão, próxima fase, checkpoint,
+reinício), os amigos seguem. Gatilhos da história, portas, terminais, alavancas, elevadores e cenas roteirizadas são
+compartilhados, as cinemáticas esperam todos e passam para todos ao mesmo tempo, o rádio e as legendas são ouvidos por
+todos e todos veem os marcadores de objetivo. Se todos caírem, volta-se ao último checkpoint. O final também funciona
+no cooperativo.
+
+## O que é compartilhado
+- Cada um joga com o próprio personagem completo; inimigos, ondas e dinheiro rodam no anfitrião.
+- Tiros, dano (inclusive na cabeça) e mortes de inimigos nos dois sentidos; os inimigos atacam todos os jogadores.
+- Derrubado e reviver em vez de morrer; caído, você vê pelos olhos de um parceiro.
+- HUD da Horda, loja com dinheiro compartilhado, pegar armas, dinheiro pelos abates do parceiro, barras de vida dos chefes.
+- Recargas, golpes corpo a corpo, granadas, troca de arma, lanternas (T), câmera lenta (Q) e invisibilidade (E).
+- Escudos humanos (agarrar, segurar, arremessar um inimigo); o fogo dos parceiros queima os inimigos reais.
+- Desbloqueios (missões, alvos de alto valor, personalização de armas, duas armas) contam para cada jogador.
+- Caiu do mapa ou ficou preso? Você volta para o anfitrião (ou F4 → TO THE HOST).
+
+## Problemas conhecidos
+- Ainda não verificado: as cenas roteirizadas dos chefes do início ao fim no cooperativo e entrar pela Steam entre duas
+  contas reais em todos os casos. Foram relatados corpos esticados e som sumindo quando um jogador sai, mas não
+  conseguimos repetir — aperte F7 quando acontecer.
+- Se não conseguir entrar pela Steam, o modo IP com Radmin VPN / ZeroTier funciona.
+- Detalhes de cada versão: [docs/releases](docs/releases).
+
+## Relatórios de erros e travamentos
+O mod envia um relatório sozinho quando tem um erro, quando uma conexão não acontece em 90 s e no próximo início depois
+de um travamento do jogo (texto do erro, logs do mod e do jogo, despejo do travamento). Durante o cooperativo ele também
+envia a parte nova do log a cada 10 minutos (no máximo 4 vezes por início). Antes são removidos: seu nome de usuário do
+Windows, a segunda metade dos endereços IP, os SteamIDs e os nomes de jogadores que conhecemos. O despejo é uma pequena
+cópia da memória do jogo e é enviado como está. **F7** envia um relatório de todos os jogadores ao mesmo tempo, com o mesmo
+número. Para desligar, em `ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (tudo) ou `auto_logs=0` (só os logs de sessão).
+
+## Licença
+© 2026 ImmortalSouull. Todos os direitos reservados — este mod **não é de código aberto**. Ele só é publicado aqui no GitHub e no [Nexus Mods](https://www.nexusmods.com/trepang2/mods/327). Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, o autor ImmortalSouull e a página de onde baixou, com link) e adicioná-lo a Nexus Collections. Reenvios, versões modificadas, traduções e reaproveitamento do código precisam da minha permissão — Discord: **immortal_souul**. Termos completos: [LICENSE](LICENSE); partes de terceiros: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

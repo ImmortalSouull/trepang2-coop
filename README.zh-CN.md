@@ -1,0 +1,69 @@
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="trepang2-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/trepang2-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/trepang2-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Trepang2-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/trepang2/mods/327"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
+
+[English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · **简体中文**
+
+一个非官方模组，为 **Trepang2** 加入**最多 4 人的合作模式**：**部落（生存）模式**和完整的**剧情战役**（包括支线任务）。
+基于虚幻引擎自带的联网功能和模组加载器 [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS)。
+
+> 本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。
+
+**当前版本：v1.0.16** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
+
+![房主看到队友](screenshots/host_sees_client.png)
+
+## 安装（每位玩家）
+1. 关闭游戏，解压发布包并运行 `install.bat`（它会通过 Steam 找到 Trepang2）。
+2. 启动一次游戏。如果模组提示 “restart the game once”，请重启游戏。
+3. 所有人需要使用相同的模组版本。
+
+## 玩法
+所有功能都在一个菜单里：**F4**（主菜单或关卡中都可以）。
+- **HOST** 创建游戏，**JOIN** 连接到地址，**LEAVE** 退出；NEXT ARENA 选择部落模式竞技场。
+- **网络模式：** IP（房主开放 **UDP 端口 7777**，或所有人使用 Porthole / Radmin VPN / ZeroTier）或 Steam（无需端口转发：
+  房主按 **INVITE (STEAM)** 并在 Steam 界面中选择好友；好友接受邀请，或在 F4 菜单的 “Steam friends hosting” 中点击房主）。
+  切换模式后需要重启游戏。
+- **ENEMY HEALTH：** 玩家越多敌人越强（每多一名玩家 +0..200%，默认 +50%）。
+- **LOOK：** 别人看到的你的样子——安全屋服装，或 30 个阵营的 300 种敌人外观之一，可预览。
+- **EXTRAS**（每位玩家各自设置，关闭 = 原版游戏）：生命恢复、更多护甲、自动补给、击杀补给、处决回血、捡起的武器保留配件、
+  记住作弊设置、随机化。
+- **F6：** 随时改装武器；在安全屋可选任务、服装、战斗模拟器、作弊；在部落模式中打开商店。
+- **X：** 给所有人的标记。**F7：** 发送错误报告（见下文）。
+
+## 战役
+照常游玩：在安全屋或任务中，房主按 **F4 → HOST**（关卡从最近的检查点重新加载），好友加入。无论房主的游戏去往哪里
+（开始任务、下一关、检查点、重开），好友都会跟随。剧情触发、门、终端、拉杆、电梯和脚本场景都是共享的，过场动画会等待所有
+玩家并同时播放，所有人都能听到无线电和看到字幕，任务标记所有人可见。全员倒地则回到最近的检查点。结局在合作中同样可以完成。
+
+## 共享内容
+- 每位玩家操作自己的完整角色；敌人、波次和金钱由房主运行。
+- 射击、伤害（包括爆头）和敌人死亡双向同步；敌人会攻击每一位玩家。
+- 倒地与救援代替死亡；倒地时通过队友的视角观战。
+- 部落模式 HUD、共享金钱的商店、拾取武器、队友击杀也给钱、首领血条。
+- 换弹、近战、手雷、切换武器、手电（T）、慢动作（Q）和隐身（E）。
+- 人肉盾牌（抓住、挟持、扔出敌人），队友的火焰会点燃真正的敌人。
+- 解锁内容（任务、高价值目标、武器改装、双持）对每位玩家都有效。
+- 掉出地图或卡住？会把你送回房主身边（或 F4 → TO THE HOST）。
+
+## 已知问题
+- 尚未验证：在合作中从头到尾打完首领的脚本场景，以及在所有情况下两个真实 Steam 账号之间通过 Steam 加入。有人报告过尸体被
+  拉伸、玩家离开后声音消失，但我们未能复现——发生时请按 F7。
+- 如果无法通过 Steam 加入，可以使用 IP 模式加 Radmin VPN / ZeroTier。
+- 每个版本的详细说明：[docs/releases](docs/releases)。
+
+## 错误与崩溃报告
+模组在自身出错、90 秒内未能连接成功，以及游戏崩溃后的下一次启动时，会自动发送报告（错误文本、模组与游戏日志、崩溃转储）。
+合作游戏期间，它还会每 10 分钟发送一次日志的新增部分（每次启动最多 4 次）。发送前会删除：你的 Windows 用户名、IP 地址的后半部分、
+SteamID 以及我们已知的玩家名。崩溃转储是游戏内存的一小部分副本，会原样发送。**F7** 会同时发送所有玩家的报告，编号相同。
+关闭方法：在 `ue4ss\Mods\T2Coop\config.txt` 中设置 `send_reports=0`（全部关闭）或 `auto_logs=0`（只关闭会话日志）。
+
+## 许可
+© 2026 ImmortalSouull。保留所有权利——本模组**不是开源的**。它只发布在 GitHub 和 [Nexus Mods](https://www.nexusmods.com/trepang2/mods/327)。你可以游玩、在视频和直播中展示（注明模组名、作者 ImmortalSouull 以及下载页面并附链接），也可以加入 Nexus Collections。重新上传、修改版本、翻译和复用代码需要我的许可——Discord：**immortal_souul**。完整条款：[LICENSE](LICENSE)；第三方部分：[THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。

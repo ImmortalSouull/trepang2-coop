@@ -1,0 +1,78 @@
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="trepang2-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/trepang2-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/trepang2-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Trepang2-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/trepang2/mods/327"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
+
+[English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · **Deutsch** · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
+
+Eine inoffizielle Mod, die **Trepang2** einen **Koop-Modus für bis zu 4 Spieler** hinzufügt: den **Horde-Modus
+(Survival)** und die ganze **Story-Kampagne** samt Nebenmissionen. Sie nutzt das eigene Netzwerk der Unreal Engine und
+den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
+
+> Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
+> Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
+
+**Aktuelle Version: v1.0.16** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+
+![Der Host sieht den Partner](screenshots/host_sees_client.png)
+
+## Installation (jeder Spieler)
+1. Spiel schließen, das Release-Archiv entpacken und `install.bat` starten (findet Trepang2 über Steam).
+2. Das Spiel einmal starten. Meldet die Mod „restart the game once“, starte es neu.
+3. Alle brauchen dieselbe Mod-Version.
+
+## Spielen
+Alles ist in einem Menü: **F4** (im Hauptmenü oder in einem Level).
+- **HOST** startet ein Spiel, **JOIN** verbindet mit einer Adresse, **LEAVE** verlässt es; NEXT ARENA wählt die Horde-Arena.
+- **Netzwerkmodus:** IP (der Host öffnet **UDP-Port 7777**, oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder
+  Steam (keine Portfreigabe: Der Host drückt **INVITE (STEAM)** und wählt einen Freund im Steam-Overlay; der Freund
+  nimmt an oder klickt im F4-Menü unter „Steam friends hosting“ auf den Host). Nach dem Wechsel das Spiel neu starten.
+- **ENEMY HEALTH:** zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
+- **LOOK:** wie dich die anderen sehen — dein Safehouse-Outfit oder eines von 300 Gegner-Aussehen aus 30 Fraktionen, mit Vorschau.
+- **EXTRAS** (jeder Spieler für sich, aus = Spiel wie gewohnt): Gesundheitsregeneration, mehr Rüstung, automatisches
+  Nachfüllen, Nachfüllen bei Kills, Heilung bei Exekutionen, Waffenmods auf aufgehobenen Waffen behalten, Cheats
+  merken, Randomizer.
+- **F6:** Waffenmods überall; im Safehouse Missionen, Outfit, Kampfsimulator, Cheats; in der Horde der Shop.
+- **X:** eine Markierung für alle. **F7:** Fehlerbericht senden (siehe unten).
+
+## Kampagne
+Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host **F4 → HOST** (das Level lädt vom letzten
+Checkpoint neu), und die Freunde treten bei. Wohin das Spiel des Hosts auch geht (Missionsstart, nächstes Level,
+Checkpoint, Neustart), die Freunde folgen. Story-Auslöser, Türen, Terminals, Hebel, Aufzüge und geskriptete Szenen sind
+gemeinsam, Zwischensequenzen warten auf alle und laufen bei allen gleichzeitig, Funksprüche und Untertitel hören alle,
+Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoint. Das Ende funktioniert auch im Koop.
+
+## Was geteilt wird
+- Jeder spielt seinen eigenen, vollständigen Charakter; Gegner, Wellen und Geld laufen beim Host.
+- Schüsse, Schaden (auch Kopfschüsse) und Gegnertode in beide Richtungen; Gegner greifen jeden Spieler an.
+- Niedergeschlagen und wiederbeleben statt sterben; am Boden schaust du durch die Augen eines Partners.
+- Horde-HUD, Shop mit gemeinsamem Geld, Waffen aufheben, Geld für Kills des Partners, Lebensbalken der Bosse.
+- Nachladen, Nahkampf, Granaten, Waffenwechsel, Taschenlampen (T), Zeitlupe (Q) und Unsichtbarkeit (E).
+- Menschliche Schilde (Gegner packen, halten, werfen), Feuer der Partner verbrennt die echten Gegner.
+- Freischaltungen (Missionen, HVTs, Waffenanpassungen, Dual Wield) zählen für jeden Spieler.
+- Von der Karte gefallen oder festgesteckt? Du kommst zurück zum Host (oder F4 → TO THE HOST).
+
+## Bekannte Probleme
+- Noch nicht geprüft: geskriptete Bossszenen von Anfang bis Ende im Koop und Steam-Beitritte zwischen zwei echten
+  Konten in allen Varianten. Gemeldet, aber nicht nachgestellt: gedehnte Körper und verschwundener Ton, wenn ein Spieler
+  geht — drück F7, wenn es passiert.
+- Klappt der Steam-Beitritt nicht, funktioniert der IP-Modus mit Radmin VPN / ZeroTier.
+- Details zu jeder Version: [docs/releases](docs/releases).
+
+## Fehler- und Absturzberichte
+Die Mod sendet selbst einen Bericht bei eigenen Fehlern, wenn ein Beitritt nicht innerhalb von 90 s klappt, und beim
+nächsten Start nach einem Spielabsturz (Fehlertext, Logs der Mod und des Spiels, Absturz-Dump). Während des Koops sendet
+sie außerdem alle 10 Minuten den neuen Teil ihres Logs (höchstens 4-mal pro Start). Vorher entfernt werden: dein
+Windows-Benutzername, die zweite Hälfte von IP-Adressen, SteamIDs und die uns bekannten Spielernamen. Der Absturz-Dump
+ist eine kleine Kopie des Spielspeichers und wird unverändert gesendet. **F7** sendet einen Bericht von allen Spielern
+gleichzeitig, mit derselben Nummer. Abschalten in `ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (alles) oder
+`auto_logs=0` (nur die Sitzungs-Logs).
+
+## Lizenz
+© 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist **nicht Open Source**. Sie wird nur hier auf GitHub und auf [Nexus Mods](https://www.nexusmods.com/trepang2/mods/327) veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (nenne die Mod, ihren Autor ImmortalSouull und die Seite, von der du sie geladen hast, mit Link) und sie zu Nexus Collections hinzufügen. Neu-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis — Discord: **immortal_souul**. Vollständige Bedingungen: [LICENSE](LICENSE); Teile Dritter: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

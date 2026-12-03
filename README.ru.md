@@ -18,7 +18,7 @@
 > Мод сделан с помощью ИИ (Claude) по замыслу игрока. Он не связан с Trepang Studios / Team17. Файлы игры здесь не
 > хранятся и не распространяются.
 
-**Текущая версия: v1.0.16** — скачать в разделе [Releases](../../releases). Описание каждой версии: [docs/releases](docs/releases).
+**Текущая версия: v1.0.17** — скачать в разделе [Releases](../../releases). Описание каждой версии: [docs/releases](docs/releases).
 
 ![Хост видит напарника](screenshots/host_sees_client.png)
 

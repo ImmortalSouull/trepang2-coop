@@ -1,113 +1,384 @@
-[color=#9a948e][i]Unofficial mod. Version 1.0.14: Horde and the whole story campaign are playable together, up to 4 players - every map, arena and side mission has been played in co-op. Showcase video with four players on the page.[/i][/color]
+An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]: the [b]Horde (Survival)[/b] mode and the whole [b]story campaign[/b], side missions included. Built on Unreal Engine's own networking and the [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url] mod loader.
 
-Trepang2 is a single-player game. This mod switches on Unreal Engine's own networking and adds everything the game is missing for up to 4 players: [b]Horde / Survival[/b] together and the [b]story campaign[/b] together.
+[color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17. No game files are stored or distributed here.[/color]
 
-[size=4][b][color=#c0473a]Campaign co-op[/color][/b][/size]
-[list]
-[*]Play the campaign as usual. In the safehouse or in a mission the host opens the co-op menu ([b]F4[/b]) and presses [b]HOST[/b] - the level reloads from the last checkpoint with the server on - and friends join.
-[*][b]The host leads the group[/b]: picking a mission at the safehouse map, the helicopter ride, the next level, loading a checkpoint, restarting - wherever the host goes, friends follow automatically.
-[*][b]Cutscenes for everyone[/b]: a cutscene waits until every player has come to where it starts ("WAITING FOR PLAYERS 1/2" at the top of the screen and a "GATHER HERE" marker), then plays for all players at the same moment. Partners are not written into the scene; afterwards everyone continues together.
-[*][b]Radio and dialogue[/b] lines with the speaker's portrait and subtitles are heard by all.
-[*][b]Story events are shared[/b]: objectives, doors, scripted triggers - a friend walking into a trigger sets it off for everyone. Doors the story locks or unlocks match on every machine.
-[*][b]Level pieces move for everyone[/b]: elevators (a partner riding one goes along), elevator doors, roll-up doors, laser gates and collapsing walls change on every machine.
-[*][b]Fell off the map?[/b] You're brought back to the host automatically.
-[*][b]Interactions are shared[/b]: terminals, buttons, levers, elevators and scripted scenes (like forcing the cultists' heavy doors) - whoever presses F, the story moves for everyone, and things the story switches on or off match for all players.
-[*][b]Objective markers[/b] the story shows ("find the Enforcer", distance through walls) appear for every player.
-[*][b]Side missions[/b] work the same way: start one, F4 - HOST, friends join.
-[*][b]Mission loadout[/b]: a friend joining a mission finds the host's mission weapon at their feet (hold F); the gas mask (KillGhosts) goes on and off for everyone together.
-[*]Enemy squads come from the host and are the same for everybody.
-[*][b]Boss health bars[/b] show for every player, not just the host.
-[*][b]Tougher enemies for more players[/b]: +50% health for every extra player (campaign and Horde). The host picks it in the F4 menu - ENEMY HEALTH: from +0% to +200% per extra player.
-[*]Checkpoints are saved by the host only - friends' own campaign saves are left alone. [b]Progress counts for friends too[/b]: missions finished, HVTs killed, weapon customizations and dual wield are added to every player's own unlocks. Crashed? Restart the game and join again - you're put back next to the host. When the level moves the host far away (the Backrooms, scene cuts), friends are brought along.
-[*][b]Down & revive[/b]: drop below 30% HP and you go down; a partner standing next to you revives you. While down you watch through your partner's eyes (left click switches to your own view). If everyone is down, the group goes back to the last checkpoint.
-[/list]
+[b]Current version: v1.0.16[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
-[size=4][b][color=#c0473a]Horde co-op[/color][/b][/size]
-[list]
-[*]Host any Horde arena from the F4 menu (also custom community Horde maps: load the map, press HOST).
-[*]Enemies, waves and money run on the host; the Horde HUD (wave, enemies left, money, timer) for everyone.
-[*]Partner bullets, shotgun pellets, headshots, grenades, kicks, dropkicks, melee strikes and sword hurt enemies; partner kills earn Horde money.
-[*]Guns dropped by enemies or bought by the host can be picked up by anyone.
-[*][b]The shop works for partners[/b]: they see the shared money and buy for themselves (the item lands right behind them); squads they buy join the fight for everyone.
-[*][b]Human shields[/b]: a partner can grab an enemy, hold it, let it go or throw it - the real enemy follows, everyone sees it.
-[*][b]Fire[/b]: a partner's incendiary rounds and molotovs set the real enemies on fire; burning enemies burn on every screen.
-[*]Down & revive; if everyone is down the arena restarts and everyone reconnects automatically.
-[/list]
-
-[size=4][b][color=#c0473a]Players[/color][/b][/size]
-[list]
-[*][b]Your look is shared[/b]: every player appears exactly as they dressed in the safehouse - the game's own outfits (106, Patriarch, 107 and the others you unlocked) and the customization (jacket, gloves, pants, shoes, colours and camo). Change it at the safehouse station like in single player. Or [b]dress up as an enemy[/b]: in the F4 menu pick any of 300 enemy variants from about 30 factions (Mall Cops, Cultists, Horizon guards / elite / TTMF with night vision / Black Ops, Bad Oil bandits, Lawyer Thugs, Replicas, 107 and more) - with a turning preview of how the others will see you. Real enemy gear, everyone sees it.
-[*][b]Fully animated partners[/b]: walking, sprinting, crouching, sliding, jumping, dropkick, aiming up and down, the right grip for every weapon, dual wielding - and reloading, weapon melee strikes (also on enemies on the ground), grenade throws and weapon switches.
-[*]Partners' and the host's shots are seen and heard by everyone (gun animation, sound, muzzle flash). Flashlights too: in a dark level you see your partner's beam.
-[*][b]Slow-mo for everyone[/b]: when the host or a partner uses slow-mo (Q), time slows down for all players together (a partner's lasts 5 s, Q again ends it).
-[*][b]Invisibility (E) works in co-op[/b]: an invisible partner disappears for everyone (body, enemy look and gun) and the enemies stop seeing them.
-[*]Steam names over partner markers (with distance, visible through walls) with their health ("Name 60%", "Name - DOWN"), "joined" / "left" notices.
-[*]Up to 4 players - every feature tested with 1, 2, 3 and 4 players.
-[/list]
-
-[size=4][b][color=#c0473a]Connecting[/color][/b][/size]
-[list]
-[*][b]IP mode[/b] (default): the host opens UDP port 7777 on the router, or both players use a virtual LAN (Porthole, Radmin VPN, ZeroTier). The friend types the host's IP in the F4 menu and clicks JOIN.
-[*][b]Steam mode[/b] (experimental, no port forwarding): both switch it in the F4 menu and restart the game. The host presses [b]INVITE (STEAM)[/b] and picks the friend in the Steam overlay; the friend accepts and joins automatically (or uses "Join game" in the Steam friends list).
-[/list]
-
-[size=4][b][color=#c0473a]Installation (every player)[/color][/b][/size]
+[size=4][b][color=#c0473a]Install (every player)[/color][/b][/size]
 [list=1]
-[*]Close the game.
-[*]Unpack the archive anywhere (Desktop is fine) and run [b]install.bat[/b] - it finds Trepang2 through Steam and installs the UE4SS mod loader (included) and the mod. You don't copy anything into the game folder yourself.
-[*]Start the game once. If the mod says "restart the game once" - restart it.
-[*]Press [b]F4[/b] in the game. README.txt in the archive has the full guide.
+[*]Close the game, unpack the release zip and run [font=Courier New]install.bat[/font] (it finds Trepang2 through Steam).
+[*]Start the game once. If the mod says "restart the game once", restart it.
+[*]Everybody needs the same mod version.
 [/list]
 
-[size=4][b][color=#c0473a]Controls[/color][/b][/size]
+[size=4][b][color=#c0473a]Play[/color][/b][/size]
+Everything is in one menu: [b]F4[/b] (in the main menu or in a level).
 [list]
-[*][b]F4[/b] - the co-op menu in three short tabs. [b]CO-OP[/b]: host, join, leave, Horde arena, players with their health and ping, TO THE HOST (stuck somewhere? it puts you next to the host), network mode, Steam invite. [b]LOOK[/b]: how the others see you. [b]EXTRAS[/b]: enemy health and optional tweaks just for you - health regen up to 50/75/100%, max armor 100/200/300, auto resupply (ammo, a grenade and focus every 60 or 30 s), resupply on every kill, heal on execution, keep your weapon mods on guns you pick up, remember your cheats between launches, randomizer (random weapon mods and colours). Everything is off by default.
-[*][b]F6[/b] - quick access: weapon mods anywhere; in the safehouse missions, outfit, combat simulator and cheats; in Horde the shop. No more running around.
-[*][b]F7[/b] - something went wrong? Press it right then: your log and your partner's go to the mod author with one report number. Then say on the Posts tab what happened and give the number.
-[*][b]X[/b] (gamepad: d-pad left) - ping: a marker with your name where you look, for everyone, 8 seconds. On an enemy it sticks to them and says ENEMY.
+[*][b]HOST[/b] starts a game, [b]JOIN[/b] connects to an address, [b]LEAVE[/b] quits; NEXT ARENA picks the Horde arena.
+[*][b]Network mode:[/b] IP (the host opens [b]UDP port 7777[/b], or everyone uses Porthole / Radmin VPN / ZeroTier) or Steam (no port forwarding: the host presses [b]INVITE (STEAM)[/b] and picks a friend in the Steam overlay; the friend accepts, or clicks the host under "Steam friends hosting" in the F4 menu). Switching the mode needs a game restart.
+[*][b]ENEMY HEALTH:[/b] tougher enemies for more players (+0..200% per extra player, default +50%).
+[*][b]LOOK:[/b] how the others see you — your safehouse outfit or any of 300 enemy looks in 30 factions, with a preview.
+[*][b]EXTRAS[/b] (each player's own, off = the game as it is): health regen, more armour, auto resupply, resupply on kill, heal on execution, keep weapon mods on picked-up guns, remember cheats, randomizer.
+[*][b]F6:[/b] weapon mods anywhere; in the safehouse missions, outfit, combat simulator, cheats; in Horde the shop.
+[*][b]X:[/b] a ping marker for everyone. [b]F7:[/b] send a bug report (see below).
+[/list]
+
+[size=4][b][color=#c0473a]Campaign[/color][/b][/size]
+Play it as usual: in the safehouse or in a mission the host presses [b]F4 → HOST[/b] (the level reloads from the last checkpoint) and friends join. Wherever the host's game goes (mission start, next level, checkpoint, restart), friends follow. Story triggers, doors, terminals, levers, elevators and scripted scenes are shared, cutscenes wait for every player and play for all at once, radio lines and subtitles are heard by everybody, objective markers show for everyone. Everybody down = back to the last checkpoint. The ending works in co-op too.
+
+[size=4][b][color=#c0473a]What is shared[/color][/b][/size]
+[list]
+[*]Each player plays their own full character; enemies, waves and money run on the host.
+[*]Shots, damage (headshots too) and enemy deaths both ways; enemies attack every player.
+[*]Down and revive instead of death; while down you watch through a partner's eyes.
+[*]Horde HUD, shop with shared money, weapon pick-ups, partner kills earn money, boss health bars.
+[*]Reloads, melee strikes, grenades, weapon switches, flashlights (T), slow motion (Q) and invisibility (E).
+[*]Human shields (grab, hold, throw an enemy), fire from partners burns the real enemies.
+[*]Unlocks (missions, HVTs, weapon customizations, dual wield) count for every player.
+[*]Fell off the map or stuck? You're brought back to the host (or F4 → TO THE HOST).
 [/list]
 
 [size=4][b][color=#c0473a]Known issues[/color][/b][/size]
 [list]
-[*][b]Over the internet (VPN, ping 60+ ms)[/b] (player report on v1.0.7): v1.0.8 fixes the joining player's weapon pickup, guns falling when switching, missing bullets / hits, executions, safehouse airlock doors - reproduced and checked in the game. Not reproduced yet: enemy ragdolls stretched or flying off, sound gone when a player leaves. When something like that happens, press [b]F7[/b] - both players' logs reach the mod author - and say on the Posts tab what you saw. Experimental: [i]net_batch=1[/i] in config.txt sends co-op messages in batches - worth a try over a VPN.
-[*]Boss fights are shared like every other enemy, but their scripted scenes have not been played start to finish in co-op yet - please report how they go.
-[*]Checked in co-op: every campaign map (join, level restarts, checkpoint reloads), the Safehouse betrayal, the credits and the end of the game, side missions, all Horde arenas.
-[*]A partner's gun shows without its attachments and skin on the others' screens.
-[*]After a level change friends reconnect on their own a few seconds after the host's level is up (about 15 seconds on a restart).
-[*]Dual wielding shows both guns but with a two-handed pose.
-[*]Ammo and health pickups are separate for each player.
-[*]Steam mode is not yet tested between two different Steam accounts (players report the joining player stuck on the title screen - use IP mode with Radmin VPN / ZeroTier meanwhile; a failed Steam join now sends a report with the logs automatically, so one try in Steam mode with v1.0.7 helps); players on a non-Steam copy can only use IP mode.
-[*]While installed, the game's online subsystem is set to "Null" (needed to host). To undo: delete the [OnlineSubsystem] section from %LOCALAPPDATA%\CPPFPS\Saved\Config\WindowsNoEditor\Engine.ini
-[/list]
-
-[size=4][b][color=#c0473a]Roadmap[/color][/b][/size]
-[list]
-[*][b]v0.7.4[/b] - done: interactions (terminals, buttons, scenes), objective markers, human shields, partner fire
-[*][b]v0.8.0-0.8.4[/b] - done: boss health bars for all, enemy health setting in the menu, side missions, mission weapon and gas mask for friends
-[*][b]v0.8.x[/b] - bosses' special mechanics, special levels, side missions
-[*][b]v0.9[/b] - done: spectating while down, progress for every player, rejoining, elevators and level pieces, end of the game
-[*][b]v1.0[/b] - done: the whole Trepang2 campaign + Horde playable in co-op
-[*][b]v1.0.0-1.0.5[/b] - done: co-op for up to 4 players, friends can join any time, Steam joins, smoother over VPN, partner animations, loadouts carry over, enemy voices for everyone
-[*][b]v1.0.6-1.0.8[/b] - done: error and crash reports, F7 bug report, the joining player can pick up weapons, sees their own bullets, executions work, safehouse airlock doors per player
-[*][b]v1.0.6-1.0.8[/b] - done: automatic error and crash reports, no intro replay for joining friends, customization menus close in co-op, connection diagnostics, released hostages stay put, messages in batches (experimental)
-[*][b]v1.0.9[/b] - done: fixes from the automatic crash reports - the mod loads fully on the first start, no host/join before the needed restart, fewer crashes on level changes, no endless intro-cutscene pause
-[*][b]next[/b] - sync over laggy connections (ragdolls, hostage throws, hits), Steam joins between two accounts
+[*]Not yet seen: boss fights' scripted scenes played start to finish in co-op, and Steam joins between two real accounts in every setup. Ragdolls stretching or sound going away when a player leaves were reported but not reproduced — press F7 when it happens.
+[*]If a Steam join keeps failing, IP mode with Radmin VPN / ZeroTier works.
+[*]Details for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 [/list]
 
 [size=4][b][color=#c0473a]Error and crash reports[/color][/b][/size]
-Since v1.0.6 the mod sends an automatic report when it hits an error, when a join doesn't get in within 90 seconds, when a menu gets stuck, and on the next start after a game crash: the error text, the mod's and the game's log of that session and the crash dump. Cut out of the texts and logs: your Windows user name, the second half of IP addresses, SteamIDs and, since v1.0.14, the player names we know the logs contain (older versions could leave a Steam friend's name in the log). The crash dump is a small copy of the game's memory and is sent as it is. [b]F7[/b] sends the logs of both players right away. While you're in a co-op game the mod also sends the new part of its log every 10 minutes (at most 4 times per game start); [i]auto_logs=0[/i] turns just that off. To turn all reports off: [i]send_reports=0[/i] in [i]ue4ss\Mods\T2Coop\config.txt[/i]. Reports go to the mod author's Sentry and help fix bugs players never write about.
-
-[size=4][b][color=#c0473a]Uninstall[/color][/b][/size]
-Delete [i]dwmapi.dll[/i] and the [i]ue4ss[/i] folder from [i]Trepang2\CPPFPS\Binaries\Win64[/i].
-
-[size=4][b][color=#c0473a]Credits[/color][/b][/size]
-[list]
-[*]UE4SS (RE-UE4SS team, MIT license) - the mod loader bundled with this mod
-[*]All versions and release notes: [url=https://github.com/ImmortalSouull/trepang2-coop/releases]GitHub releases[/url]
-[/list]
-[i]This mod was made with the help of AI (Claude). It is not affiliated with Trepang Studios or Team17. No game files are included.[/i]
+The mod sends a report on its own errors, when a join doesn't get through within 90 s, and on the next start after a game crash (error text, the mod's and the game's log, the crash dump). While you play co-op it also sends the new part of its log every 10 minutes (at most 4 times per start). Removed first: your Windows user name, the second half of IP addresses, SteamIDs and the player names we know. The crash dump is a small copy of the game's memory and goes as it is. [b]F7[/b] sends a bug report from every player at once, with the same number. Turn it off in [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (everything) or [font=Courier New]auto_logs=0[/font] (only the session logs).
 
 [size=4][b][color=#c0473a]License[/color][/b][/size]
-© 2026 ImmortalSouull. All rights reserved - not open source. Official downloads only: this page and [url=https://github.com/ImmortalSouull/trepang2-coop]GitHub[/url]. Videos and streams are welcome if you name the mod, its author and link the page you got it from. Re-uploads and modified versions need my permission (Discord: immortal_souul).
+© 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on GitHub and on [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+
+[spoiler=Русский]
+Неофициальный мод, который добавляет в [b]Trepang2[/b] [b]кооператив до 4 игроков[/b]: режим [b]«Орда» (Survival)[/b] и всю [b]сюжетную кампанию[/b], вместе с побочными миссиями. Работает на встроенной сети Unreal Engine и загрузчике модов [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url].
+
+[color=#9a948e]Мод сделан с помощью ИИ (Claude) по замыслу игрока. Он не связан с Trepang Studios / Team17. Файлы игры здесь не хранятся и не распространяются.[/color]
+
+[b]Текущая версия: v1.0.16[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+
+[size=4][b][color=#c0473a]Установка (каждому игроку)[/color][/b][/size]
+[list=1]
+[*]Закройте игру, распакуйте архив и запустите [font=Courier New]install.bat[/font] (он сам найдёт Trepang2 через Steam).
+[*]Запустите игру один раз. Если мод напишет «restart the game once», перезапустите её.
+[*]Версия мода должна быть у всех одинаковой.
+[/list]
+
+[size=4][b][color=#c0473a]Как играть[/color][/b][/size]
+Всё в одном меню: [b]F4[/b] (в главном меню или на уровне).
+[list]
+[*][b]HOST[/b] создаёт игру, [b]JOIN[/b] подключается по адресу, [b]LEAVE[/b] — выход; NEXT ARENA выбирает арену «Орды».
+[*][b]Режим сети:[/b] IP (хост открывает [b]UDP-порт 7777[/b], или все используют Porthole / Radmin VPN / ZeroTier) или Steam (порты не нужны: хост жмёт [b]INVITE (STEAM)[/b] и выбирает друга в оверлее Steam; друг принимает приглашение или нажимает на хоста в списке «Steam friends hosting» в меню F4). После смены режима нужно перезапустить игру.
+[*][b]ENEMY HEALTH:[/b] враги крепче, когда игроков больше (+0..200% за каждого лишнего игрока, по умолчанию +50%).
+[*][b]LOOK:[/b] каким вас видят другие — одежда из убежища или любой из 300 видов врагов в 30 фракциях, с предпросмотром.
+[*][b]EXTRAS[/b] (у каждого игрока свои, «выкл.» — как в обычной игре): восстановление здоровья, больше брони, авто-пополнение, пополнение за убийство, лечение за казнь, сохранение модулей на подобранном оружии, запоминание читов, рандомайзер.
+[*][b]F6:[/b] модули оружия где угодно; в убежище — миссии, одежда, боевой симулятор, читы; в «Орде» — магазин.
+[*][b]X:[/b] метка для всех. [b]F7:[/b] отправить отчёт об ошибке (см. ниже).
+[/list]
+
+[size=4][b][color=#c0473a]Кампания[/color][/b][/size]
+Играйте как обычно: в убежище или в миссии хост жмёт [b]F4 → HOST[/b] (уровень перезагружается с последней контрольной точки), и друзья подключаются. Куда бы ни пошла игра хоста (начало миссии, следующий уровень, контрольная точка, перезапуск), друзья идут следом. Сюжетные триггеры, двери, терминалы, рычаги, лифты и постановочные сцены общие, катсцены ждут всех игроков и идут у всех одновременно, радио и субтитры слышат все, метки задач видят все. Если упали все — назад к последней контрольной точке. Концовка в коопе тоже работает.
+
+[size=4][b][color=#c0473a]Что общее[/color][/b][/size]
+[list]
+[*]Каждый играет своим полноценным персонажем; враги, волны и деньги считаются у хоста.
+[*]Выстрелы, урон (и в голову) и смерти врагов — в обе стороны; враги нападают на всех игроков.
+[*]Вместо смерти — «упал», напарник поднимает; пока лежите, смотрите глазами напарника.
+[*]HUD «Орды», магазин с общими деньгами, подбор оружия, деньги за убийства напарника, полоски здоровья боссов.
+[*]Перезарядка, удары, гранаты, смена оружия, фонарики (T), замедление (Q) и невидимость (E).
+[*]Живой щит (схватить, держать, бросить врага), огонь напарников поджигает настоящих врагов.
+[*]Открытия (миссии, особые цели, модификации оружия, два оружия) засчитываются каждому игроку.
+[*]Упали с карты или застряли? Вас вернёт к хосту (или F4 → TO THE HOST).
+[/list]
+
+[size=4][b][color=#c0473a]Известные проблемы[/color][/b][/size]
+[list]
+[*]Ещё не проверено: постановочные сцены боссов от начала до конца в коопе и вход через Steam между двумя настоящими аккаунтами во всех вариантах. Сообщали о растянутых телах и пропаже звука при выходе игрока, но повторить не удалось — нажмите F7, когда это случится.
+[*]Если вход через Steam не получается, работает режим IP с Radmin VPN / ZeroTier.
+[*]Подробно по каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[/list]
+
+[size=4][b][color=#c0473a]Отчёты об ошибках и вылетах[/color][/b][/size]
+Мод сам отправляет отчёт о своих ошибках, когда подключение не прошло за 90 с, и при следующем запуске после вылета игры (текст ошибки, журналы мода и игры, дамп вылета). Во время кооператива он также отправляет новую часть журнала каждые 10 минут (не больше 4 раз за запуск). Перед этим убираются имя пользователя Windows, вторая половина IP-адресов, SteamID и известные нам имена игроков. Дамп вылета — небольшая копия памяти игры, он отправляется как есть. [b]F7[/b] отправляет отчёт от всех игроков сразу, с одним номером. Выключить — в [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (всё) или [font=Courier New]auto_logs=0[/font] (только журналы сессии).
+
+[size=4][b][color=#c0473a]Лицензия[/color][/b][/size]
+© 2026 ImmortalSouull. Все права защищены — у мода [b]закрытый исходный код[/b]. Он публикуется только здесь, на GitHub, и на [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. Можно играть, показывать мод в видео и стримах (укажите название мода, автора ImmortalSouull и страницу, откуда скачали, со ссылкой) и добавлять его в Nexus Collections. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения: Discord [b]immortal_souul[/b]. Полные условия: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; сторонние компоненты: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Polski]
+Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksymalnie 4 graczy[/b]: tryb [b]Horda (Survival)[/b] i całą [b]kampanię fabularną[/b] razem z misjami pobocznymi. Działa na wbudowanej sieci Unreal Engine i programie do ładowania modów [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url].
+
+[color=#9a948e]Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie są tu przechowywane ani rozpowszechniane.[/color]
+
+[b]Aktualna wersja: v1.0.16[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+
+[size=4][b][color=#c0473a]Instalacja (każdy gracz)[/color][/b][/size]
+[list=1]
+[*]Zamknij grę, rozpakuj archiwum i uruchom [font=Courier New]install.bat[/font] (sam znajdzie Trepang2 przez Steam).
+[*]Uruchom grę raz. Jeśli mod napisze „restart the game once”, uruchom ją ponownie.
+[*]Wszyscy muszą mieć tę samą wersję moda.
+[/list]
+
+[size=4][b][color=#c0473a]Jak grać[/color][/b][/size]
+Wszystko jest w jednym menu: [b]F4[/b] (w menu głównym albo na poziomie).
+[list]
+[*][b]HOST[/b] tworzy grę, [b]JOIN[/b] łączy z adresem, [b]LEAVE[/b] wychodzi; NEXT ARENA wybiera arenę Hordy.
+[*][b]Tryb sieci:[/b] IP (host otwiera [b]port UDP 7777[/b] albo wszyscy używają Porthole / Radmin VPN / ZeroTier) lub Steam (bez przekierowania portów: host klika [b]INVITE (STEAM)[/b] i wybiera znajomego w nakładce Steam; znajomy przyjmuje zaproszenie albo klika hosta na liście „Steam friends hosting” w menu F4). Zmiana trybu wymaga restartu gry.
+[*][b]ENEMY HEALTH:[/b] twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
+[*][b]LOOK:[/b] jak widzą cię inni — strój z kryjówki albo dowolny z 300 wyglądów wrogów z 30 frakcji, z podglądem.
+[*][b]EXTRAS[/b] (każdy gracz ma własne, „wył.” = gra bez zmian): regeneracja zdrowia, więcej pancerza, automatyczne uzupełnianie, uzupełnianie za zabójstwo, leczenie za egzekucję, zachowanie modyfikacji na podniesionej broni, zapamiętywanie kodów, randomizer.
+[*][b]F6:[/b] modyfikacje broni w dowolnym miejscu; w kryjówce misje, strój, symulator walki, kody; w Hordzie sklep.
+[*][b]X:[/b] znacznik dla wszystkich. [b]F7:[/b] wyślij raport o błędzie (patrz niżej).
+[/list]
+
+[size=4][b][color=#c0473a]Kampania[/color][/b][/size]
+Graj jak zwykle: w kryjówce albo w misji host wciska [b]F4 → HOST[/b] (poziom wczytuje się od ostatniego punktu kontrolnego), a znajomi dołączają. Gdziekolwiek pójdzie gra hosta (start misji, kolejny poziom, punkt kontrolny, restart), znajomi idą za nim. Wyzwalacze fabularne, drzwi, terminale, dźwignie, windy i sceny skryptowe są wspólne, przerywniki czekają na wszystkich i grają u wszystkich naraz, radio i napisy słyszy każdy, znaczniki celów widzi każdy. Gdy wszyscy padną — powrót do ostatniego punktu kontrolnego. Zakończenie też działa w kooperacji.
+
+[size=4][b][color=#c0473a]Co jest wspólne[/color][/b][/size]
+[list]
+[*]Każdy gra własną, pełną postacią; wrogowie, fale i pieniądze działają u hosta.
+[*]Strzały, obrażenia (także w głowę) i śmierci wrogów w obie strony; wrogowie atakują każdego gracza.
+[*]Powalenie i podnoszenie zamiast śmierci; leżąc, patrzysz oczami partnera.
+[*]HUD Hordy, sklep ze wspólnymi pieniędzmi, podnoszenie broni, pieniądze za zabójstwa partnera, paski zdrowia bossów.
+[*]Przeładowania, ciosy, granaty, zmiana broni, latarki (T), spowolnienie (Q) i niewidzialność (E).
+[*]Żywe tarcze (chwyć, trzymaj, rzuć wroga), ogień partnerów podpala prawdziwych wrogów.
+[*]Odblokowania (misje, cele specjalne, modyfikacje broni, dwie bronie) liczą się każdemu graczowi.
+[*]Spadłeś z mapy albo utknąłeś? Wrócisz do hosta (albo F4 → TO THE HOST).
+[/list]
+
+[size=4][b][color=#c0473a]Znane problemy[/color][/b][/size]
+[list]
+[*]Jeszcze nie sprawdzone: sceny skryptowe bossów od początku do końca w kooperacji oraz dołączanie przez Steam między dwoma prawdziwymi kontami we wszystkich wariantach. Zgłaszano rozciągnięte ciała i znikający dźwięk po wyjściu gracza, ale nie udało się tego powtórzyć — wciśnij F7, gdy to się stanie.
+[*]Jeśli dołączanie przez Steam nie działa, działa tryb IP z Radmin VPN / ZeroTier.
+[*]Szczegóły każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[/list]
+
+[size=4][b][color=#c0473a]Raporty o błędach i awariach[/color][/b][/size]
+Mod sam wysyła raport o swoich błędach, gdy połączenie nie uda się w 90 s, oraz przy kolejnym uruchomieniu po awarii gry (treść błędu, dzienniki moda i gry, zrzut awarii). Podczas kooperacji wysyła też nową część dziennika co 10 minut (najwyżej 4 razy na uruchomienie). Wcześniej usuwane są: nazwa użytkownika Windows, druga połowa adresów IP, SteamID i znane nam nazwy graczy. Zrzut awarii to mała kopia pamięci gry i jest wysyłany bez zmian. [b]F7[/b] wysyła raport od wszystkich graczy naraz, z tym samym numerem. Wyłączenie w [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (wszystko) albo [font=Courier New]auto_logs=0[/font] (tylko dzienniki sesji).
+
+[size=4][b][color=#c0473a]Licencja[/color][/b][/size]
+© 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Jest publikowany wyłącznie tutaj, na GitHubie, i na [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podaj nazwę moda, autora ImmortalSouull i stronę, z której go pobrano, z linkiem) oraz dodawać go do Nexus Collections. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; elementy zewnętrzne: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Deutsch]
+Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spieler[/b] hinzufügt: den [b]Horde-Modus (Survival)[b] und die ganze [/b]Story-Kampagne[/b] samt Nebenmissionen. Sie nutzt das eigene Netzwerk der Unreal Engine und den Mod-Loader [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url].
+
+[color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
+
+[b]Aktuelle Version: v1.0.16[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+
+[size=4][b][color=#c0473a]Installation (jeder Spieler)[/color][/b][/size]
+[list=1]
+[*]Spiel schließen, das Release-Archiv entpacken und [font=Courier New]install.bat[/font] starten (findet Trepang2 über Steam).
+[*]Das Spiel einmal starten. Meldet die Mod „restart the game once“, starte es neu.
+[*]Alle brauchen dieselbe Mod-Version.
+[/list]
+
+[size=4][b][color=#c0473a]Spielen[/color][/b][/size]
+Alles ist in einem Menü: [b]F4[/b] (im Hauptmenü oder in einem Level).
+[list]
+[*][b]HOST[/b] startet ein Spiel, [b]JOIN[/b] verbindet mit einer Adresse, [b]LEAVE[/b] verlässt es; NEXT ARENA wählt die Horde-Arena.
+[*][b]Netzwerkmodus:[/b] IP (der Host öffnet [b]UDP-Port 7777[/b], oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder Steam (keine Portfreigabe: Der Host drückt [b]INVITE (STEAM)[/b] und wählt einen Freund im Steam-Overlay; der Freund nimmt an oder klickt im F4-Menü unter „Steam friends hosting“ auf den Host). Nach dem Wechsel das Spiel neu starten.
+[*][b]ENEMY HEALTH:[/b] zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
+[*][b]LOOK:[/b] wie dich die anderen sehen — dein Safehouse-Outfit oder eines von 300 Gegner-Aussehen aus 30 Fraktionen, mit Vorschau.
+[*][b]EXTRAS[/b] (jeder Spieler für sich, aus = Spiel wie gewohnt): Gesundheitsregeneration, mehr Rüstung, automatisches Nachfüllen, Nachfüllen bei Kills, Heilung bei Exekutionen, Waffenmods auf aufgehobenen Waffen behalten, Cheats merken, Randomizer.
+[*][b]F6:[/b] Waffenmods überall; im Safehouse Missionen, Outfit, Kampfsimulator, Cheats; in der Horde der Shop.
+[*][b]X:[/b] eine Markierung für alle. [b]F7:[/b] Fehlerbericht senden (siehe unten).
+[/list]
+
+[size=4][b][color=#c0473a]Kampagne[/color][/b][/size]
+Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host [b]F4 → HOST[/b] (das Level lädt vom letzten Checkpoint neu), und die Freunde treten bei. Wohin das Spiel des Hosts auch geht (Missionsstart, nächstes Level, Checkpoint, Neustart), die Freunde folgen. Story-Auslöser, Türen, Terminals, Hebel, Aufzüge und geskriptete Szenen sind gemeinsam, Zwischensequenzen warten auf alle und laufen bei allen gleichzeitig, Funksprüche und Untertitel hören alle, Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoint. Das Ende funktioniert auch im Koop.
+
+[size=4][b][color=#c0473a]Was geteilt wird[/color][/b][/size]
+[list]
+[*]Jeder spielt seinen eigenen, vollständigen Charakter; Gegner, Wellen und Geld laufen beim Host.
+[*]Schüsse, Schaden (auch Kopfschüsse) und Gegnertode in beide Richtungen; Gegner greifen jeden Spieler an.
+[*]Niedergeschlagen und wiederbeleben statt sterben; am Boden schaust du durch die Augen eines Partners.
+[*]Horde-HUD, Shop mit gemeinsamem Geld, Waffen aufheben, Geld für Kills des Partners, Lebensbalken der Bosse.
+[*]Nachladen, Nahkampf, Granaten, Waffenwechsel, Taschenlampen (T), Zeitlupe (Q) und Unsichtbarkeit (E).
+[*]Menschliche Schilde (Gegner packen, halten, werfen), Feuer der Partner verbrennt die echten Gegner.
+[*]Freischaltungen (Missionen, HVTs, Waffenanpassungen, Dual Wield) zählen für jeden Spieler.
+[*]Von der Karte gefallen oder festgesteckt? Du kommst zurück zum Host (oder F4 → TO THE HOST).
+[/list]
+
+[size=4][b][color=#c0473a]Bekannte Probleme[/color][/b][/size]
+[list]
+[*]Noch nicht geprüft: geskriptete Bossszenen von Anfang bis Ende im Koop und Steam-Beitritte zwischen zwei echten Konten in allen Varianten. Gemeldet, aber nicht nachgestellt: gedehnte Körper und verschwundener Ton, wenn ein Spieler geht — drück F7, wenn es passiert.
+[*]Klappt der Steam-Beitritt nicht, funktioniert der IP-Modus mit Radmin VPN / ZeroTier.
+[*]Details zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[/list]
+
+[size=4][b][color=#c0473a]Fehler- und Absturzberichte[/color][/b][/size]
+Die Mod sendet selbst einen Bericht bei eigenen Fehlern, wenn ein Beitritt nicht innerhalb von 90 s klappt, und beim nächsten Start nach einem Spielabsturz (Fehlertext, Logs der Mod und des Spiels, Absturz-Dump). Während des Koops sendet sie außerdem alle 10 Minuten den neuen Teil ihres Logs (höchstens 4-mal pro Start). Vorher entfernt werden: dein Windows-Benutzername, die zweite Hälfte von IP-Adressen, SteamIDs und die uns bekannten Spielernamen. Der Absturz-Dump ist eine kleine Kopie des Spielspeichers und wird unverändert gesendet. [b]F7[/b] sendet einen Bericht von allen Spielern gleichzeitig, mit derselben Nummer. Abschalten in [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (alles) oder [font=Courier New]auto_logs=0[/font] (nur die Sitzungs-Logs).
+
+[size=4][b][color=#c0473a]Lizenz[/color][/b][/size]
+© 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf GitHub und auf [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url] veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (nenne die Mod, ihren Autor ImmortalSouull und die Seite, von der du sie geladen hast, mit Link) und sie zu Nexus Collections hinzufügen. Neu-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis — Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Español]
+Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta 4 jugadores[/b]: el modo [b]Horda (Survival)[/b] y toda la [b]campaña[/b], con las misiones secundarias. Usa la red propia de Unreal Engine y el cargador de mods [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url].
+
+[color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
+
+[b]Versión actual: v1.0.16[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+
+[size=4][b][color=#c0473a]Instalación (cada jugador)[/color][/b][/size]
+[list=1]
+[*]Cierra el juego, descomprime el archivo de la versión y ejecuta [font=Courier New]install.bat[/font] (encuentra Trepang2 a través de Steam).
+[*]Inicia el juego una vez. Si el mod dice «restart the game once», reinícialo.
+[*]Todos necesitan la misma versión del mod.
+[/list]
+
+[size=4][b][color=#c0473a]Cómo jugar[/color][/b][/size]
+Todo está en un menú: [b]F4[/b] (en el menú principal o en un nivel).
+[list]
+[*][b]HOST[/b] crea una partida, [b]JOIN[/b] se conecta a una dirección, [b]LEAVE[/b] sale; NEXT ARENA elige la arena de Horda.
+[*][b]Modo de red:[/b] IP (el anfitrión abre el [b]puerto UDP 7777[/b], o todos usan Porthole / Radmin VPN / ZeroTier) o Steam (sin abrir puertos: el anfitrión pulsa [b]INVITE (STEAM)[/b] y elige a un amigo en la interfaz de Steam; el amigo acepta o hace clic en el anfitrión en «Steam friends hosting» del menú F4). Cambiar el modo requiere reiniciar el juego.
+[*][b]ENEMY HEALTH:[/b] enemigos más duros con más jugadores (+0..200 % por jugador extra, +50 % por defecto).
+[*][b]LOOK:[/b] cómo te ven los demás — tu ropa del refugio o cualquiera de 300 aspectos de enemigos en 30 facciones, con vista previa.
+[*][b]EXTRAS[/b] (cada jugador los suyos, desactivado = el juego tal cual): regeneración de salud, más armadura, recarga automática, recarga al matar, curación por ejecución, conservar las modificaciones en armas recogidas, recordar los trucos, aleatorizador.
+[*][b]F6:[/b] modificaciones de armas en cualquier lugar; en el refugio misiones, ropa, simulador de combate y trucos; en Horda la tienda.
+[*][b]X:[/b] un marcador para todos. [b]F7:[/b] enviar un informe de errores (ver abajo).
+[/list]
+
+[size=4][b][color=#c0473a]Campaña[/color][/b][/size]
+Juega como siempre: en el refugio o en una misión el anfitrión pulsa [b]F4 → HOST[/b] (el nivel se recarga desde el último punto de control) y los amigos se unen. Vaya adonde vaya la partida del anfitrión (inicio de misión, siguiente nivel, punto de control, reinicio), los amigos lo siguen. Los disparadores de la historia, puertas, terminales, palancas, ascensores y escenas guionizadas son compartidos, las cinemáticas esperan a todos y se ven a la vez, la radio y los subtítulos los oyen todos, y todos ven los marcadores de objetivos. Si caen todos, se vuelve al último punto de control. El final también funciona en cooperativo.
+
+[size=4][b][color=#c0473a]Qué se comparte[/color][/b][/size]
+[list]
+[*]Cada uno juega con su propio personaje completo; enemigos, oleadas y dinero funcionan en el anfitrión.
+[*]Disparos, daño (también a la cabeza) y muertes de enemigos en ambos sentidos; los enemigos atacan a todos.
+[*]Derribado y reanimación en lugar de muerte; en el suelo ves por los ojos de un compañero.
+[*]HUD de Horda, tienda con dinero compartido, recoger armas, dinero por las bajas del compañero, barras de vida de los jefes.
+[*]Recargas, golpes cuerpo a cuerpo, granadas, cambio de arma, linternas (T), cámara lenta (Q) e invisibilidad (E).
+[*]Escudos humanos (agarrar, sujetar, lanzar a un enemigo); el fuego de los compañeros quema a los enemigos reales.
+[*]Los desbloqueos (misiones, objetivos de alto valor, personalización de armas, doble arma) cuentan para cada jugador.
+[*]¿Caíste del mapa o te atascaste? Vuelves con el anfitrión (o F4 → TO THE HOST).
+[/list]
+
+[size=4][b][color=#c0473a]Problemas conocidos[/color][/b][/size]
+[list]
+[*]Aún sin comprobar: las escenas guionizadas de los jefes de principio a fin en cooperativo y unirse por Steam entre dos cuentas reales en todos los casos. Se han informado cuerpos estirados y sonido que desaparece cuando sale un jugador, pero no se ha podido repetir — pulsa F7 cuando ocurra.
+[*]Si no puedes unirte por Steam, el modo IP con Radmin VPN / ZeroTier funciona.
+[*]Detalles de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[/list]
+
+[size=4][b][color=#c0473a]Informes de errores y cierres[/color][/b][/size]
+El mod envía un informe por sí mismo cuando tiene un error, cuando una conexión no se logra en 90 s y en el siguiente inicio tras un cierre del juego (texto del error, registros del mod y del juego, volcado del cierre). Durante el cooperativo también envía la parte nueva de su registro cada 10 minutos (como mucho 4 veces por inicio). Antes se quitan: tu nombre de usuario de Windows, la segunda mitad de las direcciones IP, los SteamID y los nombres de jugadores que conocemos. El volcado es una pequeña copia de la memoria del juego y se envía tal cual. [b]F7[/b] envía un informe de todos los jugadores a la vez, con el mismo número. Para desactivarlo, en [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (todo) o [font=Courier New]auto_logs=0[/font] (solo los registros de sesión).
+
+[size=4][b][color=#c0473a]Licencia[/color][/b][/size]
+© 2026 ImmortalSouull. Todos los derechos reservados — este mod [b]no es de código abierto[/b]. Solo se publica aquí en GitHub y en [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de donde lo descargaste, con enlace) y añadirlo a Nexus Collections. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Condiciones completas: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Português (BR)]
+Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para até 4 jogadores[/b]: o modo [b]Horda (Survival)[/b] e toda a [b]campanha[/b], com as missões secundárias. Usa a rede própria da Unreal Engine e o carregador de mods [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url].
+
+[color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17. Nenhum arquivo do jogo é guardado ou distribuído aqui.[/color]
+
+[b]Versão atual: v1.0.16[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+
+[size=4][b][color=#c0473a]Instalação (cada jogador)[/color][/b][/size]
+[list=1]
+[*]Feche o jogo, descompacte o arquivo da versão e execute [font=Courier New]install.bat[/font] (ele encontra o Trepang2 pela Steam).
+[*]Inicie o jogo uma vez. Se o mod disser "restart the game once", reinicie.
+[*]Todos precisam da mesma versão do mod.
+[/list]
+
+[size=4][b][color=#c0473a]Como jogar[/color][/b][/size]
+Tudo fica em um menu: [b]F4[/b] (no menu principal ou em uma fase).
+[list]
+[*][b]HOST[/b] cria uma partida, [b]JOIN[/b] conecta a um endereço, [b]LEAVE[/b] sai; NEXT ARENA escolhe a arena da Horda.
+[*][b]Modo de rede:[/b] IP (o anfitrião abre a [b]porta UDP 7777[/b], ou todos usam Porthole / Radmin VPN / ZeroTier) ou Steam (sem abrir portas: o anfitrião aperta [b]INVITE (STEAM)[/b] e escolhe um amigo na sobreposição da Steam; o amigo aceita ou clica no anfitrião em "Steam friends hosting" no menu F4). Trocar o modo exige reiniciar o jogo.
+[*][b]ENEMY HEALTH:[/b] inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
+[*][b]LOOK:[/b] como os outros te veem — sua roupa do esconderijo ou qualquer um de 300 visuais de inimigos em 30 facções, com prévia.
+[*][b]EXTRAS[/b] (cada jogador tem os seus, desligado = o jogo como é): regeneração de vida, mais armadura, reabastecimento automático, reabastecimento por abate, cura por execução, manter as modificações em armas pegas, lembrar trapaças, randomizador.
+[*][b]F6:[/b] modificações de armas em qualquer lugar; no esconderijo missões, roupa, simulador de combate e trapaças; na Horda a loja.
+[*][b]X:[/b] um marcador para todos. [b]F7:[/b] enviar um relatório de erro (veja abaixo).
+[/list]
+
+[size=4][b][color=#c0473a]Campanha[/color][/b][/size]
+Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta [b]F4 → HOST[/b] (a fase recarrega do último checkpoint) e os amigos entram. Para onde a partida do anfitrião for (início de missão, próxima fase, checkpoint, reinício), os amigos seguem. Gatilhos da história, portas, terminais, alavancas, elevadores e cenas roteirizadas são compartilhados, as cinemáticas esperam todos e passam para todos ao mesmo tempo, o rádio e as legendas são ouvidos por todos e todos veem os marcadores de objetivo. Se todos caírem, volta-se ao último checkpoint. O final também funciona no cooperativo.
+
+[size=4][b][color=#c0473a]O que é compartilhado[/color][/b][/size]
+[list]
+[*]Cada um joga com o próprio personagem completo; inimigos, ondas e dinheiro rodam no anfitrião.
+[*]Tiros, dano (inclusive na cabeça) e mortes de inimigos nos dois sentidos; os inimigos atacam todos os jogadores.
+[*]Derrubado e reviver em vez de morrer; caído, você vê pelos olhos de um parceiro.
+[*]HUD da Horda, loja com dinheiro compartilhado, pegar armas, dinheiro pelos abates do parceiro, barras de vida dos chefes.
+[*]Recargas, golpes corpo a corpo, granadas, troca de arma, lanternas (T), câmera lenta (Q) e invisibilidade (E).
+[*]Escudos humanos (agarrar, segurar, arremessar um inimigo); o fogo dos parceiros queima os inimigos reais.
+[*]Desbloqueios (missões, alvos de alto valor, personalização de armas, duas armas) contam para cada jogador.
+[*]Caiu do mapa ou ficou preso? Você volta para o anfitrião (ou F4 → TO THE HOST).
+[/list]
+
+[size=4][b][color=#c0473a]Problemas conhecidos[/color][/b][/size]
+[list]
+[*]Ainda não verificado: as cenas roteirizadas dos chefes do início ao fim no cooperativo e entrar pela Steam entre duas contas reais em todos os casos. Foram relatados corpos esticados e som sumindo quando um jogador sai, mas não conseguimos repetir — aperte F7 quando acontecer.
+[*]Se não conseguir entrar pela Steam, o modo IP com Radmin VPN / ZeroTier funciona.
+[*]Detalhes de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[/list]
+
+[size=4][b][color=#c0473a]Relatórios de erros e travamentos[/color][/b][/size]
+O mod envia um relatório sozinho quando tem um erro, quando uma conexão não acontece em 90 s e no próximo início depois de um travamento do jogo (texto do erro, logs do mod e do jogo, despejo do travamento). Durante o cooperativo ele também envia a parte nova do log a cada 10 minutos (no máximo 4 vezes por início). Antes são removidos: seu nome de usuário do Windows, a segunda metade dos endereços IP, os SteamIDs e os nomes de jogadores que conhecemos. O despejo é uma pequena cópia da memória do jogo e é enviado como está. [b]F7[/b] envia um relatório de todos os jogadores ao mesmo tempo, com o mesmo número. Para desligar, em [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (tudo) ou [font=Courier New]auto_logs=0[/font] (só os logs de sessão).
+
+[size=4][b][color=#c0473a]Licença[/color][/b][/size]
+© 2026 ImmortalSouull. Todos os direitos reservados — este mod [b]não é de código aberto[/b]. Ele só é publicado aqui no GitHub e no [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, o autor ImmortalSouull e a página de onde baixou, com link) e adicioná-lo a Nexus Collections. Reenvios, versões modificadas, traduções e reaproveitamento do código precisam da minha permissão — Discord: [b]immortal_souul[/b]. Termos completos: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceiros: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=简体中文]
+一个非官方模组，为 [b]Trepang2[/b] 加入[b]最多 4 人的合作模式[/b]：[b]部落（生存）模式[/b]和完整的[b]剧情战役[/b]（包括支线任务）。 基于虚幻引擎自带的联网功能和模组加载器 [url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url]。
+
+[color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。[/color]
+
+[b]当前版本：v1.0.16[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
+
+[size=4][b][color=#c0473a]安装（每位玩家）[/color][/b][/size]
+[list=1]
+[*]关闭游戏，解压发布包并运行 [font=Courier New]install.bat[/font]（它会通过 Steam 找到 Trepang2）。
+[*]启动一次游戏。如果模组提示 “restart the game once”，请重启游戏。
+[*]所有人需要使用相同的模组版本。
+[/list]
+
+[size=4][b][color=#c0473a]玩法[/color][/b][/size]
+所有功能都在一个菜单里：[b]F4[/b]（主菜单或关卡中都可以）。
+[list]
+[*][b]HOST[/b] 创建游戏，[b]JOIN[/b] 连接到地址，[b]LEAVE[/b] 退出；NEXT ARENA 选择部落模式竞技场。
+[*][b]网络模式：[/b] IP（房主开放 [b]UDP 端口 7777[/b]，或所有人使用 Porthole / Radmin VPN / ZeroTier）或 Steam（无需端口转发： 房主按 [b]INVITE (STEAM)[/b] 并在 Steam 界面中选择好友；好友接受邀请，或在 F4 菜单的 “Steam friends hosting” 中点击房主）。 切换模式后需要重启游戏。
+[*][b]ENEMY HEALTH：[/b] 玩家越多敌人越强（每多一名玩家 +0..200%，默认 +50%）。
+[*][b]LOOK：[/b] 别人看到的你的样子——安全屋服装，或 30 个阵营的 300 种敌人外观之一，可预览。
+[*][b]EXTRAS[/b]（每位玩家各自设置，关闭 = 原版游戏）：生命恢复、更多护甲、自动补给、击杀补给、处决回血、捡起的武器保留配件、 记住作弊设置、随机化。
+[*][b]F6：[/b] 随时改装武器；在安全屋可选任务、服装、战斗模拟器、作弊；在部落模式中打开商店。
+[*][b]X：[/b] 给所有人的标记。[b]F7：[/b] 发送错误报告（见下文）。
+[/list]
+
+[size=4][b][color=#c0473a]战役[/color][/b][/size]
+照常游玩：在安全屋或任务中，房主按 [b]F4 → HOST[/b]（关卡从最近的检查点重新加载），好友加入。无论房主的游戏去往哪里 （开始任务、下一关、检查点、重开），好友都会跟随。剧情触发、门、终端、拉杆、电梯和脚本场景都是共享的，过场动画会等待所有 玩家并同时播放，所有人都能听到无线电和看到字幕，任务标记所有人可见。全员倒地则回到最近的检查点。结局在合作中同样可以完成。
+
+[size=4][b][color=#c0473a]共享内容[/color][/b][/size]
+[list]
+[*]每位玩家操作自己的完整角色；敌人、波次和金钱由房主运行。
+[*]射击、伤害（包括爆头）和敌人死亡双向同步；敌人会攻击每一位玩家。
+[*]倒地与救援代替死亡；倒地时通过队友的视角观战。
+[*]部落模式 HUD、共享金钱的商店、拾取武器、队友击杀也给钱、首领血条。
+[*]换弹、近战、手雷、切换武器、手电（T）、慢动作（Q）和隐身（E）。
+[*]人肉盾牌（抓住、挟持、扔出敌人），队友的火焰会点燃真正的敌人。
+[*]解锁内容（任务、高价值目标、武器改装、双持）对每位玩家都有效。
+[*]掉出地图或卡住？会把你送回房主身边（或 F4 → TO THE HOST）。
+[/list]
+
+[size=4][b][color=#c0473a]已知问题[/color][/b][/size]
+[list]
+[*]尚未验证：在合作中从头到尾打完首领的脚本场景，以及在所有情况下两个真实 Steam 账号之间通过 Steam 加入。有人报告过尸体被 拉伸、玩家离开后声音消失，但我们未能复现——发生时请按 F7。
+[*]如果无法通过 Steam 加入，可以使用 IP 模式加 Radmin VPN / ZeroTier。
+[*]每个版本的详细说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
+[/list]
+
+[size=4][b][color=#c0473a]错误与崩溃报告[/color][/b][/size]
+模组在自身出错、90 秒内未能连接成功，以及游戏崩溃后的下一次启动时，会自动发送报告（错误文本、模组与游戏日志、崩溃转储）。 合作游戏期间，它还会每 10 分钟发送一次日志的新增部分（每次启动最多 4 次）。发送前会删除：你的 Windows 用户名、IP 地址的后半部分、 SteamID 以及我们已知的玩家名。崩溃转储是游戏内存的一小部分副本，会原样发送。[b]F7[/b] 会同时发送所有玩家的报告，编号相同。 关闭方法：在 [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font] 中设置 [font=Courier New]send_reports=0[/font]（全部关闭）或 [font=Courier New]auto_logs=0[/font]（只关闭会话日志）。
+
+[size=4][b][color=#c0473a]许可[/color][/b][/size]
+© 2026 ImmortalSouull。保留所有权利——本模组[b]不是开源的[/b]。它只发布在 GitHub 和 [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]。你可以游玩、在视频和直播中展示（注明模组名、作者 ImmortalSouull 以及下载页面并附链接），也可以加入 Nexus Collections。重新上传、修改版本、翻译和复用代码需要我的许可——Discord：[b]immortal_souul[/b]。完整条款：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]；第三方部分：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url]。
+[/spoiler]
 
 [center][color=#9a948e]Official pages: [url=https://github.com/ImmortalSouull/trepang2-coop]GitHub[/url] · [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url] · more mods: [url=https://www.nexusmods.com/profile/ImmortalSouull/mods]ImmortalSouull[/url][/color][/center]

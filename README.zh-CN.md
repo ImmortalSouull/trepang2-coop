@@ -16,7 +16,7 @@
 
 > 本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。
 
-**当前版本：v1.0.17** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
+**当前版本：v1.0.18** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
 
 ![房主看到队友](screenshots/host_sees_client.png)
 

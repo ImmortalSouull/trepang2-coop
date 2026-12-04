@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.17** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.18** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 

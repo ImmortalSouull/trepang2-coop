@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.18** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.19** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 

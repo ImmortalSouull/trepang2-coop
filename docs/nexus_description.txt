@@ -2,11 +2,12 @@ An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]:
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17. No game files are stored or distributed here.[/color]
 
-[b]Current version: v1.0.17[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v1.0.22[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Install (every player)[/color][/b][/size]
 [list=1]
 [*]Close the game, unpack the release zip and run [font=Courier New]install.bat[/font] (it finds Trepang2 through Steam).
+[*]Linux / Steam Deck (Proton): run [font=Courier New]bash install.sh[/font] instead and set the Steam launch options to [font=Courier New]WINEDLLOVERRIDES="dwmapi=n,b" %command%[/font] (new, not tested on Linux by me yet).
 [*]Start the game once. If the mod says "restart the game once", restart it.
 [*]Everybody needs the same mod version.
 [/list]
@@ -56,11 +57,12 @@ The mod sends a report on its own errors, when a join doesn't get through within
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по замыслу игрока. Он не связан с Trepang Studios / Team17. Файлы игры здесь не хранятся и не распространяются.[/color]
 
-[b]Текущая версия: v1.0.17[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v1.0.22[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Установка (каждому игроку)[/color][/b][/size]
 [list=1]
 [*]Закройте игру, распакуйте архив и запустите [font=Courier New]install.bat[/font] (он сам найдёт Trepang2 через Steam).
+[*]Linux / Steam Deck (Proton): вместо этого запустите [font=Courier New]bash install.sh[/font] и укажите в параметрах запуска Steam [font=Courier New]WINEDLLOVERRIDES="dwmapi=n,b" %command%[/font] (новое, на Linux я ещё не проверял).
 [*]Запустите игру один раз. Если мод напишет «restart the game once», перезапустите её.
 [*]Версия мода должна быть у всех одинаковой.
 [/list]
@@ -111,11 +113,12 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie są tu przechowywane ani rozpowszechniane.[/color]
 
-[b]Aktualna wersja: v1.0.17[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v1.0.22[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalacja (każdy gracz)[/color][/b][/size]
 [list=1]
 [*]Zamknij grę, rozpakuj archiwum i uruchom [font=Courier New]install.bat[/font] (sam znajdzie Trepang2 przez Steam).
+[*]Linux / Steam Deck (Proton): zamiast tego uruchom [font=Courier New]bash install.sh[/font] i ustaw w opcjach uruchamiania Steam [font=Courier New]WINEDLLOVERRIDES="dwmapi=n,b" %command%[/font] (nowe, jeszcze nie testowane przeze mnie na Linuksie).
 [*]Uruchom grę raz. Jeśli mod napisze „restart the game once”, uruchom ją ponownie.
 [*]Wszyscy muszą mieć tę samą wersję moda.
 [/list]
@@ -166,11 +169,12 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
 
-[b]Aktuelle Version: v1.0.17[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktuelle Version: v1.0.22[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Installation (jeder Spieler)[/color][/b][/size]
 [list=1]
 [*]Spiel schließen, das Release-Archiv entpacken und [font=Courier New]install.bat[/font] starten (findet Trepang2 über Steam).
+[*]Linux / Steam Deck (Proton): stattdessen [font=Courier New]bash install.sh[/font] ausführen und als Steam-Startoption [font=Courier New]WINEDLLOVERRIDES="dwmapi=n,b" %command%[/font] setzen (neu, unter Linux noch nicht von mir getestet).
 [*]Das Spiel einmal starten. Meldet die Mod „restart the game once“, starte es neu.
 [*]Alle brauchen dieselbe Mod-Version.
 [/list]
@@ -221,11 +225,12 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 
 [color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
 
-[b]Versión actual: v1.0.17[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versión actual: v1.0.22[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalación (cada jugador)[/color][/b][/size]
 [list=1]
 [*]Cierra el juego, descomprime el archivo de la versión y ejecuta [font=Courier New]install.bat[/font] (encuentra Trepang2 a través de Steam).
+[*]Linux / Steam Deck (Proton): ejecuta [font=Courier New]bash install.sh[/font] en su lugar y pon [font=Courier New]WINEDLLOVERRIDES="dwmapi=n,b" %command%[/font] en las opciones de lanzamiento de Steam (nuevo, aún no probado por mí en Linux).
 [*]Inicia el juego una vez. Si el mod dice «restart the game once», reinícialo.
 [*]Todos necesitan la misma versión del mod.
 [/list]
@@ -276,11 +281,12 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 
 [color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17. Nenhum arquivo do jogo é guardado ou distribuído aqui.[/color]
 
-[b]Versão atual: v1.0.17[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versão atual: v1.0.22[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalação (cada jogador)[/color][/b][/size]
 [list=1]
 [*]Feche o jogo, descompacte o arquivo da versão e execute [font=Courier New]install.bat[/font] (ele encontra o Trepang2 pela Steam).
+[*]Linux / Steam Deck (Proton): execute [font=Courier New]bash install.sh[/font] no lugar e coloque [font=Courier New]WINEDLLOVERRIDES="dwmapi=n,b" %command%[/font] nas opções de inicialização da Steam (novo, ainda não testado por mim no Linux).
 [*]Inicie o jogo uma vez. Se o mod disser "restart the game once", reinicie.
 [*]Todos precisam da mesma versão do mod.
 [/list]
@@ -331,11 +337,12 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 
 [color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。[/color]
 
-[b]当前版本：v1.0.17[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
+[b]当前版本：v1.0.22[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
 
 [size=4][b][color=#c0473a]安装（每位玩家）[/color][/b][/size]
 [list=1]
 [*]关闭游戏，解压发布包并运行 [font=Courier New]install.bat[/font]（它会通过 Steam 找到 Trepang2）。
+[*]Linux / Steam Deck（Proton）：改为运行 [font=Courier New]bash install.sh[/font]，并在 Steam 启动选项中填写 [font=Courier New]WINEDLLOVERRIDES="dwmapi=n,b" %command%[/font]（新功能，我还没在 Linux 上测试过）。
 [*]启动一次游戏。如果模组提示 “restart the game once”，请重启游戏。
 [*]所有人需要使用相同的模组版本。
 [/list]

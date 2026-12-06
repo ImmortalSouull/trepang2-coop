@@ -24,6 +24,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 
 ## Instalação (cada jogador)
 1. Feche o jogo, descompacte o arquivo da versão e execute `install.bat` (ele encontra o Trepang2 pela Steam).
+   Linux / Steam Deck (Proton): execute `bash install.sh` no lugar e coloque `WINEDLLOVERRIDES="dwmapi=n,b" %command%` nas opções de inicialização da Steam (novo, ainda não testado por mim no Linux).
 2. Inicie o jogo uma vez. Se o mod disser "restart the game once", reinicie.
 3. Todos precisam da mesma versão do mod.
 

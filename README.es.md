@@ -24,6 +24,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 
 ## Instalación (cada jugador)
 1. Cierra el juego, descomprime el archivo de la versión y ejecuta `install.bat` (encuentra Trepang2 a través de Steam).
+   Linux / Steam Deck (Proton): ejecuta `bash install.sh` en su lugar y pon `WINEDLLOVERRIDES="dwmapi=n,b" %command%` en las opciones de lanzamiento de Steam (nuevo, aún no probado por mí en Linux).
 2. Inicia el juego una vez. Si el mod dice «restart the game once», reinícialo.
 3. Todos necesitan la misma versión del mod.
 

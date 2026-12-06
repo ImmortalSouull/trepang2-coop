@@ -18,12 +18,13 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.21** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.22** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
 ## Install (every player)
 1. Close the game, unpack the release zip and run `install.bat` (it finds Trepang2 through Steam).
+   Linux / Steam Deck (Proton): run `bash install.sh` instead and set the Steam launch options to `WINEDLLOVERRIDES="dwmapi=n,b" %command%` (new, not tested on Linux by me yet).
 2. Start the game once. If the mod says "restart the game once", restart it.
 3. Everybody needs the same mod version.
 

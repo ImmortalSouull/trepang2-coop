@@ -24,6 +24,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 
 ## Instalacja (każdy gracz)
 1. Zamknij grę, rozpakuj archiwum i uruchom `install.bat` (sam znajdzie Trepang2 przez Steam).
+   Linux / Steam Deck (Proton): zamiast tego uruchom `bash install.sh` i ustaw w opcjach uruchamiania Steam `WINEDLLOVERRIDES="dwmapi=n,b" %command%` (nowe, jeszcze nie testowane przeze mnie na Linuksie).
 2. Uruchom grę raz. Jeśli mod napisze „restart the game once”, uruchom ją ponownie.
 3. Wszyscy muszą mieć tę samą wersję moda.
 

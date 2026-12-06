@@ -22,6 +22,7 @@
 
 ## 安装（每位玩家）
 1. 关闭游戏，解压发布包并运行 `install.bat`（它会通过 Steam 找到 Trepang2）。
+   Linux / Steam Deck（Proton）：改为运行 `bash install.sh`，并在 Steam 启动选项中填写 `WINEDLLOVERRIDES="dwmapi=n,b" %command%`（新功能，我还没在 Linux 上测试过）。
 2. 启动一次游戏。如果模组提示 “restart the game once”，请重启游戏。
 3. 所有人需要使用相同的模组版本。
 

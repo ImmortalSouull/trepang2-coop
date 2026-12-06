@@ -24,6 +24,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 
 ## Installation (jeder Spieler)
 1. Spiel schließen, das Release-Archiv entpacken und `install.bat` starten (findet Trepang2 über Steam).
+   Linux / Steam Deck (Proton): stattdessen `bash install.sh` ausführen und als Steam-Startoption `WINEDLLOVERRIDES="dwmapi=n,b" %command%` setzen (neu, unter Linux noch nicht von mir getestet).
 2. Das Spiel einmal starten. Meldet die Mod „restart the game once“, starte es neu.
 3. Alle brauchen dieselbe Mod-Version.
 

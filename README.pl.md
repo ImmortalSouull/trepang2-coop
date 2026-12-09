@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.20** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.29** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -27,6 +27,9 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
    Linux / Steam Deck (Proton): zamiast tego uruchom `bash install.sh` i ustaw w opcjach uruchamiania Steam `WINEDLLOVERRIDES="dwmapi=n,b" %command%` (nowe, jeszcze nie testowane przeze mnie na Linuksie).
 2. Uruchom grę raz. Jeśli mod napisze „restart the game once”, uruchom ją ponownie.
 3. Wszyscy muszą mieć tę samą wersję moda.
+- **Odinstalowanie:** uruchom `uninstall.bat` z archiwum. Loader UE4SS zostaje, jeśli korzysta z niego jeszcze inny mod na UE4SS (np. DeadPixel).
+- **Razem z DeadPixel:** oba mody można zainstalować w tej samej grze w dowolnej kolejności (DeadPixel 1.1.3 lub nowszy).
+  Korzystają z jednego UE4SS, a każdy instalator dodaje tylko własne ustawienia. W sesji kooperacji DeadPixel na razie sam się wyłącza.
 
 ## Jak grać
 Wszystko jest w jednym menu: **F4** (w menu głównym albo na poziomie).

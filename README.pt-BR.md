@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.20** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.29** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -27,6 +27,9 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
    Linux / Steam Deck (Proton): execute `bash install.sh` no lugar e coloque `WINEDLLOVERRIDES="dwmapi=n,b" %command%` nas opções de inicialização da Steam (novo, ainda não testado por mim no Linux).
 2. Inicie o jogo uma vez. Se o mod disser "restart the game once", reinicie.
 3. Todos precisam da mesma versão do mod.
+- **Desinstalar:** execute `uninstall.bat` do arquivo. O carregador UE4SS fica se outro mod de UE4SS (por exemplo, DeadPixel) ainda o usa.
+- **Com o DeadPixel:** os dois mods podem ser instalados no mesmo jogo em qualquer ordem (DeadPixel 1.1.3 ou mais novo).
+  Eles compartilham um único UE4SS, e cada instalador só adiciona as próprias configurações. Numa sessão co-op, o DeadPixel por enquanto se desliga sozinho.
 
 ## Como jogar
 Tudo fica em um menu: **F4** (no menu principal ou em uma fase).

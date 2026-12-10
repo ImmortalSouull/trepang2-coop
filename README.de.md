@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.30** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.31** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -28,8 +28,11 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 2. Das Spiel einmal starten. Meldet die Mod „restart the game once“, starte es neu.
 3. Alle brauchen dieselbe Mod-Version.
 - **Deinstallieren:** `uninstall.bat` aus dem Archiv starten. Der UE4SS-Loader bleibt, wenn noch eine andere UE4SS-Mod (z. B. DeadPixel) ihn nutzt.
-- **Zusammen mit DeadPixel:** Beide Mods lassen sich in beliebiger Reihenfolge ins selbe Spiel installieren (DeadPixel 1.1.3
-  oder neuer). Sie teilen sich ein UE4SS, und jeder Installer fügt nur seine eigenen Einstellungen hinzu. In einer Koop-Sitzung schaltet sich DeadPixel vorerst selbst ab.
+- **Zusammen mit DeadPixel:** Beide Mods lassen sich in beliebiger Reihenfolge ins selbe Spiel installieren. Sie teilen
+  sich ein UE4SS, und jeder Installer fügt nur seine eigenen Einstellungen hinzu. **DeadPixel-Koop** (jeder Spieler
+  braucht DeadPixel 1.2.0+ und Trepang2 Co-op 1.0.31+): Die Minecraft-Welt des Hosts wird geteilt, das Minecraft der
+  Mitspieler tritt ihr von selbst bei; IP-Modus oder ein VPN, der Host öffnet zusätzlich TCP 25565. Die Netzwerkzeile
+  im F4-Menü zeigt Port / Adresse von DeadPixels Minecraft. Steam-Modus: noch nicht.
 
 ## Spielen
 Alles ist in einem Menü: **F4** (im Hauptmenü oder in einem Level).

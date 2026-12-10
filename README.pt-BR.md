@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.30** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.31** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -28,8 +28,11 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 2. Inicie o jogo uma vez. Se o mod disser "restart the game once", reinicie.
 3. Todos precisam da mesma versão do mod.
 - **Desinstalar:** execute `uninstall.bat` do arquivo. O carregador UE4SS fica se outro mod de UE4SS (por exemplo, DeadPixel) ainda o usa.
-- **Com o DeadPixel:** os dois mods podem ser instalados no mesmo jogo em qualquer ordem (DeadPixel 1.1.3 ou mais novo).
-  Eles compartilham um único UE4SS, e cada instalador só adiciona as próprias configurações. Numa sessão co-op, o DeadPixel por enquanto se desliga sozinho.
+- **Com o DeadPixel:** os dois mods podem ser instalados no mesmo jogo em qualquer ordem. Eles compartilham um único
+  UE4SS, e cada instalador só adiciona as próprias configurações. **Co-op do DeadPixel** (cada jogador precisa do
+  DeadPixel 1.2.0+ e do Trepang2 Co-op 1.0.31+): o mundo do Minecraft do anfitrião é compartilhado e o Minecraft dos
+  parceiros entra nele sozinho; modo IP ou uma VPN, e o anfitrião também abre a TCP 25565. A linha de rede do menu F4
+  mostra a porta / o endereço do Minecraft do DeadPixel. Modo Steam: ainda não.
 
 ## Como jogar
 Tudo fica em um menu: **F4** (no menu principal ou em uma fase).

@@ -2,7 +2,7 @@ An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]:
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17. No game files are stored or distributed here.[/color]
 
-[b]Current version: v1.0.30[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v1.0.31[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Install (every player)[/color][/b][/size]
 [list=1]
@@ -12,7 +12,7 @@ An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]:
 [/list]
 [list]
 [*][b]Uninstall:[/b] run [font=Courier New]uninstall.bat[/font] from the zip. The UE4SS loader stays if another UE4SS mod (e.g. DeadPixel) still uses it.
-[*][b]With DeadPixel:[/b] both mods can be installed into the same game in either order (DeadPixel 1.1.3 or newer). They share one UE4SS, and each installer only adds its own settings. Inside a co-op session DeadPixel switches itself off for now.
+[*][b]With DeadPixel:[/b] both mods can be installed into the same game in either order. They share one UE4SS, and each installer only adds its own settings. [b]DeadPixel co-op[/b] (DeadPixel 1.2.0+ and Trepang2 Co-op 1.0.31+ for every player): the host's Minecraft world is shared, partners' Minecraft joins it by itself; IP mode or a VPN, the host also opens TCP 25565. The F4 menu's network line shows DeadPixel's Minecraft port / address. Steam mode: not yet.
 [/list]
 
 [size=4][b][color=#c0473a]Play[/color][/b][/size]
@@ -61,7 +61,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по замыслу игрока. Он не связан с Trepang Studios / Team17. Файлы игры здесь не хранятся и не распространяются.[/color]
 
-[b]Текущая версия: v1.0.30[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v1.0.31[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Установка (каждому игроку)[/color][/b][/size]
 [list=1]
@@ -71,7 +71,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 [/list]
 [list]
 [*][b]Удаление:[/b] запустите [font=Courier New]uninstall.bat[/font] из архива. Загрузчик UE4SS остаётся, если им пользуется ещё один мод на UE4SS (например, DeadPixel).
-[*][b]Вместе с DeadPixel:[/b] оба мода ставятся в одну игру в любом порядке (DeadPixel 1.1.3 или новее). У них общий UE4SS, и каждый установщик добавляет только свои настройки. В кооп-сессии DeadPixel пока выключается сам.
+[*][b]Вместе с DeadPixel:[/b] оба мода ставятся в одну игру в любом порядке. У них общий UE4SS, и каждый установщик добавляет только свои настройки. [b]Кооператив DeadPixel[/b] (у каждого игрока DeadPixel 1.2.0+ и Trepang2 Co-op 1.0.31+): мир Minecraft хоста общий, Minecraft напарников подключается к нему сам; режим IP или VPN, хост открывает ещё TCP 25565. Строка сети в меню F4 показывает порт / адрес Minecraft для DeadPixel. Режим Steam: пока нет.
 [/list]
 
 [size=4][b][color=#c0473a]Как играть[/color][/b][/size]
@@ -121,7 +121,7 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie są tu przechowywane ani rozpowszechniane.[/color]
 
-[b]Aktualna wersja: v1.0.30[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v1.0.31[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalacja (każdy gracz)[/color][/b][/size]
 [list=1]
@@ -131,7 +131,7 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 [/list]
 [list]
 [*][b]Odinstalowanie:[/b] uruchom [font=Courier New]uninstall.bat[/font] z archiwum. Loader UE4SS zostaje, jeśli korzysta z niego jeszcze inny mod na UE4SS (np. DeadPixel).
-[*][b]Razem z DeadPixel:[/b] oba mody można zainstalować w tej samej grze w dowolnej kolejności (DeadPixel 1.1.3 lub nowszy). Korzystają z jednego UE4SS, a każdy instalator dodaje tylko własne ustawienia. W sesji kooperacji DeadPixel na razie sam się wyłącza.
+[*][b]Razem z DeadPixel:[/b] oba mody można zainstalować w tej samej grze w dowolnej kolejności. Korzystają z jednego UE4SS, a każdy instalator dodaje tylko własne ustawienia. [b]Kooperacja w DeadPixel[/b] (każdy gracz potrzebuje DeadPixel 1.2.0+ i Trepang2 Co-op 1.0.31+): świat Minecrafta hosta jest wspólny, Minecraft partnerów sam do niego dołącza; tryb IP lub VPN, host otwiera też TCP 25565. Linia sieci w menu F4 pokazuje port / adres Minecrafta dla DeadPixel. Tryb Steam: jeszcze nie.
 [/list]
 
 [size=4][b][color=#c0473a]Jak grać[/color][/b][/size]
@@ -181,7 +181,7 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
 
-[b]Aktuelle Version: v1.0.30[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktuelle Version: v1.0.31[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Installation (jeder Spieler)[/color][/b][/size]
 [list=1]
@@ -191,7 +191,7 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 [/list]
 [list]
 [*][b]Deinstallieren:[/b] [font=Courier New]uninstall.bat[/font] aus dem Archiv starten. Der UE4SS-Loader bleibt, wenn noch eine andere UE4SS-Mod (z. B. DeadPixel) ihn nutzt.
-[*][b]Zusammen mit DeadPixel:[/b] Beide Mods lassen sich in beliebiger Reihenfolge ins selbe Spiel installieren (DeadPixel 1.1.3 oder neuer). Sie teilen sich ein UE4SS, und jeder Installer fügt nur seine eigenen Einstellungen hinzu. In einer Koop-Sitzung schaltet sich DeadPixel vorerst selbst ab.
+[*][b]Zusammen mit DeadPixel:[/b] Beide Mods lassen sich in beliebiger Reihenfolge ins selbe Spiel installieren. Sie teilen sich ein UE4SS, und jeder Installer fügt nur seine eigenen Einstellungen hinzu. [b]DeadPixel-Koop[/b] (jeder Spieler braucht DeadPixel 1.2.0+ und Trepang2 Co-op 1.0.31+): Die Minecraft-Welt des Hosts wird geteilt, das Minecraft der Mitspieler tritt ihr von selbst bei; IP-Modus oder ein VPN, der Host öffnet zusätzlich TCP 25565. Die Netzwerkzeile im F4-Menü zeigt Port / Adresse von DeadPixels Minecraft. Steam-Modus: noch nicht.
 [/list]
 
 [size=4][b][color=#c0473a]Spielen[/color][/b][/size]
@@ -241,7 +241,7 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 
 [color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
 
-[b]Versión actual: v1.0.30[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versión actual: v1.0.31[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalación (cada jugador)[/color][/b][/size]
 [list=1]
@@ -251,7 +251,7 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 [/list]
 [list]
 [*][b]Desinstalar:[/b] ejecuta [font=Courier New]uninstall.bat[/font] del archivo. El cargador UE4SS se queda si otro mod de UE4SS (p. ej., DeadPixel) todavía lo usa.
-[*][b]Con DeadPixel:[/b] los dos mods se pueden instalar en el mismo juego en cualquier orden (DeadPixel 1.1.3 o posterior). Comparten un mismo UE4SS y cada instalador solo añade sus propios ajustes. En una partida cooperativa, DeadPixel por ahora se desactiva solo.
+[*][b]Con DeadPixel:[/b] los dos mods se pueden instalar en el mismo juego en cualquier orden. Comparten un mismo UE4SS y cada instalador solo añade sus propios ajustes. [b]Cooperativo de DeadPixel[/b] (cada jugador necesita DeadPixel 1.2.0+ y Trepang2 Co-op 1.0.31+): el mundo de Minecraft del anfitrión es compartido y el Minecraft de los compañeros se une solo; modo IP o una VPN, y el anfitrión abre además TCP 25565. La línea de red del menú F4 muestra el puerto / la dirección del Minecraft de DeadPixel. Modo Steam: todavía no.
 [/list]
 
 [size=4][b][color=#c0473a]Cómo jugar[/color][/b][/size]
@@ -301,7 +301,7 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 
 [color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17. Nenhum arquivo do jogo é guardado ou distribuído aqui.[/color]
 
-[b]Versão atual: v1.0.30[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versão atual: v1.0.31[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalação (cada jogador)[/color][/b][/size]
 [list=1]
@@ -311,7 +311,7 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 [/list]
 [list]
 [*][b]Desinstalar:[/b] execute [font=Courier New]uninstall.bat[/font] do arquivo. O carregador UE4SS fica se outro mod de UE4SS (por exemplo, DeadPixel) ainda o usa.
-[*][b]Com o DeadPixel:[/b] os dois mods podem ser instalados no mesmo jogo em qualquer ordem (DeadPixel 1.1.3 ou mais novo). Eles compartilham um único UE4SS, e cada instalador só adiciona as próprias configurações. Numa sessão co-op, o DeadPixel por enquanto se desliga sozinho.
+[*][b]Com o DeadPixel:[/b] os dois mods podem ser instalados no mesmo jogo em qualquer ordem. Eles compartilham um único UE4SS, e cada instalador só adiciona as próprias configurações. [b]Co-op do DeadPixel[/b] (cada jogador precisa do DeadPixel 1.2.0+ e do Trepang2 Co-op 1.0.31+): o mundo do Minecraft do anfitrião é compartilhado e o Minecraft dos parceiros entra nele sozinho; modo IP ou uma VPN, e o anfitrião também abre a TCP 25565. A linha de rede do menu F4 mostra a porta / o endereço do Minecraft do DeadPixel. Modo Steam: ainda não.
 [/list]
 
 [size=4][b][color=#c0473a]Como jogar[/color][/b][/size]
@@ -361,7 +361,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 
 [color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。[/color]
 
-[b]当前版本：v1.0.30[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
+[b]当前版本：v1.0.31[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
 
 [size=4][b][color=#c0473a]安装（每位玩家）[/color][/b][/size]
 [list=1]
@@ -371,7 +371,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 [/list]
 [list]
 [*][b]卸载：[/b] 运行压缩包里的 [font=Courier New]uninstall.bat[/font]。如果还有别的 UE4SS 模组（例如 DeadPixel）在用 UE4SS 加载器，它会保留。
-[*][b]与 DeadPixel 一起使用：[/b] 两个模组可以按任意顺序装进同一个游戏（DeadPixel 需 1.1.3 或更新）。它们共用同一个 UE4SS，每个安装程序只添加自己的设置。在联机会话中 DeadPixel 暂时会自动关闭。
+[*][b]与 DeadPixel 一起使用：[/b] 两个模组可以按任意顺序装进同一个游戏。它们共用同一个 UE4SS，每个安装程序只添加自己的设置。 [b]DeadPixel 联机[/b]（每位玩家都需要 DeadPixel 1.2.0+ 和 Trepang2 Co-op 1.0.31+）：主机的 Minecraft 世界由大家共享， 队友的 Minecraft 会自动加入；需要 IP 模式或 VPN，主机还要开放 TCP 25565。F4 菜单的网络一行会显示 DeadPixel 的 Minecraft 端口 / 地址。Steam 模式：暂不支持。
 [/list]
 
 [size=4][b][color=#c0473a]玩法[/color][/b][/size]

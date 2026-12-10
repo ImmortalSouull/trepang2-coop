@@ -18,7 +18,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.30** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.31** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
@@ -28,8 +28,10 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 2. Start the game once. If the mod says "restart the game once", restart it.
 3. Everybody needs the same mod version.
 - **Uninstall:** run `uninstall.bat` from the zip. The UE4SS loader stays if another UE4SS mod (e.g. DeadPixel) still uses it.
-- **With DeadPixel:** both mods can be installed into the same game in either order (DeadPixel 1.1.3 or newer). They
-  share one UE4SS, and each installer only adds its own settings. Inside a co-op session DeadPixel switches itself off for now.
+- **With DeadPixel:** both mods can be installed into the same game in either order. They share one UE4SS, and each
+  installer only adds its own settings. **DeadPixel co-op** (DeadPixel 1.2.0+ and Trepang2 Co-op 1.0.31+ for every
+  player): the host's Minecraft world is shared, partners' Minecraft joins it by itself; IP mode or a VPN, the host
+  also opens TCP 25565. The F4 menu's network line shows DeadPixel's Minecraft port / address. Steam mode: not yet.
 
 ## Play
 Everything is in one menu: **F4** (in the main menu or in a level).

@@ -16,7 +16,7 @@
 
 > 本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。
 
-**当前版本：v1.0.30** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
+**当前版本：v1.0.31** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
 
 ![房主看到队友](screenshots/host_sees_client.png)
 
@@ -26,8 +26,10 @@
 2. 启动一次游戏。如果模组提示 “restart the game once”，请重启游戏。
 3. 所有人需要使用相同的模组版本。
 - **卸载：** 运行压缩包里的 `uninstall.bat`。如果还有别的 UE4SS 模组（例如 DeadPixel）在用 UE4SS 加载器，它会保留。
-- **与 DeadPixel 一起使用：** 两个模组可以按任意顺序装进同一个游戏（DeadPixel 需 1.1.3 或更新）。它们共用同一个
-  UE4SS，每个安装程序只添加自己的设置。在联机会话中 DeadPixel 暂时会自动关闭。
+- **与 DeadPixel 一起使用：** 两个模组可以按任意顺序装进同一个游戏。它们共用同一个 UE4SS，每个安装程序只添加自己的设置。
+  **DeadPixel 联机**（每位玩家都需要 DeadPixel 1.2.0+ 和 Trepang2 Co-op 1.0.31+）：主机的 Minecraft 世界由大家共享，
+  队友的 Minecraft 会自动加入；需要 IP 模式或 VPN，主机还要开放 TCP 25565。F4 菜单的网络一行会显示 DeadPixel 的
+  Minecraft 端口 / 地址。Steam 模式：暂不支持。
 
 ## 玩法
 所有功能都在一个菜单里：**F4**（主菜单或关卡中都可以）。

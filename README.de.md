@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.29** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.30** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -38,6 +38,10 @@ Alles ist in einem Menü: **F4** (im Hauptmenü oder in einem Level).
   Steam (keine Portfreigabe: Der Host drückt **INVITE (STEAM)** und wählt einen Freund im Steam-Overlay; der Freund
   nimmt an oder klickt im F4-Menü unter „Steam friends hosting“ auf den Host). Nach dem Wechsel das Spiel neu starten.
 - **ENEMY HEALTH:** zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
+- **PVP** (neu in v1.0.30, schaltet der Host, standardmäßig aus): Schüsse, Nahkampf, Dropkicks und Granaten der Spieler
+  verletzen sich gegenseitig (Kopftreffer zählen). Wer von einem Spieler getötet wird, steht 5 s später mit voller
+  Gesundheit wieder auf – ohne Wiederbeleben, ohne Neustart; Kills stehen in der F4-Spielerliste. Aus = gar kein
+  Eigenbeschuss. Auch `pvp=1` in config.txt.
 - **LOOK:** wie dich die anderen sehen — dein Safehouse-Outfit oder eines von 300 Gegner-Aussehen aus 30 Fraktionen, mit Vorschau.
 - **EXTRAS** (jeder Spieler für sich, aus = Spiel wie gewohnt): Gesundheitsregeneration, mehr Rüstung, automatisches
   Nachfüllen, Nachfüllen bei Kills, Heilung bei Exekutionen, Waffenmods auf aufgehobenen Waffen behalten, Cheats

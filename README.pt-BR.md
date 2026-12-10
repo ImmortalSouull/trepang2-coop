@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.29** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.30** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -38,6 +38,9 @@ Tudo fica em um menu: **F4** (no menu principal ou em uma fase).
   (sem abrir portas: o anfitrião aperta **INVITE (STEAM)** e escolhe um amigo na sobreposição da Steam; o amigo aceita ou
   clica no anfitrião em "Steam friends hosting" no menu F4). Trocar o modo exige reiniciar o jogo.
 - **ENEMY HEALTH:** inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
+- **PVP** (novo na v1.0.30, o anfitrião liga, desligado por padrão): tiros, golpes, voadoras e granadas dos jogadores
+  ferem uns aos outros (tiros na cabeça contam). Quem é morto por outro jogador volta de pé com a vida cheia 5 s depois,
+  sem reviver e sem reiniciar; as mortes aparecem na lista de jogadores do F4. Desligado = nada de fogo amigo. Também `pvp=1` no config.txt.
 - **LOOK:** como os outros te veem — sua roupa do esconderijo ou qualquer um de 300 visuais de inimigos em 30 facções, com prévia.
 - **EXTRAS** (cada jogador tem os seus, desligado = o jogo como é): regeneração de vida, mais armadura, reabastecimento
   automático, reabastecimento por abate, cura por execução, manter as modificações em armas pegas, lembrar trapaças,

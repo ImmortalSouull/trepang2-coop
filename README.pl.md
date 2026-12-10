@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.29** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.30** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -38,6 +38,9 @@ Wszystko jest w jednym menu: **F4** (w menu głównym albo na poziomie).
   (bez przekierowania portów: host klika **INVITE (STEAM)** i wybiera znajomego w nakładce Steam; znajomy przyjmuje
   zaproszenie albo klika hosta na liście „Steam friends hosting” w menu F4). Zmiana trybu wymaga restartu gry.
 - **ENEMY HEALTH:** twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
+- **PVP** (nowość w v1.0.30, włącza host, domyślnie wyłączone): strzały, ciosy, kopnięcia z wyskoku i granaty graczy
+  ranią się nawzajem (strzały w głowę się liczą). Gracz zabity przez innego gracza po 5 s wstaje z pełnym zdrowiem —
+  bez podnoszenia i bez restartu; zabójstwa widać na liście graczy F4. Wyłączone = żadnego ognia w swoich. Także `pvp=1` w config.txt.
 - **LOOK:** jak widzą cię inni — strój z kryjówki albo dowolny z 300 wyglądów wrogów z 30 frakcji, z podglądem.
 - **EXTRAS** (każdy gracz ma własne, „wył.” = gra bez zmian): regeneracja zdrowia, więcej pancerza, automatyczne
   uzupełnianie, uzupełnianie za zabójstwo, leczenie za egzekucję, zachowanie modyfikacji na podniesionej broni,

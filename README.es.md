@@ -18,7 +18,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 > El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se
 > guardan ni se distribuyen archivos del juego.
 
-**Versión actual: v1.0.29** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
+**Versión actual: v1.0.30** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
 
 ![El anfitrión ve al compañero](screenshots/host_sees_client.png)
 
@@ -38,6 +38,10 @@ Todo está en un menú: **F4** (en el menú principal o en un nivel).
   (sin abrir puertos: el anfitrión pulsa **INVITE (STEAM)** y elige a un amigo en la interfaz de Steam; el amigo acepta
   o hace clic en el anfitrión en «Steam friends hosting» del menú F4). Cambiar el modo requiere reiniciar el juego.
 - **ENEMY HEALTH:** enemigos más duros con más jugadores (+0..200 % por jugador extra, +50 % por defecto).
+- **PVP** (nuevo en v1.0.30, lo activa el anfitrión, desactivado por defecto): los disparos, golpes, patadas voladoras
+  y granadas de los jugadores se hieren entre sí (los disparos a la cabeza cuentan). Quien muere a manos de otro jugador
+  vuelve a estar de pie con la salud completa 5 s después, sin reanimar ni reiniciar; las bajas aparecen en la lista
+  de jugadores de F4. Desactivado = nada de fuego amigo. También `pvp=1` en config.txt.
 - **LOOK:** cómo te ven los demás — tu ropa del refugio o cualquiera de 300 aspectos de enemigos en 30 facciones, con vista previa.
 - **EXTRAS** (cada jugador los suyos, desactivado = el juego tal cual): regeneración de salud, más armadura, recarga
   automática, recarga al matar, curación por ejecución, conservar las modificaciones en armas recogidas, recordar los

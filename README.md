@@ -18,7 +18,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.29** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.30** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
@@ -38,6 +38,9 @@ Everything is in one menu: **F4** (in the main menu or in a level).
   Steam (no port forwarding: the host presses **INVITE (STEAM)** and picks a friend in the Steam overlay; the friend
   accepts, or clicks the host under "Steam friends hosting" in the F4 menu). Switching the mode needs a game restart.
 - **ENEMY HEALTH:** tougher enemies for more players (+0..200% per extra player, default +50%).
+- **PVP** (new in v1.0.30, the host's switch, off by default): players' shots, melee, dropkicks and grenades hurt
+  each other (headshots count). A player killed by another is back on their feet with full health 5 s later - no
+  revive, no restart; kills show in the F4 player list. Off = no friendly fire at all. Also `pvp=1` in config.txt.
 - **LOOK:** how the others see you — your safehouse outfit or any of 300 enemy looks in 30 factions, with a preview.
 - **EXTRAS** (each player's own, off = the game as it is): health regen, more armour, auto resupply, resupply on kill,
   heal on execution, keep weapon mods on picked-up guns, remember cheats, randomizer.

@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.31** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.32** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -73,6 +73,9 @@ Gdy wszyscy padną — powrót do ostatniego punktu kontrolnego. Zakończenie te
   dwoma prawdziwymi kontami we wszystkich wariantach. Zgłaszano rozciągnięte ciała i znikający dźwięk po wyjściu gracza,
   ale nie udało się tego powtórzyć — wciśnij F7, gdy to się stanie.
 - Jeśli dołączanie przez Steam nie działa, działa tryb IP z Radmin VPN / ZeroTier.
+- Gra zamyka się zaraz po uruchomieniu po instalacji innego moda: w folderze `CPPFPS\Binaries\Win64` ten sam loader
+  DLL może leżeć pod dwiema nazwami (np. `version.dll` i `winmm.dll`). Instalator o tym ostrzega (od v1.0.32);
+  zostaw ten, którego wymaga drugi mod, a drugi przemianuj na `.off`.
 - Szczegóły każdej wersji: [docs/releases](docs/releases).
 
 ## Raporty o błędach i awariach

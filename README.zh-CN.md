@@ -16,7 +16,7 @@
 
 > 本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。
 
-**当前版本：v1.0.31** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
+**当前版本：v1.0.32** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
 
 ![房主看到队友](screenshots/host_sees_client.png)
 
@@ -65,6 +65,8 @@
 - 尚未验证：在合作中从头到尾打完首领的脚本场景，以及在所有情况下两个真实 Steam 账号之间通过 Steam 加入。有人报告过尸体被
   拉伸、玩家离开后声音消失，但我们未能复现——发生时请按 F7。
 - 如果无法通过 Steam 加入，可以使用 IP 模式加 Radmin VPN / ZeroTier。
+- 安装其他模组后游戏一启动就崩溃：游戏的 `CPPFPS\Binaries\Win64` 文件夹里可能有同一个 DLL 加载器的两个名字
+  （例如 `version.dll` 和 `winmm.dll`）。安装程序会提示（v1.0.32 起）；保留另一个模组需要的那个，把另一个改名为 `.off`。
 - 每个版本的详细说明：[docs/releases](docs/releases)。
 
 ## 错误与崩溃报告

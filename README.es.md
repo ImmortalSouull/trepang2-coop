@@ -18,7 +18,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 > El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se
 > guardan ni se distribuyen archivos del juego.
 
-**Versión actual: v1.0.31** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
+**Versión actual: v1.0.32** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
 
 ![El anfitrión ve al compañero](screenshots/host_sees_client.png)
 
@@ -75,6 +75,9 @@ El final también funciona en cooperativo.
   cuentas reales en todos los casos. Se han informado cuerpos estirados y sonido que desaparece cuando sale un jugador,
   pero no se ha podido repetir — pulsa F7 cuando ocurra.
 - Si no puedes unirte por Steam, el modo IP con Radmin VPN / ZeroTier funciona.
+- El juego se cierra nada más arrancar tras instalar otro mod: puede que en la carpeta `CPPFPS\Binaries\Win64` esté
+  el mismo cargador DLL con dos nombres (p. ej. `version.dll` y `winmm.dll`). El instalador lo avisa (desde v1.0.32);
+  deja el que pide el otro mod y renombra el segundo a `.off`.
 - Detalles de cada versión: [docs/releases](docs/releases).
 
 ## Informes de errores y cierres

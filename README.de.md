@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.31** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.32** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -74,6 +74,9 @@ Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoi
   Konten in allen Varianten. Gemeldet, aber nicht nachgestellt: gedehnte Körper und verschwundener Ton, wenn ein Spieler
   geht — drück F7, wenn es passiert.
 - Klappt der Steam-Beitritt nicht, funktioniert der IP-Modus mit Radmin VPN / ZeroTier.
+- Das Spiel stürzt direkt beim Start ab, nachdem ein anderer Mod installiert wurde: Im Ordner `CPPFPS\Binaries\Win64`
+  liegt vielleicht derselbe DLL-Loader unter zwei Namen (z. B. `version.dll` und `winmm.dll`). Der Installer warnt
+  davor (ab v1.0.32); behalte den, den der andere Mod verlangt, und benenne den zweiten in `.off` um.
 - Details zu jeder Version: [docs/releases](docs/releases).
 
 ## Fehler- und Absturzberichte

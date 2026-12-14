@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.31** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.32** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -74,6 +74,9 @@ no cooperativo.
   contas reais em todos os casos. Foram relatados corpos esticados e som sumindo quando um jogador sai, mas não
   conseguimos repetir — aperte F7 quando acontecer.
 - Se não conseguir entrar pela Steam, o modo IP com Radmin VPN / ZeroTier funciona.
+- O jogo fecha logo ao iniciar depois de instalar outro mod: talvez a pasta `CPPFPS\Binaries\Win64` tenha o mesmo
+  carregador de DLL com dois nomes (ex.: `version.dll` e `winmm.dll`). O instalador avisa (desde a v1.0.32); mantenha
+  o que o outro mod pede e renomeie o segundo para `.off`.
 - Detalhes de cada versão: [docs/releases](docs/releases).
 
 ## Relatórios de erros e travamentos

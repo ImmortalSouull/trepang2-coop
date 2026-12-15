@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.33** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.34** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -60,8 +60,8 @@ Gdy wszyscy padną — powrót do ostatniego punktu kontrolnego. Zakończenie te
 
 ## Co jest wspólne
 - Każdy gra własną, pełną postacią; wrogowie, fale i pieniądze działają u hosta.
-- Strzały, obrażenia (także w głowę) i śmierci wrogów w obie strony; wrogowie atakują każdego gracza.
-- Powalenie i podnoszenie zamiast śmierci; leżąc, patrzysz oczami partnera.
+- Strzały, obrażenia (także w głowę) i śmierci wrogów w obie strony; wrogowie atakują każdego gracza, najwięcej z nich tego z najmniejszym zdrowiem.
+- Powalenie i podnoszenie zamiast śmierci; leżąc, czołgasz się i strzelasz z pistoletu (tymczasowego, jeśli nie masz własnego), aż partner cię podniesie.
 - HUD Hordy, sklep ze wspólnymi pieniędzmi, podnoszenie broni, pieniądze za zabójstwa partnera, paski zdrowia bossów.
 - Przeładowania, ciosy, granaty, zmiana broni, latarki (T), spowolnienie (Q) i niewidzialność (E).
 - Żywe tarcze (chwyć, trzymaj, rzuć wroga), ogień partnerów podpala prawdziwych wrogów.

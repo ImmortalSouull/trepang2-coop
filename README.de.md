@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.33** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.34** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -61,8 +61,8 @@ Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoi
 
 ## Was geteilt wird
 - Jeder spielt seinen eigenen, vollständigen Charakter; Gegner, Wellen und Geld laufen beim Host.
-- Schüsse, Schaden (auch Kopfschüsse) und Gegnertode in beide Richtungen; Gegner greifen jeden Spieler an.
-- Niedergeschlagen und wiederbeleben statt sterben; am Boden schaust du durch die Augen eines Partners.
+- Schüsse, Schaden (auch Kopfschüsse) und Gegnertode in beide Richtungen; Gegner greifen jeden Spieler an, die meisten den mit der wenigsten Gesundheit.
+- Niedergeschlagen und wiederbeleben statt sterben; am Boden liegst du, kriechst und schießt mit einer Pistole (ohne eigene Pistole gibt es eine vorübergehende), bis ein Partner dich aufhebt.
 - Horde-HUD, Shop mit gemeinsamem Geld, Waffen aufheben, Geld für Kills des Partners, Lebensbalken der Bosse.
 - Nachladen, Nahkampf, Granaten, Waffenwechsel, Taschenlampen (T), Zeitlupe (Q) und Unsichtbarkeit (E).
 - Menschliche Schilde (Gegner packen, halten, werfen), Feuer der Partner verbrennt die echten Gegner.

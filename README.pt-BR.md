@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.33** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.34** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -61,8 +61,8 @@ no cooperativo.
 
 ## O que é compartilhado
 - Cada um joga com o próprio personagem completo; inimigos, ondas e dinheiro rodam no anfitrião.
-- Tiros, dano (inclusive na cabeça) e mortes de inimigos nos dois sentidos; os inimigos atacam todos os jogadores.
-- Derrubado e reviver em vez de morrer; caído, você vê pelos olhos de um parceiro.
+- Tiros, dano (inclusive na cabeça) e mortes de inimigos nos dois sentidos; os inimigos atacam todos os jogadores, e mais o que tem menos vida.
+- Derrubado e reviver em vez de morrer; caído, você rasteja e atira com uma pistola (uma temporária se não tiver nenhuma) até um parceiro te levantar.
 - HUD da Horda, loja com dinheiro compartilhado, pegar armas, dinheiro pelos abates do parceiro, barras de vida dos chefes.
 - Recargas, golpes corpo a corpo, granadas, troca de arma, lanternas (T), câmera lenta (Q) e invisibilidade (E).
 - Escudos humanos (agarrar, segurar, arremessar um inimigo); o fogo dos parceiros queima os inimigos reais.

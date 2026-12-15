@@ -18,7 +18,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.33** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.34** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
@@ -58,8 +58,8 @@ for everyone. Everybody down = back to the last checkpoint. The ending works in 
 
 ## What is shared
 - Each player plays their own full character; enemies, waves and money run on the host.
-- Shots, damage (headshots too) and enemy deaths both ways; enemies attack every player.
-- Down and revive instead of death; while down you watch through a partner's eyes.
+- Shots, damage (headshots too) and enemy deaths both ways; enemies attack every player, more of them go for the one with the least health.
+- Down and revive instead of death; while down you lie on the floor, crawl and shoot a pistol (a temporary one if you carry none) until a partner revives you.
 - Horde HUD, shop with shared money, weapon pick-ups, partner kills earn money, boss health bars.
 - Reloads, melee strikes, grenades, weapon switches, flashlights (T), slow motion (Q) and invisibility (E).
 - Human shields (grab, hold, throw an enemy), fire from partners burns the real enemies.

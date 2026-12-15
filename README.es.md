@@ -18,7 +18,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 > El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se
 > guardan ni se distribuyen archivos del juego.
 
-**Versión actual: v1.0.33** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
+**Versión actual: v1.0.34** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
 
 ![El anfitrión ve al compañero](screenshots/host_sees_client.png)
 
@@ -62,8 +62,8 @@ El final también funciona en cooperativo.
 
 ## Qué se comparte
 - Cada uno juega con su propio personaje completo; enemigos, oleadas y dinero funcionan en el anfitrión.
-- Disparos, daño (también a la cabeza) y muertes de enemigos en ambos sentidos; los enemigos atacan a todos.
-- Derribado y reanimación en lugar de muerte; en el suelo ves por los ojos de un compañero.
+- Disparos, daño (también a la cabeza) y muertes de enemigos en ambos sentidos; los enemigos atacan a todos, y más al que tiene menos vida.
+- Derribado y reanimación en lugar de muerte; en el suelo te arrastras y disparas una pistola (una temporal si no llevas ninguna) hasta que un compañero te levanta.
 - HUD de Horda, tienda con dinero compartido, recoger armas, dinero por las bajas del compañero, barras de vida de los jefes.
 - Recargas, golpes cuerpo a cuerpo, granadas, cambio de arma, linternas (T), cámara lenta (Q) e invisibilidad (E).
 - Escudos humanos (agarrar, sujetar, lanzar a un enemigo); el fuego de los compañeros quema a los enemigos reales.

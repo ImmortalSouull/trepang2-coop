@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.32** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.33** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -77,6 +77,7 @@ no cooperativo.
 - O jogo fecha logo ao iniciar depois de instalar outro mod: talvez a pasta `CPPFPS\Binaries\Win64` tenha o mesmo
   carregador de DLL com dois nomes (ex.: `version.dll` e `winmm.dll`). O instalador avisa (desde a v1.0.32); mantenha
   o que o outro mod pede e renomeie o segundo para `.off`.
+- O jogo fecha ao iniciar ou roda sem o co-op (sem menu F4): pode faltar o runtime do Microsoft Visual C++ (x64) - instale https://aka.ms/vs/17/release/vc_redist.x64.exe - ou um antivírus removeu `ue4ss\UE4SS.dll` (restaure da quarentena ou adicione uma exceção para a pasta do jogo). O instalador avisa nos dois casos (desde a v1.0.33).
 - Detalhes de cada versão: [docs/releases](docs/releases).
 
 ## Relatórios de erros e travamentos

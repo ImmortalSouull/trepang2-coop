@@ -18,7 +18,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.32** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.33** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
@@ -74,6 +74,7 @@ for everyone. Everybody down = back to the last checkpoint. The ending works in 
 - The game crashes right at start after another mod was added: the same DLL loader may sit in the game's
   `CPPFPS\Binaries\Win64` folder under two names (e.g. `version.dll` and `winmm.dll`). The installer warns about it
   (v1.0.32+); keep the one the other mod asks for and rename the second to `.off`.
+- The game crashes on start or runs without the co-op (no F4 menu): the Microsoft Visual C++ runtime (x64) may be missing - install https://aka.ms/vs/17/release/vc_redist.x64.exe - or an antivirus removed `ue4ss\UE4SS.dll` (restore it from the quarantine or add an exception for the game folder). The installer warns about both (v1.0.33+).
 - Details for every version: [docs/releases](docs/releases).
 
 ## Error and crash reports

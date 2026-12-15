@@ -18,7 +18,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 > El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se
 > guardan ni se distribuyen archivos del juego.
 
-**Versión actual: v1.0.32** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
+**Versión actual: v1.0.33** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
 
 ![El anfitrión ve al compañero](screenshots/host_sees_client.png)
 
@@ -78,6 +78,7 @@ El final también funciona en cooperativo.
 - El juego se cierra nada más arrancar tras instalar otro mod: puede que en la carpeta `CPPFPS\Binaries\Win64` esté
   el mismo cargador DLL con dos nombres (p. ej. `version.dll` y `winmm.dll`). El instalador lo avisa (desde v1.0.32);
   deja el que pide el otro mod y renombra el segundo a `.off`.
+- El juego se cierra al arrancar o funciona sin el cooperativo (sin menú F4): puede faltar el runtime de Microsoft Visual C++ (x64) - instala https://aka.ms/vs/17/release/vc_redist.x64.exe - o un antivirus borró `ue4ss\UE4SS.dll` (recupéralo de la cuarentena o añade una excepción para la carpeta del juego). El instalador avisa de ambos casos (desde v1.0.33).
 - Detalles de cada versión: [docs/releases](docs/releases).
 
 ## Informes de errores y cierres

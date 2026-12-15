@@ -16,7 +16,7 @@
 
 > 本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。
 
-**当前版本：v1.0.32** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
+**当前版本：v1.0.33** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
 
 ![房主看到队友](screenshots/host_sees_client.png)
 
@@ -67,6 +67,7 @@
 - 如果无法通过 Steam 加入，可以使用 IP 模式加 Radmin VPN / ZeroTier。
 - 安装其他模组后游戏一启动就崩溃：游戏的 `CPPFPS\Binaries\Win64` 文件夹里可能有同一个 DLL 加载器的两个名字
   （例如 `version.dll` 和 `winmm.dll`）。安装程序会提示（v1.0.32 起）；保留另一个模组需要的那个，把另一个改名为 `.off`。
+- 游戏启动即崩溃，或运行时没有联机（没有 F4 菜单）：可能缺少 Microsoft Visual C++ 运行库（x64）——请安装 https://aka.ms/vs/17/release/vc_redist.x64.exe；或者杀毒软件删除了 `ue4ss\UE4SS.dll`（从隔离区恢复，或把游戏文件夹加入例外）。安装程序会对这两种情况给出提示（v1.0.33 起）。
 - 每个版本的详细说明：[docs/releases](docs/releases)。
 
 ## 错误与崩溃报告

@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.32** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.33** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -77,6 +77,7 @@ Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoi
 - Das Spiel stürzt direkt beim Start ab, nachdem ein anderer Mod installiert wurde: Im Ordner `CPPFPS\Binaries\Win64`
   liegt vielleicht derselbe DLL-Loader unter zwei Namen (z. B. `version.dll` und `winmm.dll`). Der Installer warnt
   davor (ab v1.0.32); behalte den, den der andere Mod verlangt, und benenne den zweiten in `.off` um.
+- Das Spiel stürzt beim Start ab oder läuft ohne Koop (kein F4-Menü): Vielleicht fehlt die Microsoft-Visual-C++-Laufzeit (x64) - installiere https://aka.ms/vs/17/release/vc_redist.x64.exe - oder ein Virenscanner hat `ue4ss\UE4SS.dll` entfernt (aus der Quarantäne holen oder den Spielordner als Ausnahme eintragen). Der Installer warnt bei beidem (ab v1.0.33).
 - Details zu jeder Version: [docs/releases](docs/releases).
 
 ## Fehler- und Absturzberichte

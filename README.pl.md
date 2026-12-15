@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.32** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.33** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -76,6 +76,7 @@ Gdy wszyscy padną — powrót do ostatniego punktu kontrolnego. Zakończenie te
 - Gra zamyka się zaraz po uruchomieniu po instalacji innego moda: w folderze `CPPFPS\Binaries\Win64` ten sam loader
   DLL może leżeć pod dwiema nazwami (np. `version.dll` i `winmm.dll`). Instalator o tym ostrzega (od v1.0.32);
   zostaw ten, którego wymaga drugi mod, a drugi przemianuj na `.off`.
+- Gra zamyka się przy starcie albo działa bez co-opa (brak menu F4): może brakować środowiska Microsoft Visual C++ (x64) - zainstaluj https://aka.ms/vs/17/release/vc_redist.x64.exe - albo antywirus usunął `ue4ss\UE4SS.dll` (przywróć go z kwarantanny lub dodaj wyjątek dla folderu gry). Instalator ostrzega o obu przypadkach (od v1.0.33).
 - Szczegóły każdej wersji: [docs/releases](docs/releases).
 
 ## Raporty o błędach i awariach

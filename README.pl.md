@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.40** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.41** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -36,7 +36,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 
 ## Jak grać
 Wszystko jest w jednym menu: **F4** (w menu głównym albo na poziomie).
-- **HOST** tworzy grę, **JOIN** łączy z adresem, **LEAVE** wychodzi; NEXT ARENA wybiera arenę Hordy.
+- **HOST** tworzy grę, **JOIN** łączy z adresem hosta (IP; w trybie Steam SteamID64 lub kod znajomego), **LEAVE** wychodzi; NEXT ARENA wybiera arenę Hordy.
 - **Tryb sieci:** IP (host otwiera **port UDP 7777** albo wszyscy używają Porthole / Radmin VPN / ZeroTier) lub Steam
   (bez przekierowania portów: host klika **INVITE (STEAM)** i wybiera znajomego w nakładce Steam; znajomy przyjmuje
   zaproszenie albo klika hosta na liście „Steam friends hosting” w menu F4). Zmiana trybu wymaga restartu gry.

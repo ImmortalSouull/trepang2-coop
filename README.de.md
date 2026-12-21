@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.40** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.41** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -36,7 +36,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 
 ## Spielen
 Alles ist in einem Menü: **F4** (im Hauptmenü oder in einem Level).
-- **HOST** startet ein Spiel, **JOIN** verbindet mit einer Adresse, **LEAVE** verlässt es; NEXT ARENA wählt die Horde-Arena.
+- **HOST** startet ein Spiel, **JOIN** verbindet mit der Adresse des Hosts (IP; im Steam-Modus SteamID64 oder Freundescode), **LEAVE** verlässt es; NEXT ARENA wählt die Horde-Arena.
 - **Netzwerkmodus:** IP (der Host öffnet **UDP-Port 7777**, oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder
   Steam (keine Portfreigabe: Der Host drückt **INVITE (STEAM)** und wählt einen Freund im Steam-Overlay; der Freund
   nimmt an oder klickt im F4-Menü unter „Steam friends hosting“ auf den Host). Nach dem Wechsel das Spiel neu starten.

@@ -18,7 +18,7 @@ An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]:
 [size=4][b][color=#c0473a]Play[/color][/b][/size]
 Everything is in one menu: [b]F4[/b] (in the main menu or in a level).
 [list]
-[*][b]HOST[/b] starts a game, [b]JOIN[/b] connects to an address, [b]LEAVE[/b] quits; NEXT ARENA picks the Horde arena.
+[*][b]HOST[/b] starts a game, [b]JOIN[/b] connects to the host's address (IP; in Steam mode SteamID64 or friend code), [b]LEAVE[/b] quits; NEXT ARENA picks the Horde arena.
 [*][b]Network mode:[/b] IP (the host opens [b]UDP port 7777[/b], or everyone uses Porthole / Radmin VPN / ZeroTier) or Steam (no port forwarding: the host presses [b]INVITE (STEAM)[/b] and picks a friend in the Steam overlay; the friend accepts, or clicks the host under "Steam friends hosting" in the F4 menu). Switching the mode needs a game restart.
 [*][b]ENEMY HEALTH:[/b] tougher enemies for more players (+0..200% per extra player, default +50%).
 [*][b]PVP[/b] (new in v1.0.30, the host's switch, off by default): players' shots, melee, dropkicks and grenades hurt each other (headshots count). A player killed by another is back on their feet with full health 5 s later - no revive, no restart; kills show in the F4 player list. Off = no friendly fire at all. Also [font=Courier New]pvp=1[/font] in config.txt.
@@ -78,7 +78,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 [size=4][b][color=#c0473a]Как играть[/color][/b][/size]
 Всё в одном меню: [b]F4[/b] (в главном меню или на уровне).
 [list]
-[*][b]HOST[/b] создаёт игру, [b]JOIN[/b] подключается по адресу, [b]LEAVE[/b] — выход; NEXT ARENA выбирает арену «Орды».
+[*][b]HOST[/b] создаёт игру, [b]JOIN[/b] подключается по адресу хоста (IP; в режиме Steam — SteamID64 или код друга), [b]LEAVE[/b] — выход; NEXT ARENA выбирает арену «Орды».
 [*][b]Режим сети:[/b] IP (хост открывает [b]UDP-порт 7777[/b], или все используют Porthole / Radmin VPN / ZeroTier) или Steam (порты не нужны: хост жмёт [b]INVITE (STEAM)[/b] и выбирает друга в оверлее Steam; друг принимает приглашение или нажимает на хоста в списке «Steam friends hosting» в меню F4). После смены режима нужно перезапустить игру.
 [*][b]ENEMY HEALTH:[/b] враги крепче, когда игроков больше (+0..200% за каждого лишнего игрока, по умолчанию +50%).
 [*][b]PVP[/b] (новое в v1.0.30, включает хост, по умолчанию выключено): выстрелы, удары, пинки в прыжке и гранаты игроков ранят друг друга (хедшоты считаются). Убитый другим игроком через 5 с снова на ногах с полным здоровьем — без подъёма и без перезапуска; убийства видны в списке игроков F4. Выключено — урона по своим нет совсем. Также [font=Courier New]pvp=1[/font] в config.txt.
@@ -139,7 +139,7 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 [size=4][b][color=#c0473a]Jak grać[/color][/b][/size]
 Wszystko jest w jednym menu: [b]F4[/b] (w menu głównym albo na poziomie).
 [list]
-[*][b]HOST[/b] tworzy grę, [b]JOIN[/b] łączy z adresem, [b]LEAVE[/b] wychodzi; NEXT ARENA wybiera arenę Hordy.
+[*][b]HOST[/b] tworzy grę, [b]JOIN[/b] łączy z adresem hosta (IP; w trybie Steam SteamID64 lub kod znajomego), [b]LEAVE[/b] wychodzi; NEXT ARENA wybiera arenę Hordy.
 [*][b]Tryb sieci:[/b] IP (host otwiera [b]port UDP 7777[/b] albo wszyscy używają Porthole / Radmin VPN / ZeroTier) lub Steam (bez przekierowania portów: host klika [b]INVITE (STEAM)[/b] i wybiera znajomego w nakładce Steam; znajomy przyjmuje zaproszenie albo klika hosta na liście „Steam friends hosting” w menu F4). Zmiana trybu wymaga restartu gry.
 [*][b]ENEMY HEALTH:[/b] twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
 [*][b]PVP[/b] (nowość w v1.0.30, włącza host, domyślnie wyłączone): strzały, ciosy, kopnięcia z wyskoku i granaty graczy ranią się nawzajem (strzały w głowę się liczą). Gracz zabity przez innego gracza po 5 s wstaje z pełnym zdrowiem — bez podnoszenia i bez restartu; zabójstwa widać na liście graczy F4. Wyłączone = żadnego ognia w swoich. Także [font=Courier New]pvp=1[/font] w config.txt.
@@ -200,7 +200,7 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 [size=4][b][color=#c0473a]Spielen[/color][/b][/size]
 Alles ist in einem Menü: [b]F4[/b] (im Hauptmenü oder in einem Level).
 [list]
-[*][b]HOST[/b] startet ein Spiel, [b]JOIN[/b] verbindet mit einer Adresse, [b]LEAVE[/b] verlässt es; NEXT ARENA wählt die Horde-Arena.
+[*][b]HOST[/b] startet ein Spiel, [b]JOIN[/b] verbindet mit der Adresse des Hosts (IP; im Steam-Modus SteamID64 oder Freundescode), [b]LEAVE[/b] verlässt es; NEXT ARENA wählt die Horde-Arena.
 [*][b]Netzwerkmodus:[/b] IP (der Host öffnet [b]UDP-Port 7777[/b], oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder Steam (keine Portfreigabe: Der Host drückt [b]INVITE (STEAM)[/b] und wählt einen Freund im Steam-Overlay; der Freund nimmt an oder klickt im F4-Menü unter „Steam friends hosting“ auf den Host). Nach dem Wechsel das Spiel neu starten.
 [*][b]ENEMY HEALTH:[/b] zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
 [*][b]PVP[/b] (neu in v1.0.30, schaltet der Host, standardmäßig aus): Schüsse, Nahkampf, Dropkicks und Granaten der Spieler verletzen sich gegenseitig (Kopftreffer zählen). Wer von einem Spieler getötet wird, steht 5 s später mit voller Gesundheit wieder auf – ohne Wiederbeleben, ohne Neustart; Kills stehen in der F4-Spielerliste. Aus = gar kein Eigenbeschuss. Auch [font=Courier New]pvp=1[/font] in config.txt.
@@ -261,7 +261,7 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 [size=4][b][color=#c0473a]Cómo jugar[/color][/b][/size]
 Todo está en un menú: [b]F4[/b] (en el menú principal o en un nivel).
 [list]
-[*][b]HOST[/b] crea una partida, [b]JOIN[/b] se conecta a una dirección, [b]LEAVE[/b] sale; NEXT ARENA elige la arena de Horda.
+[*][b]HOST[/b] crea una partida, [b]JOIN[/b] se conecta a la dirección del anfitrión (IP; en modo Steam, SteamID64 o código de amigo), [b]LEAVE[/b] sale; NEXT ARENA elige la arena de Horda.
 [*][b]Modo de red:[/b] IP (el anfitrión abre el [b]puerto UDP 7777[/b], o todos usan Porthole / Radmin VPN / ZeroTier) o Steam (sin abrir puertos: el anfitrión pulsa [b]INVITE (STEAM)[/b] y elige a un amigo en la interfaz de Steam; el amigo acepta o hace clic en el anfitrión en «Steam friends hosting» del menú F4). Cambiar el modo requiere reiniciar el juego.
 [*][b]ENEMY HEALTH:[/b] enemigos más duros con más jugadores (+0..200 % por jugador extra, +50 % por defecto).
 [*][b]PVP[/b] (nuevo en v1.0.30, lo activa el anfitrión, desactivado por defecto): los disparos, golpes, patadas voladoras y granadas de los jugadores se hieren entre sí (los disparos a la cabeza cuentan). Quien muere a manos de otro jugador vuelve a estar de pie con la salud completa 5 s después, sin reanimar ni reiniciar; las bajas aparecen en la lista de jugadores de F4. Desactivado = nada de fuego amigo. También [font=Courier New]pvp=1[/font] en config.txt.
@@ -322,7 +322,7 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 [size=4][b][color=#c0473a]Como jogar[/color][/b][/size]
 Tudo fica em um menu: [b]F4[/b] (no menu principal ou em uma fase).
 [list]
-[*][b]HOST[/b] cria uma partida, [b]JOIN[/b] conecta a um endereço, [b]LEAVE[/b] sai; NEXT ARENA escolhe a arena da Horda.
+[*][b]HOST[/b] cria uma partida, [b]JOIN[/b] conecta ao endereço do anfitrião (IP; no modo Steam, SteamID64 ou código de amigo), [b]LEAVE[/b] sai; NEXT ARENA escolhe a arena da Horda.
 [*][b]Modo de rede:[/b] IP (o anfitrião abre a [b]porta UDP 7777[/b], ou todos usam Porthole / Radmin VPN / ZeroTier) ou Steam (sem abrir portas: o anfitrião aperta [b]INVITE (STEAM)[/b] e escolhe um amigo na sobreposição da Steam; o amigo aceita ou clica no anfitrião em "Steam friends hosting" no menu F4). Trocar o modo exige reiniciar o jogo.
 [*][b]ENEMY HEALTH:[/b] inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
 [*][b]PVP[/b] (novo na v1.0.30, o anfitrião liga, desligado por padrão): tiros, golpes, voadoras e granadas dos jogadores ferem uns aos outros (tiros na cabeça contam). Quem é morto por outro jogador volta de pé com a vida cheia 5 s depois, sem reviver e sem reiniciar; as mortes aparecem na lista de jogadores do F4. Desligado = nada de fogo amigo. Também [font=Courier New]pvp=1[/font] no config.txt.
@@ -383,7 +383,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 [size=4][b][color=#c0473a]玩法[/color][/b][/size]
 所有功能都在一个菜单里：[b]F4[/b]（主菜单或关卡中都可以）。
 [list]
-[*][b]HOST[/b] 创建游戏，[b]JOIN[/b] 连接到地址，[b]LEAVE[/b] 退出；NEXT ARENA 选择部落模式竞技场。
+[*][b]HOST[/b] 创建游戏，[b]JOIN[/b] 连接到主机的地址（IP；Steam 模式下为 SteamID64 或好友代码），[b]LEAVE[/b] 退出；NEXT ARENA 选择部落模式竞技场。
 [*][b]网络模式：[/b] IP（房主开放 [b]UDP 端口 7777[/b]，或所有人使用 Porthole / Radmin VPN / ZeroTier）或 Steam（无需端口转发： 房主按 [b]INVITE (STEAM)[/b] 并在 Steam 界面中选择好友；好友接受邀请，或在 F4 菜单的 “Steam friends hosting” 中点击房主）。 切换模式后需要重启游戏。
 [*][b]ENEMY HEALTH：[/b] 玩家越多敌人越强（每多一名玩家 +0..200%，默认 +50%）。
 [*][b]PVP[/b]（v1.0.30 新增，由主机开启，默认关闭）：玩家的射击、近战、飞踢和手雷会伤到彼此（爆头有效）。被其他玩家击杀的人 5 秒后满血站起，无需救援、不会重开；击杀数显示在 F4 玩家列表中。关闭时完全没有友军伤害。也可在 config.txt 写 [font=Courier New]pvp=1[/font]。

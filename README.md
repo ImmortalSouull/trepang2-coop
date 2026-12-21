@@ -18,7 +18,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.40** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.41** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
@@ -35,7 +35,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 
 ## Play
 Everything is in one menu: **F4** (in the main menu or in a level).
-- **HOST** starts a game, **JOIN** connects to an address, **LEAVE** quits; NEXT ARENA picks the Horde arena.
+- **HOST** starts a game, **JOIN** connects to the host's address (IP; in Steam mode SteamID64 or friend code), **LEAVE** quits; NEXT ARENA picks the Horde arena.
 - **Network mode:** IP (the host opens **UDP port 7777**, or everyone uses Porthole / Radmin VPN / ZeroTier) or
   Steam (no port forwarding: the host presses **INVITE (STEAM)** and picks a friend in the Steam overlay; the friend
   accepts, or clicks the host under "Steam friends hosting" in the F4 menu). Switching the mode needs a game restart.

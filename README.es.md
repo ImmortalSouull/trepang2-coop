@@ -18,7 +18,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 > El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se
 > guardan ni se distribuyen archivos del juego.
 
-**Versión actual: v1.0.40** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
+**Versión actual: v1.0.41** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
 
 ![El anfitrión ve al compañero](screenshots/host_sees_client.png)
 
@@ -36,7 +36,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 
 ## Cómo jugar
 Todo está en un menú: **F4** (en el menú principal o en un nivel).
-- **HOST** crea una partida, **JOIN** se conecta a una dirección, **LEAVE** sale; NEXT ARENA elige la arena de Horda.
+- **HOST** crea una partida, **JOIN** se conecta a la dirección del anfitrión (IP; en modo Steam, SteamID64 o código de amigo), **LEAVE** sale; NEXT ARENA elige la arena de Horda.
 - **Modo de red:** IP (el anfitrión abre el **puerto UDP 7777**, o todos usan Porthole / Radmin VPN / ZeroTier) o Steam
   (sin abrir puertos: el anfitrión pulsa **INVITE (STEAM)** y elige a un amigo en la interfaz de Steam; el amigo acepta
   o hace clic en el anfitrión en «Steam friends hosting» del menú F4). Cambiar el modo requiere reiniciar el juego.

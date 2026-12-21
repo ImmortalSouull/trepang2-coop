@@ -16,7 +16,7 @@
 
 > 本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。
 
-**当前版本：v1.0.40** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
+**当前版本：v1.0.41** — 在 [Releases](../../releases) 下载。每个版本的说明：[docs/releases](docs/releases)。
 
 ![房主看到队友](screenshots/host_sees_client.png)
 
@@ -33,7 +33,7 @@
 
 ## 玩法
 所有功能都在一个菜单里：**F4**（主菜单或关卡中都可以）。
-- **HOST** 创建游戏，**JOIN** 连接到地址，**LEAVE** 退出；NEXT ARENA 选择部落模式竞技场。
+- **HOST** 创建游戏，**JOIN** 连接到主机的地址（IP；Steam 模式下为 SteamID64 或好友代码），**LEAVE** 退出；NEXT ARENA 选择部落模式竞技场。
 - **网络模式：** IP（房主开放 **UDP 端口 7777**，或所有人使用 Porthole / Radmin VPN / ZeroTier）或 Steam（无需端口转发：
   房主按 **INVITE (STEAM)** 并在 Steam 界面中选择好友；好友接受邀请，或在 F4 菜单的 “Steam friends hosting” 中点击房主）。
   切换模式后需要重启游戏。

@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.42** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.43** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -82,11 +82,12 @@ no cooperativo.
 
 ## Relatórios de erros e travamentos
 O mod envia um relatório sozinho quando tem um erro, quando uma conexão não acontece em 90 s e no próximo início depois
-de um travamento do jogo (texto do erro, logs do mod e do jogo, despejo do travamento). Durante o cooperativo ele também
-envia a parte nova do log a cada 10 minutos (no máximo 4 vezes por início). Antes são removidos: seu nome de usuário do
-Windows, a segunda metade dos endereços IP, os SteamIDs e os nomes de jogadores que conhecemos. O despejo é uma pequena
-cópia da memória do jogo e é enviado como está. **F7** envia um relatório de todos os jogadores ao mesmo tempo, com o mesmo
-número. Para desligar, em `ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (tudo) ou `auto_logs=0` (só os logs de sessão).
+de um travamento do jogo (texto do erro, pilha de chamadas, log do mod e linhas de erro do jogo). Durante o cooperativo
+ele também envia a parte nova do log a cada 10 minutos (no máximo 4 vezes por início). Nada pessoal é enviado: nomes
+(Windows, PC, Steam, jogadores), endereços IP, SteamIDs e caminhos de pastas são removidos antes, e nenhum despejo de
+memória é enviado. Um número de instalação aleatório distingue relatórios de PCs diferentes. **F7** envia um relatório
+de todos os jogadores ao mesmo tempo, com o mesmo número. Para desligar, em `ue4ss\Mods\T2Coop\config.txt`:
+`send_reports=0` (tudo) ou `auto_logs=0` (só os logs de sessão).
 
 ## Licença
 © 2026 ImmortalSouull. Todos os direitos reservados — este mod **não é de código aberto**. Ele só é publicado aqui no GitHub e no [Nexus Mods](https://www.nexusmods.com/trepang2/mods/327). Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, o autor ImmortalSouull e a página de onde baixou, com link) e adicioná-lo a Nexus Collections. Reenvios, versões modificadas, traduções e reaproveitamento do código precisam da minha permissão — Discord: **immortal_souul**. Termos completos: [LICENSE](LICENSE); partes de terceiros: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

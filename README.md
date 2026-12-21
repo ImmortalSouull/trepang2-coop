@@ -18,7 +18,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.42** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.43** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
@@ -79,11 +79,12 @@ for everyone. Everybody down = back to the last checkpoint. The ending works in 
 
 ## Error and crash reports
 The mod sends a report on its own errors, when a join doesn't get through within 90 s, and on the next start after a
-game crash (error text, the mod's and the game's log, the crash dump). While you play co-op it also sends the new part
-of its log every 10 minutes (at most 4 times per start). Removed first: your Windows user name, the second half of IP
-addresses, SteamIDs and the player names we know. The crash dump is a small copy of the game's memory and goes as it is.
-**F7** sends a bug report from every player at once, with the same number. Turn it off in
-`ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (everything) or `auto_logs=0` (only the session logs).
+game crash (error text, the call stack, the mod's own log and the game's error lines). While you play co-op it also
+sends the new part of its log every 10 minutes (at most 4 times per start). Nothing personal is sent: names (Windows,
+PC, Steam, players), IP addresses, SteamIDs and folder paths are removed first, and no memory dump is sent. A random
+install number tells reports of different PCs apart. **F7** sends a bug report from every player at once, with the same
+number. Turn it off in `ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (everything) or `auto_logs=0` (only the session
+logs).
 
 ## License
 © 2026 ImmortalSouull. All rights reserved — this mod is **not open source**. It is published only here on GitHub and on [Nexus Mods](https://www.nexusmods.com/trepang2/mods/327). You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: **immortal_souul**. Full terms: [LICENSE](LICENSE); third-party parts: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

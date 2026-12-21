@@ -18,7 +18,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 > El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se
 > guardan ni se distribuyen archivos del juego.
 
-**Versión actual: v1.0.42** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
+**Versión actual: v1.0.43** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
 
 ![El anfitrión ve al compañero](screenshots/host_sees_client.png)
 
@@ -83,12 +83,12 @@ El final también funciona en cooperativo.
 
 ## Informes de errores y cierres
 El mod envía un informe por sí mismo cuando tiene un error, cuando una conexión no se logra en 90 s y en el siguiente
-inicio tras un cierre del juego (texto del error, registros del mod y del juego, volcado del cierre). Durante el
-cooperativo también envía la parte nueva de su registro cada 10 minutos (como mucho 4 veces por inicio). Antes se quitan:
-tu nombre de usuario de Windows, la segunda mitad de las direcciones IP, los SteamID y los nombres de jugadores que
-conocemos. El volcado es una pequeña copia de la memoria del juego y se envía tal cual. **F7** envía un informe de todos
-los jugadores a la vez, con el mismo número. Para desactivarlo, en `ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (todo)
-o `auto_logs=0` (solo los registros de sesión).
+inicio tras un cierre del juego (texto del error, pila de llamadas, registro del mod y líneas de error del juego).
+Durante el cooperativo también envía la parte nueva de su registro cada 10 minutos (como mucho 4 veces por inicio). No
+se envía nada personal: antes se quitan los nombres (Windows, PC, Steam, jugadores), las direcciones IP, los SteamID y
+las rutas de carpetas, y no se envía ningún volcado de memoria. Un número de instalación aleatorio distingue los
+informes de distintos PC. **F7** envía un informe de todos los jugadores a la vez, con el mismo número. Para
+desactivarlo, en `ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (todo) o `auto_logs=0` (solo los registros de sesión).
 
 ## Licencia
 © 2026 ImmortalSouull. Todos los derechos reservados — este mod **no es de código abierto**. Solo se publica aquí en GitHub y en [Nexus Mods](https://www.nexusmods.com/trepang2/mods/327). Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de donde lo descargaste, con enlace) y añadirlo a Nexus Collections. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: **immortal_souul**. Condiciones completas: [LICENSE](LICENSE); partes de terceros: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

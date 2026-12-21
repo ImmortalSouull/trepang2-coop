@@ -2,7 +2,7 @@ An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]:
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17. No game files are stored or distributed here.[/color]
 
-[b]Current version: v1.0.42[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v1.0.43[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Install (every player)[/color][/b][/size]
 [list=1]
@@ -53,7 +53,7 @@ Play it as usual: in the safehouse or in a mission the host presses [b]F4 → HO
 [/list]
 
 [size=4][b][color=#c0473a]Error and crash reports[/color][/b][/size]
-The mod sends a report on its own errors, when a join doesn't get through within 90 s, and on the next start after a game crash (error text, the mod's and the game's log, the crash dump). While you play co-op it also sends the new part of its log every 10 minutes (at most 4 times per start). Removed first: your Windows user name, the second half of IP addresses, SteamIDs and the player names we know. The crash dump is a small copy of the game's memory and goes as it is. [b]F7[/b] sends a bug report from every player at once, with the same number. Turn it off in [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (everything) or [font=Courier New]auto_logs=0[/font] (only the session logs).
+The mod sends a report on its own errors, when a join doesn't get through within 90 s, and on the next start after a game crash (error text, the call stack, the mod's own log and the game's error lines). While you play co-op it also sends the new part of its log every 10 minutes (at most 4 times per start). Nothing personal is sent: names (Windows, PC, Steam, players), IP addresses, SteamIDs and folder paths are removed first, and no memory dump is sent. A random install number tells reports of different PCs apart. [b]F7[/b] sends a bug report from every player at once, with the same number. Turn it off in [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (everything) or [font=Courier New]auto_logs=0[/font] (only the session logs).
 
 [size=4][b][color=#c0473a]License[/color][/b][/size]
 © 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on GitHub and on [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -63,7 +63,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по замыслу игрока. Он не связан с Trepang Studios / Team17. Файлы игры здесь не хранятся и не распространяются.[/color]
 
-[b]Текущая версия: v1.0.42[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v1.0.43[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Установка (каждому игроку)[/color][/b][/size]
 [list=1]
@@ -114,7 +114,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 [/list]
 
 [size=4][b][color=#c0473a]Отчёты об ошибках и вылетах[/color][/b][/size]
-Мод сам отправляет отчёт о своих ошибках, когда подключение не прошло за 90 с, и при следующем запуске после вылета игры (текст ошибки, журналы мода и игры, дамп вылета). Во время кооператива он также отправляет новую часть журнала каждые 10 минут (не больше 4 раз за запуск). Перед этим убираются имя пользователя Windows, вторая половина IP-адресов, SteamID и известные нам имена игроков. Дамп вылета — небольшая копия памяти игры, он отправляется как есть. [b]F7[/b] отправляет отчёт от всех игроков сразу, с одним номером. Выключить — в [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (всё) или [font=Courier New]auto_logs=0[/font] (только журналы сессии).
+Мод сам отправляет отчёт о своих ошибках, когда подключение не прошло за 90 с, и при следующем запуске после вылета игры (текст ошибки, стек вызовов, журнал мода и строки ошибок игры). Во время кооператива он также отправляет новую часть журнала каждые 10 минут (не больше 4 раз за запуск). Ничего личного не отправляется: имена (Windows, ПК, Steam, игроков), IP-адреса, SteamID и пути к папкам вырезаются заранее, дамп памяти не отправляется. Отчёты с разных ПК различает случайный номер установки. [b]F7[/b] отправляет отчёт от всех игроков сразу, с одним номером. Выключить — в [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (всё) или [font=Courier New]auto_logs=0[/font] (только журналы сессии).
 
 [size=4][b][color=#c0473a]Лицензия[/color][/b][/size]
 © 2026 ImmortalSouull. Все права защищены — у мода [b]закрытый исходный код[/b]. Он публикуется только здесь, на GitHub, и на [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. Можно играть, показывать мод в видео и стримах (укажите название мода, автора ImmortalSouull и страницу, откуда скачали, со ссылкой) и добавлять его в Nexus Collections. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения: Discord [b]immortal_souul[/b]. Полные условия: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; сторонние компоненты: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -125,7 +125,7 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie są tu przechowywane ani rozpowszechniane.[/color]
 
-[b]Aktualna wersja: v1.0.42[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v1.0.43[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalacja (każdy gracz)[/color][/b][/size]
 [list=1]
@@ -176,7 +176,7 @@ Graj jak zwykle: w kryjówce albo w misji host wciska [b]F4 → HOST[/b] (poziom
 [/list]
 
 [size=4][b][color=#c0473a]Raporty o błędach i awariach[/color][/b][/size]
-Mod sam wysyła raport o swoich błędach, gdy połączenie nie uda się w 90 s, oraz przy kolejnym uruchomieniu po awarii gry (treść błędu, dzienniki moda i gry, zrzut awarii). Podczas kooperacji wysyła też nową część dziennika co 10 minut (najwyżej 4 razy na uruchomienie). Wcześniej usuwane są: nazwa użytkownika Windows, druga połowa adresów IP, SteamID i znane nam nazwy graczy. Zrzut awarii to mała kopia pamięci gry i jest wysyłany bez zmian. [b]F7[/b] wysyła raport od wszystkich graczy naraz, z tym samym numerem. Wyłączenie w [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (wszystko) albo [font=Courier New]auto_logs=0[/font] (tylko dzienniki sesji).
+Mod sam wysyła raport o swoich błędach, gdy połączenie nie uda się w 90 s, oraz przy kolejnym uruchomieniu po awarii gry (treść błędu, stos wywołań, dziennik moda i linie błędów gry). Podczas kooperacji wysyła też nową część dziennika co 10 minut (najwyżej 4 razy na uruchomienie). Nic osobistego nie jest wysyłane: nazwy (Windows, PC, Steam, graczy), adresy IP, SteamID i ścieżki folderów są wcześniej usuwane, a zrzut pamięci nie jest wysyłany. Raporty z różnych PC odróżnia losowy numer instalacji. [b]F7[/b] wysyła raport od wszystkich graczy naraz, z tym samym numerem. Wyłączenie w [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (wszystko) albo [font=Courier New]auto_logs=0[/font] (tylko dzienniki sesji).
 
 [size=4][b][color=#c0473a]Licencja[/color][/b][/size]
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Jest publikowany wyłącznie tutaj, na GitHubie, i na [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podaj nazwę moda, autora ImmortalSouull i stronę, z której go pobrano, z linkiem) oraz dodawać go do Nexus Collections. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; elementy zewnętrzne: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -187,7 +187,7 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
 
-[b]Aktuelle Version: v1.0.42[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktuelle Version: v1.0.43[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Installation (jeder Spieler)[/color][/b][/size]
 [list=1]
@@ -238,7 +238,7 @@ Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host [b]F4 →
 [/list]
 
 [size=4][b][color=#c0473a]Fehler- und Absturzberichte[/color][/b][/size]
-Die Mod sendet selbst einen Bericht bei eigenen Fehlern, wenn ein Beitritt nicht innerhalb von 90 s klappt, und beim nächsten Start nach einem Spielabsturz (Fehlertext, Logs der Mod und des Spiels, Absturz-Dump). Während des Koops sendet sie außerdem alle 10 Minuten den neuen Teil ihres Logs (höchstens 4-mal pro Start). Vorher entfernt werden: dein Windows-Benutzername, die zweite Hälfte von IP-Adressen, SteamIDs und die uns bekannten Spielernamen. Der Absturz-Dump ist eine kleine Kopie des Spielspeichers und wird unverändert gesendet. [b]F7[/b] sendet einen Bericht von allen Spielern gleichzeitig, mit derselben Nummer. Abschalten in [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (alles) oder [font=Courier New]auto_logs=0[/font] (nur die Sitzungs-Logs).
+Die Mod sendet selbst einen Bericht bei eigenen Fehlern, wenn ein Beitritt nicht innerhalb von 90 s klappt, und beim nächsten Start nach einem Spielabsturz (Fehlertext, Aufrufstapel, Log der Mod und Fehlerzeilen des Spiels). Während des Koops sendet sie außerdem alle 10 Minuten den neuen Teil ihres Logs (höchstens 4-mal pro Start). Nichts Persönliches wird gesendet: Namen (Windows, PC, Steam, Spieler), IP-Adressen, SteamIDs und Ordnerpfade werden vorher entfernt, und es wird kein Speicherabbild gesendet. Eine zufällige Installationsnummer unterscheidet Berichte verschiedener PCs. [b]F7[/b] sendet einen Bericht von allen Spielern gleichzeitig, mit derselben Nummer. Abschalten in [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (alles) oder [font=Courier New]auto_logs=0[/font] (nur die Sitzungs-Logs).
 
 [size=4][b][color=#c0473a]Lizenz[/color][/b][/size]
 © 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf GitHub und auf [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url] veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (nenne die Mod, ihren Autor ImmortalSouull und die Seite, von der du sie geladen hast, mit Link) und sie zu Nexus Collections hinzufügen. Neu-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis — Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -249,7 +249,7 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 
 [color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
 
-[b]Versión actual: v1.0.42[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versión actual: v1.0.43[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalación (cada jugador)[/color][/b][/size]
 [list=1]
@@ -300,7 +300,7 @@ Juega como siempre: en el refugio o en una misión el anfitrión pulsa [b]F4 →
 [/list]
 
 [size=4][b][color=#c0473a]Informes de errores y cierres[/color][/b][/size]
-El mod envía un informe por sí mismo cuando tiene un error, cuando una conexión no se logra en 90 s y en el siguiente inicio tras un cierre del juego (texto del error, registros del mod y del juego, volcado del cierre). Durante el cooperativo también envía la parte nueva de su registro cada 10 minutos (como mucho 4 veces por inicio). Antes se quitan: tu nombre de usuario de Windows, la segunda mitad de las direcciones IP, los SteamID y los nombres de jugadores que conocemos. El volcado es una pequeña copia de la memoria del juego y se envía tal cual. [b]F7[/b] envía un informe de todos los jugadores a la vez, con el mismo número. Para desactivarlo, en [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (todo) o [font=Courier New]auto_logs=0[/font] (solo los registros de sesión).
+El mod envía un informe por sí mismo cuando tiene un error, cuando una conexión no se logra en 90 s y en el siguiente inicio tras un cierre del juego (texto del error, pila de llamadas, registro del mod y líneas de error del juego). Durante el cooperativo también envía la parte nueva de su registro cada 10 minutos (como mucho 4 veces por inicio). No se envía nada personal: antes se quitan los nombres (Windows, PC, Steam, jugadores), las direcciones IP, los SteamID y las rutas de carpetas, y no se envía ningún volcado de memoria. Un número de instalación aleatorio distingue los informes de distintos PC. [b]F7[/b] envía un informe de todos los jugadores a la vez, con el mismo número. Para desactivarlo, en [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (todo) o [font=Courier New]auto_logs=0[/font] (solo los registros de sesión).
 
 [size=4][b][color=#c0473a]Licencia[/color][/b][/size]
 © 2026 ImmortalSouull. Todos los derechos reservados — este mod [b]no es de código abierto[/b]. Solo se publica aquí en GitHub y en [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de donde lo descargaste, con enlace) y añadirlo a Nexus Collections. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Condiciones completas: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -311,7 +311,7 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 
 [color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17. Nenhum arquivo do jogo é guardado ou distribuído aqui.[/color]
 
-[b]Versão atual: v1.0.42[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versão atual: v1.0.43[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalação (cada jogador)[/color][/b][/size]
 [list=1]
@@ -362,7 +362,7 @@ Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta [b]F4 �
 [/list]
 
 [size=4][b][color=#c0473a]Relatórios de erros e travamentos[/color][/b][/size]
-O mod envia um relatório sozinho quando tem um erro, quando uma conexão não acontece em 90 s e no próximo início depois de um travamento do jogo (texto do erro, logs do mod e do jogo, despejo do travamento). Durante o cooperativo ele também envia a parte nova do log a cada 10 minutos (no máximo 4 vezes por início). Antes são removidos: seu nome de usuário do Windows, a segunda metade dos endereços IP, os SteamIDs e os nomes de jogadores que conhecemos. O despejo é uma pequena cópia da memória do jogo e é enviado como está. [b]F7[/b] envia um relatório de todos os jogadores ao mesmo tempo, com o mesmo número. Para desligar, em [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (tudo) ou [font=Courier New]auto_logs=0[/font] (só os logs de sessão).
+O mod envia um relatório sozinho quando tem um erro, quando uma conexão não acontece em 90 s e no próximo início depois de um travamento do jogo (texto do erro, pilha de chamadas, log do mod e linhas de erro do jogo). Durante o cooperativo ele também envia a parte nova do log a cada 10 minutos (no máximo 4 vezes por início). Nada pessoal é enviado: nomes (Windows, PC, Steam, jogadores), endereços IP, SteamIDs e caminhos de pastas são removidos antes, e nenhum despejo de memória é enviado. Um número de instalação aleatório distingue relatórios de PCs diferentes. [b]F7[/b] envia um relatório de todos os jogadores ao mesmo tempo, com o mesmo número. Para desligar, em [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font]: [font=Courier New]send_reports=0[/font] (tudo) ou [font=Courier New]auto_logs=0[/font] (só os logs de sessão).
 
 [size=4][b][color=#c0473a]Licença[/color][/b][/size]
 © 2026 ImmortalSouull. Todos os direitos reservados — este mod [b]não é de código aberto[/b]. Ele só é publicado aqui no GitHub e no [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]. Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, o autor ImmortalSouull e a página de onde baixou, com link) e adicioná-lo a Nexus Collections. Reenvios, versões modificadas, traduções e reaproveitamento do código precisam da minha permissão — Discord: [b]immortal_souul[/b]. Termos completos: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceiros: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -373,7 +373,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 
 [color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。[/color]
 
-[b]当前版本：v1.0.42[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
+[b]当前版本：v1.0.43[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
 
 [size=4][b][color=#c0473a]安装（每位玩家）[/color][/b][/size]
 [list=1]
@@ -424,7 +424,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 [/list]
 
 [size=4][b][color=#c0473a]错误与崩溃报告[/color][/b][/size]
-模组在自身出错、90 秒内未能连接成功，以及游戏崩溃后的下一次启动时，会自动发送报告（错误文本、模组与游戏日志、崩溃转储）。 合作游戏期间，它还会每 10 分钟发送一次日志的新增部分（每次启动最多 4 次）。发送前会删除：你的 Windows 用户名、IP 地址的后半部分、 SteamID 以及我们已知的玩家名。崩溃转储是游戏内存的一小部分副本，会原样发送。[b]F7[/b] 会同时发送所有玩家的报告，编号相同。 关闭方法：在 [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font] 中设置 [font=Courier New]send_reports=0[/font]（全部关闭）或 [font=Courier New]auto_logs=0[/font]（只关闭会话日志）。
+模组在自身出错、90 秒内未能连接成功，以及游戏崩溃后的下一次启动时，会自动发送报告（错误文本、调用栈、模组日志与游戏的错误行）。 合作游戏期间，它还会每 10 分钟发送一次日志的新增部分（每次启动最多 4 次）。不会发送任何个人信息：名称（Windows、电脑、Steam、玩家）、IP 地址、SteamID 和文件夹路径都会事先删除，也不会发送内存转储。随机的安装编号用于区分不同电脑的报告。[b]F7[/b] 会同时发送所有玩家的报告，编号相同。 关闭方法：在 [font=Courier New]ue4ss\Mods\T2Coop\config.txt[/font] 中设置 [font=Courier New]send_reports=0[/font]（全部关闭）或 [font=Courier New]auto_logs=0[/font]（只关闭会话日志）。
 
 [size=4][b][color=#c0473a]许可[/color][/b][/size]
 © 2026 ImmortalSouull。保留所有权利——本模组[b]不是开源的[/b]。它只发布在 GitHub 和 [url=https://www.nexusmods.com/trepang2/mods/327]Nexus Mods[/url]。你可以游玩、在视频和直播中展示（注明模组名、作者 ImmortalSouull 以及下载页面并附链接），也可以加入 Nexus Collections。重新上传、修改版本、翻译和复用代码需要我的许可——Discord：[b]immortal_souul[/b]。完整条款：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/LICENSE]LICENSE[/url]；第三方部分：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url]。

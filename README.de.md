@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.42** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.43** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -82,12 +82,12 @@ Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoi
 
 ## Fehler- und Absturzberichte
 Die Mod sendet selbst einen Bericht bei eigenen Fehlern, wenn ein Beitritt nicht innerhalb von 90 s klappt, und beim
-nächsten Start nach einem Spielabsturz (Fehlertext, Logs der Mod und des Spiels, Absturz-Dump). Während des Koops sendet
-sie außerdem alle 10 Minuten den neuen Teil ihres Logs (höchstens 4-mal pro Start). Vorher entfernt werden: dein
-Windows-Benutzername, die zweite Hälfte von IP-Adressen, SteamIDs und die uns bekannten Spielernamen. Der Absturz-Dump
-ist eine kleine Kopie des Spielspeichers und wird unverändert gesendet. **F7** sendet einen Bericht von allen Spielern
-gleichzeitig, mit derselben Nummer. Abschalten in `ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (alles) oder
-`auto_logs=0` (nur die Sitzungs-Logs).
+nächsten Start nach einem Spielabsturz (Fehlertext, Aufrufstapel, Log der Mod und Fehlerzeilen des Spiels). Während des
+Koops sendet sie außerdem alle 10 Minuten den neuen Teil ihres Logs (höchstens 4-mal pro Start). Nichts Persönliches
+wird gesendet: Namen (Windows, PC, Steam, Spieler), IP-Adressen, SteamIDs und Ordnerpfade werden vorher entfernt, und es
+wird kein Speicherabbild gesendet. Eine zufällige Installationsnummer unterscheidet Berichte verschiedener PCs. **F7**
+sendet einen Bericht von allen Spielern gleichzeitig, mit derselben Nummer. Abschalten in
+`ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (alles) oder `auto_logs=0` (nur die Sitzungs-Logs).
 
 ## Lizenz
 © 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist **nicht Open Source**. Sie wird nur hier auf GitHub und auf [Nexus Mods](https://www.nexusmods.com/trepang2/mods/327) veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (nenne die Mod, ihren Autor ImmortalSouull und die Seite, von der du sie geladen hast, mit Link) und sie zu Nexus Collections hinzufügen. Neu-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis — Discord: **immortal_souul**. Vollständige Bedingungen: [LICENSE](LICENSE); Teile Dritter: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

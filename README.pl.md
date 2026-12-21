@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.42** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.43** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -80,12 +80,12 @@ Gdy wszyscy padną — powrót do ostatniego punktu kontrolnego. Zakończenie te
 - Szczegóły każdej wersji: [docs/releases](docs/releases).
 
 ## Raporty o błędach i awariach
-Mod sam wysyła raport o swoich błędach, gdy połączenie nie uda się w 90 s, oraz przy kolejnym uruchomieniu po awarii
-gry (treść błędu, dzienniki moda i gry, zrzut awarii). Podczas kooperacji wysyła też nową część dziennika co 10 minut
-(najwyżej 4 razy na uruchomienie). Wcześniej usuwane są: nazwa użytkownika Windows, druga połowa adresów IP, SteamID i
-znane nam nazwy graczy. Zrzut awarii to mała kopia pamięci gry i jest wysyłany bez zmian. **F7** wysyła raport od
-wszystkich graczy naraz, z tym samym numerem. Wyłączenie w `ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (wszystko)
-albo `auto_logs=0` (tylko dzienniki sesji).
+Mod sam wysyła raport o swoich błędach, gdy połączenie nie uda się w 90 s, oraz przy kolejnym uruchomieniu po awarii gry
+(treść błędu, stos wywołań, dziennik moda i linie błędów gry). Podczas kooperacji wysyła też nową część dziennika co 10
+minut (najwyżej 4 razy na uruchomienie). Nic osobistego nie jest wysyłane: nazwy (Windows, PC, Steam, graczy), adresy
+IP, SteamID i ścieżki folderów są wcześniej usuwane, a zrzut pamięci nie jest wysyłany. Raporty z różnych PC odróżnia
+losowy numer instalacji. **F7** wysyła raport od wszystkich graczy naraz, z tym samym numerem. Wyłączenie w
+`ue4ss\Mods\T2Coop\config.txt`: `send_reports=0` (wszystko) albo `auto_logs=0` (tylko dzienniki sesji).
 
 ## Licencja
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod **nie jest open source**. Jest publikowany wyłącznie tutaj, na GitHubie, i na [Nexus Mods](https://www.nexusmods.com/trepang2/mods/327). Możesz w niego grać, pokazywać go w filmach i na streamach (podaj nazwę moda, autora ImmortalSouull i stronę, z której go pobrano, z linkiem) oraz dodawać go do Nexus Collections. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: **immortal_souul**. Pełne warunki: [LICENSE](LICENSE); elementy zewnętrzne: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

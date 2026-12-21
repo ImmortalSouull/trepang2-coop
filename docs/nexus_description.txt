@@ -2,7 +2,7 @@ An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]:
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17. No game files are stored or distributed here.[/color]
 
-[b]Current version: v1.0.32[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v1.0.41[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Install (every player)[/color][/b][/size]
 [list=1]
@@ -34,8 +34,8 @@ Play it as usual: in the safehouse or in a mission the host presses [b]F4 → HO
 [size=4][b][color=#c0473a]What is shared[/color][/b][/size]
 [list]
 [*]Each player plays their own full character; enemies, waves and money run on the host.
-[*]Shots, damage (headshots too) and enemy deaths both ways; enemies attack every player.
-[*]Down and revive instead of death; while down you watch through a partner's eyes.
+[*]Shots, damage (headshots too) and enemy deaths both ways; enemies attack every player, more of them go for the one with the least health.
+[*]Down and revive instead of death; while down you lie on the floor, crawl and shoot a pistol (a temporary one if you carry none) until a partner revives you.
 [*]Horde HUD, shop with shared money, weapon pick-ups, partner kills earn money, boss health bars.
 [*]Reloads, melee strikes, grenades, weapon switches, flashlights (T), slow motion (Q) and invisibility (E).
 [*]Human shields (grab, hold, throw an enemy), fire from partners burns the real enemies.
@@ -48,6 +48,7 @@ Play it as usual: in the safehouse or in a mission the host presses [b]F4 → HO
 [*]Not yet seen: boss fights' scripted scenes played start to finish in co-op, and Steam joins between two real accounts in every setup. Ragdolls stretching or sound going away when a player leaves were reported but not reproduced — press F7 when it happens.
 [*]If a Steam join keeps failing, IP mode with Radmin VPN / ZeroTier works.
 [*]The game crashes right at start after another mod was added: the same DLL loader may sit in the game's [font=Courier New]CPPFPS\Binaries\Win64[/font] folder under two names (e.g. [font=Courier New]version.dll[/font] and [font=Courier New]winmm.dll[/font]). The installer warns about it (v1.0.32+); keep the one the other mod asks for and rename the second to [font=Courier New].off[/font].
+[*]The game crashes on start or runs without the co-op (no F4 menu): the Microsoft Visual C++ runtime (x64) may be missing - install [url=https://aka.ms/vs/17/release/vc_redist.x64.exe]https://aka.ms/vs/17/release/vc_redist.x64.exe[/url] - or an antivirus removed [font=Courier New]ue4ss\UE4SS.dll[/font] (restore it from the quarantine or add an exception for the game folder). The installer warns about both (v1.0.33+).
 [*]Details for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 [/list]
 
@@ -62,7 +63,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по замыслу игрока. Он не связан с Trepang Studios / Team17. Файлы игры здесь не хранятся и не распространяются.[/color]
 
-[b]Текущая версия: v1.0.32[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v1.0.41[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Установка (каждому игроку)[/color][/b][/size]
 [list=1]
@@ -94,8 +95,8 @@ The mod sends a report on its own errors, when a join doesn't get through within
 [size=4][b][color=#c0473a]Что общее[/color][/b][/size]
 [list]
 [*]Каждый играет своим полноценным персонажем; враги, волны и деньги считаются у хоста.
-[*]Выстрелы, урон (и в голову) и смерти врагов — в обе стороны; враги нападают на всех игроков.
-[*]Вместо смерти — «упал», напарник поднимает; пока лежите, смотрите глазами напарника.
+[*]Выстрелы, урон (и в голову) и смерти врагов — в обе стороны; враги нападают на всех игроков, и больше всего - на того, у кого меньше здоровья.
+[*]Вместо смерти — «упал», напарник поднимает; пока лежите, можно ползти и стрелять из пистолета (если пистолета нет, выдаётся временный).
 [*]HUD «Орды», магазин с общими деньгами, подбор оружия, деньги за убийства напарника, полоски здоровья боссов.
 [*]Перезарядка, удары, гранаты, смена оружия, фонарики (T), замедление (Q) и невидимость (E).
 [*]Живой щит (схватить, держать, бросить врага), огонь напарников поджигает настоящих врагов.
@@ -108,6 +109,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 [*]Ещё не проверено: постановочные сцены боссов от начала до конца в коопе и вход через Steam между двумя настоящими аккаунтами во всех вариантах. Сообщали о растянутых телах и пропаже звука при выходе игрока, но повторить не удалось — нажмите F7, когда это случится.
 [*]Если вход через Steam не получается, работает режим IP с Radmin VPN / ZeroTier.
 [*]Игра вылетает сразу при запуске после установки другого мода: возможно, в папке игры [font=Courier New]CPPFPS\Binaries\Win64[/font] один и тот же загрузчик DLL лежит под двумя именами (например, [font=Courier New]version.dll[/font] и [font=Courier New]winmm.dll[/font]). Установщик предупреждает об этом (с v1.0.32); оставьте тот, что нужен другому моду, второй переименуйте в [font=Courier New].off[/font].
+[*]Игра вылетает при запуске или идёт без кооператива (нет меню F4): возможно, нет среды Microsoft Visual C++ (x64) - установите [url=https://aka.ms/vs/17/release/vc_redist.x64.exe]https://aka.ms/vs/17/release/vc_redist.x64.exe[/url] - или антивирус удалил [font=Courier New]ue4ss\UE4SS.dll[/font] (верните его из карантина или добавьте папку игры в исключения). Установщик предупреждает об обоих случаях (с v1.0.33).
 [*]Подробно по каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 [/list]
 
@@ -123,7 +125,7 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie są tu przechowywane ani rozpowszechniane.[/color]
 
-[b]Aktualna wersja: v1.0.32[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v1.0.41[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalacja (każdy gracz)[/color][/b][/size]
 [list=1]
@@ -155,8 +157,8 @@ Graj jak zwykle: w kryjówce albo w misji host wciska [b]F4 → HOST[/b] (poziom
 [size=4][b][color=#c0473a]Co jest wspólne[/color][/b][/size]
 [list]
 [*]Każdy gra własną, pełną postacią; wrogowie, fale i pieniądze działają u hosta.
-[*]Strzały, obrażenia (także w głowę) i śmierci wrogów w obie strony; wrogowie atakują każdego gracza.
-[*]Powalenie i podnoszenie zamiast śmierci; leżąc, patrzysz oczami partnera.
+[*]Strzały, obrażenia (także w głowę) i śmierci wrogów w obie strony; wrogowie atakują każdego gracza, najwięcej z nich tego z najmniejszym zdrowiem.
+[*]Powalenie i podnoszenie zamiast śmierci; leżąc, czołgasz się i strzelasz z pistoletu (tymczasowego, jeśli nie masz własnego), aż partner cię podniesie.
 [*]HUD Hordy, sklep ze wspólnymi pieniędzmi, podnoszenie broni, pieniądze za zabójstwa partnera, paski zdrowia bossów.
 [*]Przeładowania, ciosy, granaty, zmiana broni, latarki (T), spowolnienie (Q) i niewidzialność (E).
 [*]Żywe tarcze (chwyć, trzymaj, rzuć wroga), ogień partnerów podpala prawdziwych wrogów.
@@ -169,6 +171,7 @@ Graj jak zwykle: w kryjówce albo w misji host wciska [b]F4 → HOST[/b] (poziom
 [*]Jeszcze nie sprawdzone: sceny skryptowe bossów od początku do końca w kooperacji oraz dołączanie przez Steam między dwoma prawdziwymi kontami we wszystkich wariantach. Zgłaszano rozciągnięte ciała i znikający dźwięk po wyjściu gracza, ale nie udało się tego powtórzyć — wciśnij F7, gdy to się stanie.
 [*]Jeśli dołączanie przez Steam nie działa, działa tryb IP z Radmin VPN / ZeroTier.
 [*]Gra zamyka się zaraz po uruchomieniu po instalacji innego moda: w folderze [font=Courier New]CPPFPS\Binaries\Win64[/font] ten sam loader DLL może leżeć pod dwiema nazwami (np. [font=Courier New]version.dll[/font] i [font=Courier New]winmm.dll[/font]). Instalator o tym ostrzega (od v1.0.32); zostaw ten, którego wymaga drugi mod, a drugi przemianuj na [font=Courier New].off[/font].
+[*]Gra zamyka się przy starcie albo działa bez co-opa (brak menu F4): może brakować środowiska Microsoft Visual C++ (x64) - zainstaluj [url=https://aka.ms/vs/17/release/vc_redist.x64.exe]https://aka.ms/vs/17/release/vc_redist.x64.exe[/url] - albo antywirus usunął [font=Courier New]ue4ss\UE4SS.dll[/font] (przywróć go z kwarantanny lub dodaj wyjątek dla folderu gry). Instalator ostrzega o obu przypadkach (od v1.0.33).
 [*]Szczegóły każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 [/list]
 
@@ -184,7 +187,7 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
 
-[b]Aktuelle Version: v1.0.32[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktuelle Version: v1.0.41[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Installation (jeder Spieler)[/color][/b][/size]
 [list=1]
@@ -216,8 +219,8 @@ Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host [b]F4 →
 [size=4][b][color=#c0473a]Was geteilt wird[/color][/b][/size]
 [list]
 [*]Jeder spielt seinen eigenen, vollständigen Charakter; Gegner, Wellen und Geld laufen beim Host.
-[*]Schüsse, Schaden (auch Kopfschüsse) und Gegnertode in beide Richtungen; Gegner greifen jeden Spieler an.
-[*]Niedergeschlagen und wiederbeleben statt sterben; am Boden schaust du durch die Augen eines Partners.
+[*]Schüsse, Schaden (auch Kopfschüsse) und Gegnertode in beide Richtungen; Gegner greifen jeden Spieler an, die meisten den mit der wenigsten Gesundheit.
+[*]Niedergeschlagen und wiederbeleben statt sterben; am Boden liegst du, kriechst und schießt mit einer Pistole (ohne eigene Pistole gibt es eine vorübergehende), bis ein Partner dich aufhebt.
 [*]Horde-HUD, Shop mit gemeinsamem Geld, Waffen aufheben, Geld für Kills des Partners, Lebensbalken der Bosse.
 [*]Nachladen, Nahkampf, Granaten, Waffenwechsel, Taschenlampen (T), Zeitlupe (Q) und Unsichtbarkeit (E).
 [*]Menschliche Schilde (Gegner packen, halten, werfen), Feuer der Partner verbrennt die echten Gegner.
@@ -230,6 +233,7 @@ Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host [b]F4 →
 [*]Noch nicht geprüft: geskriptete Bossszenen von Anfang bis Ende im Koop und Steam-Beitritte zwischen zwei echten Konten in allen Varianten. Gemeldet, aber nicht nachgestellt: gedehnte Körper und verschwundener Ton, wenn ein Spieler geht — drück F7, wenn es passiert.
 [*]Klappt der Steam-Beitritt nicht, funktioniert der IP-Modus mit Radmin VPN / ZeroTier.
 [*]Das Spiel stürzt direkt beim Start ab, nachdem ein anderer Mod installiert wurde: Im Ordner [font=Courier New]CPPFPS\Binaries\Win64[/font] liegt vielleicht derselbe DLL-Loader unter zwei Namen (z. B. [font=Courier New]version.dll[/font] und [font=Courier New]winmm.dll[/font]). Der Installer warnt davor (ab v1.0.32); behalte den, den der andere Mod verlangt, und benenne den zweiten in [font=Courier New].off[/font] um.
+[*]Das Spiel stürzt beim Start ab oder läuft ohne Koop (kein F4-Menü): Vielleicht fehlt die Microsoft-Visual-C++-Laufzeit (x64) - installiere [url=https://aka.ms/vs/17/release/vc_redist.x64.exe]https://aka.ms/vs/17/release/vc_redist.x64.exe[/url] - oder ein Virenscanner hat [font=Courier New]ue4ss\UE4SS.dll[/font] entfernt (aus der Quarantäne holen oder den Spielordner als Ausnahme eintragen). Der Installer warnt bei beidem (ab v1.0.33).
 [*]Details zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 [/list]
 
@@ -245,7 +249,7 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 
 [color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
 
-[b]Versión actual: v1.0.32[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versión actual: v1.0.41[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalación (cada jugador)[/color][/b][/size]
 [list=1]
@@ -277,8 +281,8 @@ Juega como siempre: en el refugio o en una misión el anfitrión pulsa [b]F4 →
 [size=4][b][color=#c0473a]Qué se comparte[/color][/b][/size]
 [list]
 [*]Cada uno juega con su propio personaje completo; enemigos, oleadas y dinero funcionan en el anfitrión.
-[*]Disparos, daño (también a la cabeza) y muertes de enemigos en ambos sentidos; los enemigos atacan a todos.
-[*]Derribado y reanimación en lugar de muerte; en el suelo ves por los ojos de un compañero.
+[*]Disparos, daño (también a la cabeza) y muertes de enemigos en ambos sentidos; los enemigos atacan a todos, y más al que tiene menos vida.
+[*]Derribado y reanimación en lugar de muerte; en el suelo te arrastras y disparas una pistola (una temporal si no llevas ninguna) hasta que un compañero te levanta.
 [*]HUD de Horda, tienda con dinero compartido, recoger armas, dinero por las bajas del compañero, barras de vida de los jefes.
 [*]Recargas, golpes cuerpo a cuerpo, granadas, cambio de arma, linternas (T), cámara lenta (Q) e invisibilidad (E).
 [*]Escudos humanos (agarrar, sujetar, lanzar a un enemigo); el fuego de los compañeros quema a los enemigos reales.
@@ -291,6 +295,7 @@ Juega como siempre: en el refugio o en una misión el anfitrión pulsa [b]F4 →
 [*]Aún sin comprobar: las escenas guionizadas de los jefes de principio a fin en cooperativo y unirse por Steam entre dos cuentas reales en todos los casos. Se han informado cuerpos estirados y sonido que desaparece cuando sale un jugador, pero no se ha podido repetir — pulsa F7 cuando ocurra.
 [*]Si no puedes unirte por Steam, el modo IP con Radmin VPN / ZeroTier funciona.
 [*]El juego se cierra nada más arrancar tras instalar otro mod: puede que en la carpeta [font=Courier New]CPPFPS\Binaries\Win64[/font] esté el mismo cargador DLL con dos nombres (p. ej. [font=Courier New]version.dll[/font] y [font=Courier New]winmm.dll[/font]). El instalador lo avisa (desde v1.0.32); deja el que pide el otro mod y renombra el segundo a [font=Courier New].off[/font].
+[*]El juego se cierra al arrancar o funciona sin el cooperativo (sin menú F4): puede faltar el runtime de Microsoft Visual C++ (x64) - instala [url=https://aka.ms/vs/17/release/vc_redist.x64.exe]https://aka.ms/vs/17/release/vc_redist.x64.exe[/url] - o un antivirus borró [font=Courier New]ue4ss\UE4SS.dll[/font] (recupéralo de la cuarentena o añade una excepción para la carpeta del juego). El instalador avisa de ambos casos (desde v1.0.33).
 [*]Detalles de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 [/list]
 
@@ -306,7 +311,7 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 
 [color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17. Nenhum arquivo do jogo é guardado ou distribuído aqui.[/color]
 
-[b]Versão atual: v1.0.32[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versão atual: v1.0.41[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalação (cada jogador)[/color][/b][/size]
 [list=1]
@@ -338,8 +343,8 @@ Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta [b]F4 �
 [size=4][b][color=#c0473a]O que é compartilhado[/color][/b][/size]
 [list]
 [*]Cada um joga com o próprio personagem completo; inimigos, ondas e dinheiro rodam no anfitrião.
-[*]Tiros, dano (inclusive na cabeça) e mortes de inimigos nos dois sentidos; os inimigos atacam todos os jogadores.
-[*]Derrubado e reviver em vez de morrer; caído, você vê pelos olhos de um parceiro.
+[*]Tiros, dano (inclusive na cabeça) e mortes de inimigos nos dois sentidos; os inimigos atacam todos os jogadores, e mais o que tem menos vida.
+[*]Derrubado e reviver em vez de morrer; caído, você rasteja e atira com uma pistola (uma temporária se não tiver nenhuma) até um parceiro te levantar.
 [*]HUD da Horda, loja com dinheiro compartilhado, pegar armas, dinheiro pelos abates do parceiro, barras de vida dos chefes.
 [*]Recargas, golpes corpo a corpo, granadas, troca de arma, lanternas (T), câmera lenta (Q) e invisibilidade (E).
 [*]Escudos humanos (agarrar, segurar, arremessar um inimigo); o fogo dos parceiros queima os inimigos reais.
@@ -352,6 +357,7 @@ Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta [b]F4 �
 [*]Ainda não verificado: as cenas roteirizadas dos chefes do início ao fim no cooperativo e entrar pela Steam entre duas contas reais em todos os casos. Foram relatados corpos esticados e som sumindo quando um jogador sai, mas não conseguimos repetir — aperte F7 quando acontecer.
 [*]Se não conseguir entrar pela Steam, o modo IP com Radmin VPN / ZeroTier funciona.
 [*]O jogo fecha logo ao iniciar depois de instalar outro mod: talvez a pasta [font=Courier New]CPPFPS\Binaries\Win64[/font] tenha o mesmo carregador de DLL com dois nomes (ex.: [font=Courier New]version.dll[/font] e [font=Courier New]winmm.dll[/font]). O instalador avisa (desde a v1.0.32); mantenha o que o outro mod pede e renomeie o segundo para [font=Courier New].off[/font].
+[*]O jogo fecha ao iniciar ou roda sem o co-op (sem menu F4): pode faltar o runtime do Microsoft Visual C++ (x64) - instale [url=https://aka.ms/vs/17/release/vc_redist.x64.exe]https://aka.ms/vs/17/release/vc_redist.x64.exe[/url] - ou um antivírus removeu [font=Courier New]ue4ss\UE4SS.dll[/font] (restaure da quarentena ou adicione uma exceção para a pasta do jogo). O instalador avisa nos dois casos (desde a v1.0.33).
 [*]Detalhes de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 [/list]
 
@@ -367,7 +373,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 
 [color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。[/color]
 
-[b]当前版本：v1.0.32[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
+[b]当前版本：v1.0.41[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
 
 [size=4][b][color=#c0473a]安装（每位玩家）[/color][/b][/size]
 [list=1]
@@ -399,8 +405,8 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 [size=4][b][color=#c0473a]共享内容[/color][/b][/size]
 [list]
 [*]每位玩家操作自己的完整角色；敌人、波次和金钱由房主运行。
-[*]射击、伤害（包括爆头）和敌人死亡双向同步；敌人会攻击每一位玩家。
-[*]倒地与救援代替死亡；倒地时通过队友的视角观战。
+[*]射击、伤害（包括爆头）和敌人死亡双向同步；敌人会攻击每一位玩家，血量最少的玩家会吸引更多敌人。
+[*]倒地与救援代替死亡；倒地时趴在地上，可以爬行并用手枪射击（没有手枪时会临时给一把），直到队友把你扶起。
 [*]部落模式 HUD、共享金钱的商店、拾取武器、队友击杀也给钱、首领血条。
 [*]换弹、近战、手雷、切换武器、手电（T）、慢动作（Q）和隐身（E）。
 [*]人肉盾牌（抓住、挟持、扔出敌人），队友的火焰会点燃真正的敌人。
@@ -413,6 +419,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 [*]尚未验证：在合作中从头到尾打完首领的脚本场景，以及在所有情况下两个真实 Steam 账号之间通过 Steam 加入。有人报告过尸体被 拉伸、玩家离开后声音消失，但我们未能复现——发生时请按 F7。
 [*]如果无法通过 Steam 加入，可以使用 IP 模式加 Radmin VPN / ZeroTier。
 [*]安装其他模组后游戏一启动就崩溃：游戏的 [font=Courier New]CPPFPS\Binaries\Win64[/font] 文件夹里可能有同一个 DLL 加载器的两个名字 （例如 [font=Courier New]version.dll[/font] 和 [font=Courier New]winmm.dll[/font]）。安装程序会提示（v1.0.32 起）；保留另一个模组需要的那个，把另一个改名为 [font=Courier New].off[/font]。
+[*]游戏启动即崩溃，或运行时没有联机（没有 F4 菜单）：可能缺少 Microsoft Visual C++ 运行库（x64）——请安装 [url=https://aka.ms/vs/17/release/vc_redist.x64.exe]https://aka.ms/vs/17/release/vc_redist.x64.exe[/url]；或者杀毒软件删除了 [font=Courier New]ue4ss\UE4SS.dll[/font]（从隔离区恢复，或把游戏文件夹加入例外）。安装程序会对这两种情况给出提示（v1.0.33 起）。
 [*]每个版本的详细说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
 [/list]
 

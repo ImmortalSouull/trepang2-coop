@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.43** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.44** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -36,23 +36,27 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 
 ## Jak grać
 Wszystko jest w jednym menu: **F4** (w menu głównym albo na poziomie).
-- **HOST** tworzy grę, **JOIN** łączy z adresem hosta (IP; w trybie Steam SteamID64 lub kod znajomego), **LEAVE** wychodzi; NEXT ARENA wybiera arenę Hordy.
+- **STWÓRZ GRĘ (HOST)** uruchamia twoją grę, **DOŁĄCZ (JOIN)** łączy z adresem hosta (IP; w trybie Steam SteamID64 lub kod znajomego), **WYJDŹ (LEAVE)** wychodzi; INNA ARENA wybiera arenę Hordy.
 - **Tryb sieci:** IP (host otwiera **port UDP 7777** albo wszyscy używają Porthole / Radmin VPN / ZeroTier) lub Steam
-  (bez przekierowania portów: host klika **INVITE (STEAM)** i wybiera znajomego w nakładce Steam; znajomy przyjmuje
-  zaproszenie albo klika hosta na liście „Steam friends hosting” w menu F4). Zmiana trybu wymaga restartu gry.
-- **ENEMY HEALTH:** twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
+  (bez przekierowania portów: host klika **ZAPROŚ (STEAM)** i wybiera znajomego w nakładce Steam; znajomy przyjmuje
+  zaproszenie albo klika hosta na liście „Znajomi ze Steam z otwartą grą” w menu F4). Zmiana trybu wymaga restartu gry.
+- **ZDROWIE WROGÓW (ENEMY HEALTH):** twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
 - **PVP** (nowość w v1.0.30, włącza host, domyślnie wyłączone): strzały, ciosy, kopnięcia z wyskoku i granaty graczy
   ranią się nawzajem (strzały w głowę się liczą). Gracz zabity przez innego gracza po 5 s wstaje z pełnym zdrowiem —
   bez podnoszenia i bez restartu; zabójstwa widać na liście graczy F4. Wyłączone = żadnego ognia w swoich. Także `pvp=1` w config.txt.
-- **LOOK:** jak widzą cię inni — strój z kryjówki albo dowolny z 300 wyglądów wrogów z 30 frakcji, z podglądem.
-- **EXTRAS** (każdy gracz ma własne, „wył.” = gra bez zmian): regeneracja zdrowia, więcej pancerza, automatyczne
+- **MECZ (MATCH)** (nowość w v1.0.44, włącza host): wygrywa ten, kto pierwszy zdobędzie 5, 10, 15, 20 lub 30 zabójstw. Wynik widzą wszyscy, przez 10 sekund gracze nie ranią się nawzajem, potem zaczyna się nowy mecz od zera. To samo: `pvp_limit=10` w config.txt. Po śmierci w PvP na arenie Hordy wracasz z dala od przeciwników, a nie tuż przed nimi.
+- **DRUŻYNY (TEAMS)** (nowość w v1.0.44, 3–4 graczy, włącza host): CZERWONI to host i wybrany przez niego gracz, NIEBIESCY to reszta. Gracze z jednej drużyny nie ranią się nawzajem, a zabójstwa drużyny liczą się razem. To samo: `pvp_teams=1` w config.txt.
+- Menu i komunikaty moda są w języku gry (nowość w v1.0.44): polski, angielski, rosyjski, niemiecki, hiszpański, portugalski (Brazylia), chiński uproszczony. Inny: `lang=en` w config.txt.
+- Gdy jest nowa wersja, mod powie o tym w menu głównym i w F4 (nowość w v1.0.44). Pyta GitHuba tylko o numer wersji; `check_updates=0` w config.txt to wyłącza.
+- **WYGLĄD (LOOK):** jak widzą cię inni — strój z kryjówki albo dowolny z 300 wyglądów wrogów z 30 frakcji, z podglądem.
+- **DODATKI (EXTRAS)** (każdy gracz ma własne, „wył.” = gra bez zmian): regeneracja zdrowia, więcej pancerza, automatyczne
   uzupełnianie, uzupełnianie za zabójstwo, leczenie za egzekucję, zachowanie modyfikacji na podniesionej broni,
   zapamiętywanie kodów, randomizer.
 - **F6:** modyfikacje broni w dowolnym miejscu; w kryjówce misje, strój, symulator walki, kody; w Hordzie sklep.
 - **X:** znacznik dla wszystkich. **F7:** wyślij raport o błędzie (patrz niżej).
 
 ## Kampania
-Graj jak zwykle: w kryjówce albo w misji host wciska **F4 → HOST** (poziom wczytuje się od ostatniego punktu
+Graj jak zwykle: w kryjówce albo w misji host wciska **F4 → STWÓRZ GRĘ** (poziom wczytuje się od ostatniego punktu
 kontrolnego), a znajomi dołączają. Gdziekolwiek pójdzie gra hosta (start misji, kolejny poziom, punkt kontrolny,
 restart), znajomi idą za nim. Wyzwalacze fabularne, drzwi, terminale, dźwignie, windy i sceny skryptowe są wspólne,
 przerywniki czekają na wszystkich i grają u wszystkich naraz, radio i napisy słyszy każdy, znaczniki celów widzi każdy.
@@ -66,7 +70,7 @@ Gdy wszyscy padną — powrót do ostatniego punktu kontrolnego. Zakończenie te
 - Przeładowania, ciosy, granaty, zmiana broni, latarki (T), spowolnienie (Q) i niewidzialność (E).
 - Żywe tarcze (chwyć, trzymaj, rzuć wroga), ogień partnerów podpala prawdziwych wrogów.
 - Odblokowania (misje, cele specjalne, modyfikacje broni, dwie bronie) liczą się każdemu graczowi.
-- Spadłeś z mapy albo utknąłeś? Wrócisz do hosta (albo F4 → TO THE HOST).
+- Spadłeś z mapy albo utknąłeś? Wrócisz do hosta (albo F4 → DO HOSTA).
 
 ## Znane problemy
 - Jeszcze nie sprawdzone: sceny skryptowe bossów od początku do końca w kooperacji oraz dołączanie przez Steam między

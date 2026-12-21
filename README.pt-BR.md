@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.43** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.44** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -36,15 +36,19 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 
 ## Como jogar
 Tudo fica em um menu: **F4** (no menu principal ou em uma fase).
-- **HOST** cria uma partida, **JOIN** conecta ao endereço do anfitrião (IP; no modo Steam, SteamID64 ou código de amigo), **LEAVE** sai; NEXT ARENA escolhe a arena da Horda.
+- **CRIAR JOGO (HOST)** cria uma partida, **ENTRAR (JOIN)** conecta ao endereço do anfitrião (IP; no modo Steam, SteamID64 ou código de amigo), **SAIR (LEAVE)** sai; OUTRA ARENA escolhe a arena da Horda.
 - **Modo de rede:** IP (o anfitrião abre a **porta UDP 7777**, ou todos usam Porthole / Radmin VPN / ZeroTier) ou Steam
-  (sem abrir portas: o anfitrião aperta **INVITE (STEAM)** e escolhe um amigo na sobreposição da Steam; o amigo aceita ou
-  clica no anfitrião em "Steam friends hosting" no menu F4). Trocar o modo exige reiniciar o jogo.
-- **ENEMY HEALTH:** inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
+  (sem abrir portas: o anfitrião aperta **CONVIDAR (STEAM)** e escolhe um amigo na sobreposição da Steam; o amigo aceita ou
+  clica no anfitrião em "Amigos do Steam com jogo aberto" no menu F4). Trocar o modo exige reiniciar o jogo.
+- **VIDA DOS INIMIGOS (ENEMY HEALTH):** inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
 - **PVP** (novo na v1.0.30, o anfitrião liga, desligado por padrão): tiros, golpes, voadoras e granadas dos jogadores
   ferem uns aos outros (tiros na cabeça contam). Quem é morto por outro jogador volta de pé com a vida cheia 5 s depois,
   sem reviver e sem reiniciar; as mortes aparecem na lista de jogadores do F4. Desligado = nada de fogo amigo. Também `pvp=1` no config.txt.
-- **LOOK:** como os outros te veem — sua roupa do esconderijo ou qualquer um de 300 visuais de inimigos em 30 facções, com prévia.
+- **PARTIDA (MATCH)** (novo na v1.0.44, o anfitrião liga): vence quem chegar primeiro a 5, 10, 15, 20 ou 30 abates. Todos veem o resultado, por 10 segundos os jogadores não se ferem e depois começa uma nova partida do zero. Também `pvp_limit=10` no config.txt. Depois de uma morte PvP numa arena de Horda você volta longe dos adversários, não na frente deles.
+- **EQUIPES (TEAMS)** (novo na v1.0.44, 3-4 jogadores, o anfitrião liga): VERMELHO são o anfitrião e o jogador que ele escolher, AZUL o resto. Companheiros não se ferem e os abates da equipe são somados. Também `pvp_teams=1` no config.txt.
+- O menu e as mensagens do mod seguem o idioma do jogo (novo na v1.0.44): português do Brasil, inglês, russo, alemão, espanhol, polonês, chinês simplificado. Outro: `lang=en` no config.txt.
+- Quando sai uma versão nova, o mod avisa no menu principal e no F4 (novo na v1.0.44). Ele só pergunta ao GitHub o número da versão; `check_updates=0` no config.txt desliga isso.
+- **VISUAL (LOOK):** como os outros te veem — sua roupa do esconderijo ou qualquer um de 300 visuais de inimigos em 30 facções, com prévia.
 - **EXTRAS** (cada jogador tem os seus, desligado = o jogo como é): regeneração de vida, mais armadura, reabastecimento
   automático, reabastecimento por abate, cura por execução, manter as modificações em armas pegas, lembrar trapaças,
   randomizador.
@@ -52,7 +56,7 @@ Tudo fica em um menu: **F4** (no menu principal ou em uma fase).
 - **X:** um marcador para todos. **F7:** enviar um relatório de erro (veja abaixo).
 
 ## Campanha
-Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta **F4 → HOST** (a fase recarrega do último
+Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta **F4 → CRIAR JOGO** (a fase recarrega do último
 checkpoint) e os amigos entram. Para onde a partida do anfitrião for (início de missão, próxima fase, checkpoint,
 reinício), os amigos seguem. Gatilhos da história, portas, terminais, alavancas, elevadores e cenas roteirizadas são
 compartilhados, as cinemáticas esperam todos e passam para todos ao mesmo tempo, o rádio e as legendas são ouvidos por
@@ -67,7 +71,7 @@ no cooperativo.
 - Recargas, golpes corpo a corpo, granadas, troca de arma, lanternas (T), câmera lenta (Q) e invisibilidade (E).
 - Escudos humanos (agarrar, segurar, arremessar um inimigo); o fogo dos parceiros queima os inimigos reais.
 - Desbloqueios (missões, alvos de alto valor, personalização de armas, duas armas) contam para cada jogador.
-- Caiu do mapa ou ficou preso? Você volta para o anfitrião (ou F4 → TO THE HOST).
+- Caiu do mapa ou ficou preso? Você volta para o anfitrião (ou F4 → IR AO HOST).
 
 ## Problemas conhecidos
 - Ainda não verificado: as cenas roteirizadas dos chefes do início ao fim no cooperativo e entrar pela Steam entre duas

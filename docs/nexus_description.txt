@@ -2,7 +2,7 @@ An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]:
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17. No game files are stored or distributed here.[/color]
 
-[b]Current version: v1.0.43[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v1.0.44[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Install (every player)[/color][/b][/size]
 [list=1]
@@ -22,6 +22,10 @@ Everything is in one menu: [b]F4[/b] (in the main menu or in a level).
 [*][b]Network mode:[/b] IP (the host opens [b]UDP port 7777[/b], or everyone uses Porthole / Radmin VPN / ZeroTier) or Steam (no port forwarding: the host presses [b]INVITE (STEAM)[/b] and picks a friend in the Steam overlay; the friend accepts, or clicks the host under "Steam friends hosting" in the F4 menu). Switching the mode needs a game restart.
 [*][b]ENEMY HEALTH:[/b] tougher enemies for more players (+0..200% per extra player, default +50%).
 [*][b]PVP[/b] (new in v1.0.30, the host's switch, off by default): players' shots, melee, dropkicks and grenades hurt each other (headshots count). A player killed by another is back on their feet with full health 5 s later - no revive, no restart; kills show in the F4 player list. Off = no friendly fire at all. Also [font=Courier New]pvp=1[/font] in config.txt.
+[*][b]MATCH[/b] (new in v1.0.44, the host's switch): the first player with 5, 10, 15, 20 or 30 kills wins, everyone sees the result, and after 10 seconds without PvP damage a new match starts from zero. Also [font=Courier New]pvp_limit=10[/font] in config.txt. After a PvP kill in a Horde arena you come back away from your opponents, not in front of them.
+[*][b]TEAMS[/b] (new in v1.0.44, 3-4 players, the host's switch): RED is the host and the player they pick, BLUE the rest. Teammates can't hurt each other, and a team's kills count together. Also [font=Courier New]pvp_teams=1[/font] in config.txt.
+[*]The mod's menu and messages follow the game's language (new in v1.0.44): English, Russian, German, Spanish, Polish, Brazilian Portuguese, Simplified Chinese. Another one: [font=Courier New]lang=en[/font] in config.txt.
+[*]When a newer version is out, the mod says so in the main menu and in F4 (new in v1.0.44). It only asks GitHub for the version number; [font=Courier New]check_updates=0[/font] in config.txt turns it off.
 [*][b]LOOK:[/b] how the others see you — your safehouse outfit or any of 300 enemy looks in 30 factions, with a preview.
 [*][b]EXTRAS[/b] (each player's own, off = the game as it is): health regen, more armour, auto resupply, resupply on kill, heal on execution, keep weapon mods on picked-up guns, remember cheats, randomizer.
 [*][b]F6:[/b] weapon mods anywhere; in the safehouse missions, outfit, combat simulator, cheats; in Horde the shop.
@@ -63,7 +67,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по замыслу игрока. Он не связан с Trepang Studios / Team17. Файлы игры здесь не хранятся и не распространяются.[/color]
 
-[b]Текущая версия: v1.0.43[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v1.0.44[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Установка (каждому игроку)[/color][/b][/size]
 [list=1]
@@ -79,18 +83,22 @@ The mod sends a report on its own errors, when a join doesn't get through within
 [size=4][b][color=#c0473a]Как играть[/color][/b][/size]
 Всё в одном меню: [b]F4[/b] (в главном меню или на уровне).
 [list]
-[*][b]HOST[/b] создаёт игру, [b]JOIN[/b] подключается по адресу хоста (IP; в режиме Steam — SteamID64 или код друга), [b]LEAVE[/b] — выход; NEXT ARENA выбирает арену «Орды».
-[*][b]Режим сети:[/b] IP (хост открывает [b]UDP-порт 7777[/b], или все используют Porthole / Radmin VPN / ZeroTier) или Steam (порты не нужны: хост жмёт [b]INVITE (STEAM)[/b] и выбирает друга в оверлее Steam; друг принимает приглашение или нажимает на хоста в списке «Steam friends hosting» в меню F4). После смены режима нужно перезапустить игру.
-[*][b]ENEMY HEALTH:[/b] враги крепче, когда игроков больше (+0..200% за каждого лишнего игрока, по умолчанию +50%).
+[*][b]СОЗДАТЬ ИГРУ (HOST)[/b] начинает вашу игру, [b]ВОЙТИ (JOIN)[/b] подключается по адресу хоста (IP; в режиме Steam — SteamID64 или код друга), [b]ВЫЙТИ (LEAVE)[/b] — выход; ДРУГАЯ АРЕНА выбирает арену «Орды».
+[*][b]Режим сети:[/b] IP (хост открывает [b]UDP-порт 7777[/b], или все используют Porthole / Radmin VPN / ZeroTier) или Steam (порты не нужны: хост жмёт [b]ПОЗВАТЬ (STEAM)[/b] и выбирает друга в оверлее Steam; друг принимает приглашение или нажимает на хоста в списке «Друзья Steam с открытой игрой» в меню F4). После смены режима нужно перезапустить игру.
+[*][b]ЗДОРОВЬЕ ВРАГОВ (ENEMY HEALTH):[/b] враги крепче, когда игроков больше (+0..200% за каждого лишнего игрока, по умолчанию +50%).
 [*][b]PVP[/b] (новое в v1.0.30, включает хост, по умолчанию выключено): выстрелы, удары, пинки в прыжке и гранаты игроков ранят друг друга (хедшоты считаются). Убитый другим игроком через 5 с снова на ногах с полным здоровьем — без подъёма и без перезапуска; убийства видны в списке игроков F4. Выключено — урона по своим нет совсем. Также [font=Courier New]pvp=1[/font] в config.txt.
-[*][b]LOOK:[/b] каким вас видят другие — одежда из убежища или любой из 300 видов врагов в 30 фракциях, с предпросмотром.
-[*][b]EXTRAS[/b] (у каждого игрока свои, «выкл.» — как в обычной игре): восстановление здоровья, больше брони, авто-пополнение, пополнение за убийство, лечение за казнь, сохранение модулей на подобранном оружии, запоминание читов, рандомайзер.
+[*][b]МАТЧ (MATCH)[/b] (новое в v1.0.44, включает хост): побеждает тот, кто первым наберёт 5, 10, 15, 20 или 30 убийств. Результат видят все, 10 секунд игроки не ранят друг друга, потом начинается новый матч с нуля. То же самое: [font=Courier New]pvp_limit=10[/font] в config.txt. После убийства в PvP на арене Орды вы возвращаетесь подальше от противников, а не прямо перед ними.
+[*][b]КОМАНДЫ (TEAMS)[/b] (новое в v1.0.44, 3–4 игрока, включает хост): КРАСНЫЕ — хост и выбранный им игрок, СИНИЕ — остальные. Свои друг друга не ранят, убийства команды считаются вместе. То же самое: [font=Courier New]pvp_teams=1[/font] в config.txt.
+[*]Меню и сообщения мода — на языке игры (новое в v1.0.44): русский, английский, немецкий, испанский, польский, бразильский португальский, упрощённый китайский. Другой: [font=Courier New]lang=en[/font] в config.txt.
+[*]Если вышла новая версия, мод скажет об этом в главном меню и в F4 (новое в v1.0.44). У GitHub спрашивается только номер версии; [font=Courier New]check_updates=0[/font] в config.txt выключает проверку.
+[*][b]ОБЛИК (LOOK):[/b] каким вас видят другие — одежда из убежища или любой из 300 видов врагов в 30 фракциях, с предпросмотром.
+[*][b]ДОПОЛНЕНИЯ (EXTRAS)[/b] (у каждого игрока свои, «выкл.» — как в обычной игре): восстановление здоровья, больше брони, авто-пополнение, пополнение за убийство, лечение за казнь, сохранение модулей на подобранном оружии, запоминание читов, рандомайзер.
 [*][b]F6:[/b] модули оружия где угодно; в убежище — миссии, одежда, боевой симулятор, читы; в «Орде» — магазин.
 [*][b]X:[/b] метка для всех. [b]F7:[/b] отправить отчёт об ошибке (см. ниже).
 [/list]
 
 [size=4][b][color=#c0473a]Кампания[/color][/b][/size]
-Играйте как обычно: в убежище или в миссии хост жмёт [b]F4 → HOST[/b] (уровень перезагружается с последней контрольной точки), и друзья подключаются. Куда бы ни пошла игра хоста (начало миссии, следующий уровень, контрольная точка, перезапуск), друзья идут следом. Сюжетные триггеры, двери, терминалы, рычаги, лифты и постановочные сцены общие, катсцены ждут всех игроков и идут у всех одновременно, радио и субтитры слышат все, метки задач видят все. Если упали все — назад к последней контрольной точке. Концовка в коопе тоже работает.
+Играйте как обычно: в убежище или в миссии хост жмёт [b]F4 → СОЗДАТЬ ИГРУ[/b] (уровень перезагружается с последней контрольной точки), и друзья подключаются. Куда бы ни пошла игра хоста (начало миссии, следующий уровень, контрольная точка, перезапуск), друзья идут следом. Сюжетные триггеры, двери, терминалы, рычаги, лифты и постановочные сцены общие, катсцены ждут всех игроков и идут у всех одновременно, радио и субтитры слышат все, метки задач видят все. Если упали все — назад к последней контрольной точке. Концовка в коопе тоже работает.
 
 [size=4][b][color=#c0473a]Что общее[/color][/b][/size]
 [list]
@@ -101,7 +109,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 [*]Перезарядка, удары, гранаты, смена оружия, фонарики (T), замедление (Q) и невидимость (E).
 [*]Живой щит (схватить, держать, бросить врага), огонь напарников поджигает настоящих врагов.
 [*]Открытия (миссии, особые цели, модификации оружия, два оружия) засчитываются каждому игроку.
-[*]Упали с карты или застряли? Вас вернёт к хосту (или F4 → TO THE HOST).
+[*]Упали с карты или застряли? Вас вернёт к хосту (или F4 → К ХОСТУ).
 [/list]
 
 [size=4][b][color=#c0473a]Известные проблемы[/color][/b][/size]
@@ -125,7 +133,7 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie są tu przechowywane ani rozpowszechniane.[/color]
 
-[b]Aktualna wersja: v1.0.43[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v1.0.44[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalacja (każdy gracz)[/color][/b][/size]
 [list=1]
@@ -141,18 +149,22 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 [size=4][b][color=#c0473a]Jak grać[/color][/b][/size]
 Wszystko jest w jednym menu: [b]F4[/b] (w menu głównym albo na poziomie).
 [list]
-[*][b]HOST[/b] tworzy grę, [b]JOIN[/b] łączy z adresem hosta (IP; w trybie Steam SteamID64 lub kod znajomego), [b]LEAVE[/b] wychodzi; NEXT ARENA wybiera arenę Hordy.
-[*][b]Tryb sieci:[/b] IP (host otwiera [b]port UDP 7777[/b] albo wszyscy używają Porthole / Radmin VPN / ZeroTier) lub Steam (bez przekierowania portów: host klika [b]INVITE (STEAM)[/b] i wybiera znajomego w nakładce Steam; znajomy przyjmuje zaproszenie albo klika hosta na liście „Steam friends hosting” w menu F4). Zmiana trybu wymaga restartu gry.
-[*][b]ENEMY HEALTH:[/b] twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
+[*][b]STWÓRZ GRĘ (HOST)[/b] uruchamia twoją grę, [b]DOŁĄCZ (JOIN)[/b] łączy z adresem hosta (IP; w trybie Steam SteamID64 lub kod znajomego), [b]WYJDŹ (LEAVE)[/b] wychodzi; INNA ARENA wybiera arenę Hordy.
+[*][b]Tryb sieci:[/b] IP (host otwiera [b]port UDP 7777[/b] albo wszyscy używają Porthole / Radmin VPN / ZeroTier) lub Steam (bez przekierowania portów: host klika [b]ZAPROŚ (STEAM)[/b] i wybiera znajomego w nakładce Steam; znajomy przyjmuje zaproszenie albo klika hosta na liście „Znajomi ze Steam z otwartą grą” w menu F4). Zmiana trybu wymaga restartu gry.
+[*][b]ZDROWIE WROGÓW (ENEMY HEALTH):[/b] twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
 [*][b]PVP[/b] (nowość w v1.0.30, włącza host, domyślnie wyłączone): strzały, ciosy, kopnięcia z wyskoku i granaty graczy ranią się nawzajem (strzały w głowę się liczą). Gracz zabity przez innego gracza po 5 s wstaje z pełnym zdrowiem — bez podnoszenia i bez restartu; zabójstwa widać na liście graczy F4. Wyłączone = żadnego ognia w swoich. Także [font=Courier New]pvp=1[/font] w config.txt.
-[*][b]LOOK:[/b] jak widzą cię inni — strój z kryjówki albo dowolny z 300 wyglądów wrogów z 30 frakcji, z podglądem.
-[*][b]EXTRAS[/b] (każdy gracz ma własne, „wył.” = gra bez zmian): regeneracja zdrowia, więcej pancerza, automatyczne uzupełnianie, uzupełnianie za zabójstwo, leczenie za egzekucję, zachowanie modyfikacji na podniesionej broni, zapamiętywanie kodów, randomizer.
+[*][b]MECZ (MATCH)[/b] (nowość w v1.0.44, włącza host): wygrywa ten, kto pierwszy zdobędzie 5, 10, 15, 20 lub 30 zabójstw. Wynik widzą wszyscy, przez 10 sekund gracze nie ranią się nawzajem, potem zaczyna się nowy mecz od zera. To samo: [font=Courier New]pvp_limit=10[/font] w config.txt. Po śmierci w PvP na arenie Hordy wracasz z dala od przeciwników, a nie tuż przed nimi.
+[*][b]DRUŻYNY (TEAMS)[/b] (nowość w v1.0.44, 3–4 graczy, włącza host): CZERWONI to host i wybrany przez niego gracz, NIEBIESCY to reszta. Gracze z jednej drużyny nie ranią się nawzajem, a zabójstwa drużyny liczą się razem. To samo: [font=Courier New]pvp_teams=1[/font] w config.txt.
+[*]Menu i komunikaty moda są w języku gry (nowość w v1.0.44): polski, angielski, rosyjski, niemiecki, hiszpański, portugalski (Brazylia), chiński uproszczony. Inny: [font=Courier New]lang=en[/font] w config.txt.
+[*]Gdy jest nowa wersja, mod powie o tym w menu głównym i w F4 (nowość w v1.0.44). Pyta GitHuba tylko o numer wersji; [font=Courier New]check_updates=0[/font] w config.txt to wyłącza.
+[*][b]WYGLĄD (LOOK):[/b] jak widzą cię inni — strój z kryjówki albo dowolny z 300 wyglądów wrogów z 30 frakcji, z podglądem.
+[*][b]DODATKI (EXTRAS)[/b] (każdy gracz ma własne, „wył.” = gra bez zmian): regeneracja zdrowia, więcej pancerza, automatyczne uzupełnianie, uzupełnianie za zabójstwo, leczenie za egzekucję, zachowanie modyfikacji na podniesionej broni, zapamiętywanie kodów, randomizer.
 [*][b]F6:[/b] modyfikacje broni w dowolnym miejscu; w kryjówce misje, strój, symulator walki, kody; w Hordzie sklep.
 [*][b]X:[/b] znacznik dla wszystkich. [b]F7:[/b] wyślij raport o błędzie (patrz niżej).
 [/list]
 
 [size=4][b][color=#c0473a]Kampania[/color][/b][/size]
-Graj jak zwykle: w kryjówce albo w misji host wciska [b]F4 → HOST[/b] (poziom wczytuje się od ostatniego punktu kontrolnego), a znajomi dołączają. Gdziekolwiek pójdzie gra hosta (start misji, kolejny poziom, punkt kontrolny, restart), znajomi idą za nim. Wyzwalacze fabularne, drzwi, terminale, dźwignie, windy i sceny skryptowe są wspólne, przerywniki czekają na wszystkich i grają u wszystkich naraz, radio i napisy słyszy każdy, znaczniki celów widzi każdy. Gdy wszyscy padną — powrót do ostatniego punktu kontrolnego. Zakończenie też działa w kooperacji.
+Graj jak zwykle: w kryjówce albo w misji host wciska [b]F4 → STWÓRZ GRĘ[/b] (poziom wczytuje się od ostatniego punktu kontrolnego), a znajomi dołączają. Gdziekolwiek pójdzie gra hosta (start misji, kolejny poziom, punkt kontrolny, restart), znajomi idą za nim. Wyzwalacze fabularne, drzwi, terminale, dźwignie, windy i sceny skryptowe są wspólne, przerywniki czekają na wszystkich i grają u wszystkich naraz, radio i napisy słyszy każdy, znaczniki celów widzi każdy. Gdy wszyscy padną — powrót do ostatniego punktu kontrolnego. Zakończenie też działa w kooperacji.
 
 [size=4][b][color=#c0473a]Co jest wspólne[/color][/b][/size]
 [list]
@@ -163,7 +175,7 @@ Graj jak zwykle: w kryjówce albo w misji host wciska [b]F4 → HOST[/b] (poziom
 [*]Przeładowania, ciosy, granaty, zmiana broni, latarki (T), spowolnienie (Q) i niewidzialność (E).
 [*]Żywe tarcze (chwyć, trzymaj, rzuć wroga), ogień partnerów podpala prawdziwych wrogów.
 [*]Odblokowania (misje, cele specjalne, modyfikacje broni, dwie bronie) liczą się każdemu graczowi.
-[*]Spadłeś z mapy albo utknąłeś? Wrócisz do hosta (albo F4 → TO THE HOST).
+[*]Spadłeś z mapy albo utknąłeś? Wrócisz do hosta (albo F4 → DO HOSTA).
 [/list]
 
 [size=4][b][color=#c0473a]Znane problemy[/color][/b][/size]
@@ -187,7 +199,7 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
 
-[b]Aktuelle Version: v1.0.43[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktuelle Version: v1.0.44[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Installation (jeder Spieler)[/color][/b][/size]
 [list=1]
@@ -203,18 +215,22 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 [size=4][b][color=#c0473a]Spielen[/color][/b][/size]
 Alles ist in einem Menü: [b]F4[/b] (im Hauptmenü oder in einem Level).
 [list]
-[*][b]HOST[/b] startet ein Spiel, [b]JOIN[/b] verbindet mit der Adresse des Hosts (IP; im Steam-Modus SteamID64 oder Freundescode), [b]LEAVE[/b] verlässt es; NEXT ARENA wählt die Horde-Arena.
-[*][b]Netzwerkmodus:[/b] IP (der Host öffnet [b]UDP-Port 7777[/b], oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder Steam (keine Portfreigabe: Der Host drückt [b]INVITE (STEAM)[/b] und wählt einen Freund im Steam-Overlay; der Freund nimmt an oder klickt im F4-Menü unter „Steam friends hosting“ auf den Host). Nach dem Wechsel das Spiel neu starten.
-[*][b]ENEMY HEALTH:[/b] zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
+[*][b]HOSTEN (HOST)[/b] startet ein Spiel, [b]JOIN[/b] verbindet mit der Adresse des Hosts (IP; im Steam-Modus SteamID64 oder Freundescode), [b]RAUS (LEAVE)[/b] verlässt es; NÄCHSTE ARENA wählt die Horde-Arena.
+[*][b]Netzwerkmodus:[/b] IP (der Host öffnet [b]UDP-Port 7777[/b], oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder Steam (keine Portfreigabe: Der Host drückt [b]EINLADEN (STEAM)[/b] und wählt einen Freund im Steam-Overlay; der Freund nimmt an oder klickt im F4-Menü unter „Steam-Freunde, die hosten“ auf den Host). Nach dem Wechsel das Spiel neu starten.
+[*][b]GEGNER-GESUNDHEIT (ENEMY HEALTH):[/b] zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
 [*][b]PVP[/b] (neu in v1.0.30, schaltet der Host, standardmäßig aus): Schüsse, Nahkampf, Dropkicks und Granaten der Spieler verletzen sich gegenseitig (Kopftreffer zählen). Wer von einem Spieler getötet wird, steht 5 s später mit voller Gesundheit wieder auf – ohne Wiederbeleben, ohne Neustart; Kills stehen in der F4-Spielerliste. Aus = gar kein Eigenbeschuss. Auch [font=Courier New]pvp=1[/font] in config.txt.
-[*][b]LOOK:[/b] wie dich die anderen sehen — dein Safehouse-Outfit oder eines von 300 Gegner-Aussehen aus 30 Fraktionen, mit Vorschau.
+[*][b]MATCH[/b] (neu in v1.0.44, schaltet der Host): Wer zuerst 5, 10, 15, 20 oder 30 Kills hat, gewinnt. Alle sehen das Ergebnis, 10 Sekunden lang verletzen sich die Spieler nicht, dann beginnt ein neues Match bei null. Auch [font=Courier New]pvp_limit=10[/font] in config.txt. Nach einem PvP-Kill in einer Horde-Arena kommst du fern von deinen Gegnern zurück, nicht direkt vor ihnen.
+[*][b]TEAMS[/b] (neu in v1.0.44, 3–4 Spieler, schaltet der Host): ROT sind der Host und der Spieler, den er wählt, BLAU der Rest. Teamkollegen verletzen sich nicht, und die Kills eines Teams zählen zusammen. Auch [font=Courier New]pvp_teams=1[/font] in config.txt.
+[*]Menü und Meldungen der Mod folgen der Sprache des Spiels (neu in v1.0.44): Deutsch, Englisch, Russisch, Spanisch, Polnisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch. Andere: [font=Courier New]lang=en[/font] in config.txt.
+[*]Gibt es eine neue Version, sagt die Mod es im Hauptmenü und in F4 (neu in v1.0.44). Sie fragt GitHub nur nach der Versionsnummer; [font=Courier New]check_updates=0[/font] in config.txt schaltet es ab.
+[*][b]AUSSEHEN (LOOK):[/b] wie dich die anderen sehen — dein Safehouse-Outfit oder eines von 300 Gegner-Aussehen aus 30 Fraktionen, mit Vorschau.
 [*][b]EXTRAS[/b] (jeder Spieler für sich, aus = Spiel wie gewohnt): Gesundheitsregeneration, mehr Rüstung, automatisches Nachfüllen, Nachfüllen bei Kills, Heilung bei Exekutionen, Waffenmods auf aufgehobenen Waffen behalten, Cheats merken, Randomizer.
 [*][b]F6:[/b] Waffenmods überall; im Safehouse Missionen, Outfit, Kampfsimulator, Cheats; in der Horde der Shop.
 [*][b]X:[/b] eine Markierung für alle. [b]F7:[/b] Fehlerbericht senden (siehe unten).
 [/list]
 
 [size=4][b][color=#c0473a]Kampagne[/color][/b][/size]
-Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host [b]F4 → HOST[/b] (das Level lädt vom letzten Checkpoint neu), und die Freunde treten bei. Wohin das Spiel des Hosts auch geht (Missionsstart, nächstes Level, Checkpoint, Neustart), die Freunde folgen. Story-Auslöser, Türen, Terminals, Hebel, Aufzüge und geskriptete Szenen sind gemeinsam, Zwischensequenzen warten auf alle und laufen bei allen gleichzeitig, Funksprüche und Untertitel hören alle, Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoint. Das Ende funktioniert auch im Koop.
+Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host [b]F4 → HOSTEN[/b] (das Level lädt vom letzten Checkpoint neu), und die Freunde treten bei. Wohin das Spiel des Hosts auch geht (Missionsstart, nächstes Level, Checkpoint, Neustart), die Freunde folgen. Story-Auslöser, Türen, Terminals, Hebel, Aufzüge und geskriptete Szenen sind gemeinsam, Zwischensequenzen warten auf alle und laufen bei allen gleichzeitig, Funksprüche und Untertitel hören alle, Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoint. Das Ende funktioniert auch im Koop.
 
 [size=4][b][color=#c0473a]Was geteilt wird[/color][/b][/size]
 [list]
@@ -225,7 +241,7 @@ Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host [b]F4 →
 [*]Nachladen, Nahkampf, Granaten, Waffenwechsel, Taschenlampen (T), Zeitlupe (Q) und Unsichtbarkeit (E).
 [*]Menschliche Schilde (Gegner packen, halten, werfen), Feuer der Partner verbrennt die echten Gegner.
 [*]Freischaltungen (Missionen, HVTs, Waffenanpassungen, Dual Wield) zählen für jeden Spieler.
-[*]Von der Karte gefallen oder festgesteckt? Du kommst zurück zum Host (oder F4 → TO THE HOST).
+[*]Von der Karte gefallen oder festgesteckt? Du kommst zurück zum Host (oder F4 → ZUM HOST).
 [/list]
 
 [size=4][b][color=#c0473a]Bekannte Probleme[/color][/b][/size]
@@ -249,7 +265,7 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 
 [color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
 
-[b]Versión actual: v1.0.43[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versión actual: v1.0.44[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalación (cada jugador)[/color][/b][/size]
 [list=1]
@@ -265,18 +281,22 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 [size=4][b][color=#c0473a]Cómo jugar[/color][/b][/size]
 Todo está en un menú: [b]F4[/b] (en el menú principal o en un nivel).
 [list]
-[*][b]HOST[/b] crea una partida, [b]JOIN[/b] se conecta a la dirección del anfitrión (IP; en modo Steam, SteamID64 o código de amigo), [b]LEAVE[/b] sale; NEXT ARENA elige la arena de Horda.
-[*][b]Modo de red:[/b] IP (el anfitrión abre el [b]puerto UDP 7777[/b], o todos usan Porthole / Radmin VPN / ZeroTier) o Steam (sin abrir puertos: el anfitrión pulsa [b]INVITE (STEAM)[/b] y elige a un amigo en la interfaz de Steam; el amigo acepta o hace clic en el anfitrión en «Steam friends hosting» del menú F4). Cambiar el modo requiere reiniciar el juego.
-[*][b]ENEMY HEALTH:[/b] enemigos más duros con más jugadores (+0..200 % por jugador extra, +50 % por defecto).
+[*][b]CREAR PARTIDA (HOST)[/b] inicia tu partida, [b]UNIRSE (JOIN)[/b] se conecta a la dirección del anfitrión (IP; en modo Steam, SteamID64 o código de amigo), [b]SALIR (LEAVE)[/b] sale; OTRA ARENA elige la arena de Horda.
+[*][b]Modo de red:[/b] IP (el anfitrión abre el [b]puerto UDP 7777[/b], o todos usan Porthole / Radmin VPN / ZeroTier) o Steam (sin abrir puertos: el anfitrión pulsa [b]INVITAR (STEAM)[/b] y elige a un amigo en la interfaz de Steam; el amigo acepta o hace clic en el anfitrión en «Amigos de Steam con partida» del menú F4). Cambiar el modo requiere reiniciar el juego.
+[*][b]VIDA DE LOS ENEMIGOS (ENEMY HEALTH):[/b] enemigos más duros con más jugadores (+0..200 % por jugador extra, +50 % por defecto).
 [*][b]PVP[/b] (nuevo en v1.0.30, lo activa el anfitrión, desactivado por defecto): los disparos, golpes, patadas voladoras y granadas de los jugadores se hieren entre sí (los disparos a la cabeza cuentan). Quien muere a manos de otro jugador vuelve a estar de pie con la salud completa 5 s después, sin reanimar ni reiniciar; las bajas aparecen en la lista de jugadores de F4. Desactivado = nada de fuego amigo. También [font=Courier New]pvp=1[/font] en config.txt.
-[*][b]LOOK:[/b] cómo te ven los demás — tu ropa del refugio o cualquiera de 300 aspectos de enemigos en 30 facciones, con vista previa.
+[*][b]PARTIDA (MATCH)[/b] (nuevo en v1.0.44, lo activa el anfitrión): gana quien llegue primero a 5, 10, 15, 20 o 30 bajas. Todos ven el resultado, durante 10 segundos los jugadores no se hieren entre sí y luego empieza una partida nueva desde cero. También [font=Courier New]pvp_limit=10[/font] en config.txt. Tras una muerte PvP en una arena de Horda vuelves lejos de tus rivales, no delante de ellos.
+[*][b]EQUIPOS (TEAMS)[/b] (nuevo en v1.0.44, 3-4 jugadores, lo activa el anfitrión): ROJO son el anfitrión y el jugador que elija, AZUL el resto. Los compañeros no se hieren entre sí y las bajas de un equipo se suman. También [font=Courier New]pvp_teams=1[/font] en config.txt.
+[*]El menú y los mensajes del mod siguen el idioma del juego (nuevo en v1.0.44): español, inglés, ruso, alemán, polaco, portugués de Brasil, chino simplificado. Otro: [font=Courier New]lang=en[/font] en config.txt.
+[*]Si hay una versión nueva, el mod lo dice en el menú principal y en F4 (nuevo en v1.0.44). Solo pregunta a GitHub el número de versión; [font=Courier New]check_updates=0[/font] en config.txt lo desactiva.
+[*][b]ASPECTO (LOOK):[/b] cómo te ven los demás — tu ropa del refugio o cualquiera de 300 aspectos de enemigos en 30 facciones, con vista previa.
 [*][b]EXTRAS[/b] (cada jugador los suyos, desactivado = el juego tal cual): regeneración de salud, más armadura, recarga automática, recarga al matar, curación por ejecución, conservar las modificaciones en armas recogidas, recordar los trucos, aleatorizador.
 [*][b]F6:[/b] modificaciones de armas en cualquier lugar; en el refugio misiones, ropa, simulador de combate y trucos; en Horda la tienda.
 [*][b]X:[/b] un marcador para todos. [b]F7:[/b] enviar un informe de errores (ver abajo).
 [/list]
 
 [size=4][b][color=#c0473a]Campaña[/color][/b][/size]
-Juega como siempre: en el refugio o en una misión el anfitrión pulsa [b]F4 → HOST[/b] (el nivel se recarga desde el último punto de control) y los amigos se unen. Vaya adonde vaya la partida del anfitrión (inicio de misión, siguiente nivel, punto de control, reinicio), los amigos lo siguen. Los disparadores de la historia, puertas, terminales, palancas, ascensores y escenas guionizadas son compartidos, las cinemáticas esperan a todos y se ven a la vez, la radio y los subtítulos los oyen todos, y todos ven los marcadores de objetivos. Si caen todos, se vuelve al último punto de control. El final también funciona en cooperativo.
+Juega como siempre: en el refugio o en una misión el anfitrión pulsa [b]F4 → CREAR PARTIDA[/b] (el nivel se recarga desde el último punto de control) y los amigos se unen. Vaya adonde vaya la partida del anfitrión (inicio de misión, siguiente nivel, punto de control, reinicio), los amigos lo siguen. Los disparadores de la historia, puertas, terminales, palancas, ascensores y escenas guionizadas son compartidos, las cinemáticas esperan a todos y se ven a la vez, la radio y los subtítulos los oyen todos, y todos ven los marcadores de objetivos. Si caen todos, se vuelve al último punto de control. El final también funciona en cooperativo.
 
 [size=4][b][color=#c0473a]Qué se comparte[/color][/b][/size]
 [list]
@@ -287,7 +307,7 @@ Juega como siempre: en el refugio o en una misión el anfitrión pulsa [b]F4 →
 [*]Recargas, golpes cuerpo a cuerpo, granadas, cambio de arma, linternas (T), cámara lenta (Q) e invisibilidad (E).
 [*]Escudos humanos (agarrar, sujetar, lanzar a un enemigo); el fuego de los compañeros quema a los enemigos reales.
 [*]Los desbloqueos (misiones, objetivos de alto valor, personalización de armas, doble arma) cuentan para cada jugador.
-[*]¿Caíste del mapa o te atascaste? Vuelves con el anfitrión (o F4 → TO THE HOST).
+[*]¿Caíste del mapa o te atascaste? Vuelves con el anfitrión (o F4 → IR AL HOST).
 [/list]
 
 [size=4][b][color=#c0473a]Problemas conocidos[/color][/b][/size]
@@ -311,7 +331,7 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 
 [color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17. Nenhum arquivo do jogo é guardado ou distribuído aqui.[/color]
 
-[b]Versão atual: v1.0.43[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versão atual: v1.0.44[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalação (cada jogador)[/color][/b][/size]
 [list=1]
@@ -327,18 +347,22 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 [size=4][b][color=#c0473a]Como jogar[/color][/b][/size]
 Tudo fica em um menu: [b]F4[/b] (no menu principal ou em uma fase).
 [list]
-[*][b]HOST[/b] cria uma partida, [b]JOIN[/b] conecta ao endereço do anfitrião (IP; no modo Steam, SteamID64 ou código de amigo), [b]LEAVE[/b] sai; NEXT ARENA escolhe a arena da Horda.
-[*][b]Modo de rede:[/b] IP (o anfitrião abre a [b]porta UDP 7777[/b], ou todos usam Porthole / Radmin VPN / ZeroTier) ou Steam (sem abrir portas: o anfitrião aperta [b]INVITE (STEAM)[/b] e escolhe um amigo na sobreposição da Steam; o amigo aceita ou clica no anfitrião em "Steam friends hosting" no menu F4). Trocar o modo exige reiniciar o jogo.
-[*][b]ENEMY HEALTH:[/b] inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
+[*][b]CRIAR JOGO (HOST)[/b] cria uma partida, [b]ENTRAR (JOIN)[/b] conecta ao endereço do anfitrião (IP; no modo Steam, SteamID64 ou código de amigo), [b]SAIR (LEAVE)[/b] sai; OUTRA ARENA escolhe a arena da Horda.
+[*][b]Modo de rede:[/b] IP (o anfitrião abre a [b]porta UDP 7777[/b], ou todos usam Porthole / Radmin VPN / ZeroTier) ou Steam (sem abrir portas: o anfitrião aperta [b]CONVIDAR (STEAM)[/b] e escolhe um amigo na sobreposição da Steam; o amigo aceita ou clica no anfitrião em "Amigos do Steam com jogo aberto" no menu F4). Trocar o modo exige reiniciar o jogo.
+[*][b]VIDA DOS INIMIGOS (ENEMY HEALTH):[/b] inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
 [*][b]PVP[/b] (novo na v1.0.30, o anfitrião liga, desligado por padrão): tiros, golpes, voadoras e granadas dos jogadores ferem uns aos outros (tiros na cabeça contam). Quem é morto por outro jogador volta de pé com a vida cheia 5 s depois, sem reviver e sem reiniciar; as mortes aparecem na lista de jogadores do F4. Desligado = nada de fogo amigo. Também [font=Courier New]pvp=1[/font] no config.txt.
-[*][b]LOOK:[/b] como os outros te veem — sua roupa do esconderijo ou qualquer um de 300 visuais de inimigos em 30 facções, com prévia.
+[*][b]PARTIDA (MATCH)[/b] (novo na v1.0.44, o anfitrião liga): vence quem chegar primeiro a 5, 10, 15, 20 ou 30 abates. Todos veem o resultado, por 10 segundos os jogadores não se ferem e depois começa uma nova partida do zero. Também [font=Courier New]pvp_limit=10[/font] no config.txt. Depois de uma morte PvP numa arena de Horda você volta longe dos adversários, não na frente deles.
+[*][b]EQUIPES (TEAMS)[/b] (novo na v1.0.44, 3-4 jogadores, o anfitrião liga): VERMELHO são o anfitrião e o jogador que ele escolher, AZUL o resto. Companheiros não se ferem e os abates da equipe são somados. Também [font=Courier New]pvp_teams=1[/font] no config.txt.
+[*]O menu e as mensagens do mod seguem o idioma do jogo (novo na v1.0.44): português do Brasil, inglês, russo, alemão, espanhol, polonês, chinês simplificado. Outro: [font=Courier New]lang=en[/font] no config.txt.
+[*]Quando sai uma versão nova, o mod avisa no menu principal e no F4 (novo na v1.0.44). Ele só pergunta ao GitHub o número da versão; [font=Courier New]check_updates=0[/font] no config.txt desliga isso.
+[*][b]VISUAL (LOOK):[/b] como os outros te veem — sua roupa do esconderijo ou qualquer um de 300 visuais de inimigos em 30 facções, com prévia.
 [*][b]EXTRAS[/b] (cada jogador tem os seus, desligado = o jogo como é): regeneração de vida, mais armadura, reabastecimento automático, reabastecimento por abate, cura por execução, manter as modificações em armas pegas, lembrar trapaças, randomizador.
 [*][b]F6:[/b] modificações de armas em qualquer lugar; no esconderijo missões, roupa, simulador de combate e trapaças; na Horda a loja.
 [*][b]X:[/b] um marcador para todos. [b]F7:[/b] enviar um relatório de erro (veja abaixo).
 [/list]
 
 [size=4][b][color=#c0473a]Campanha[/color][/b][/size]
-Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta [b]F4 → HOST[/b] (a fase recarrega do último checkpoint) e os amigos entram. Para onde a partida do anfitrião for (início de missão, próxima fase, checkpoint, reinício), os amigos seguem. Gatilhos da história, portas, terminais, alavancas, elevadores e cenas roteirizadas são compartilhados, as cinemáticas esperam todos e passam para todos ao mesmo tempo, o rádio e as legendas são ouvidos por todos e todos veem os marcadores de objetivo. Se todos caírem, volta-se ao último checkpoint. O final também funciona no cooperativo.
+Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta [b]F4 → CRIAR JOGO[/b] (a fase recarrega do último checkpoint) e os amigos entram. Para onde a partida do anfitrião for (início de missão, próxima fase, checkpoint, reinício), os amigos seguem. Gatilhos da história, portas, terminais, alavancas, elevadores e cenas roteirizadas são compartilhados, as cinemáticas esperam todos e passam para todos ao mesmo tempo, o rádio e as legendas são ouvidos por todos e todos veem os marcadores de objetivo. Se todos caírem, volta-se ao último checkpoint. O final também funciona no cooperativo.
 
 [size=4][b][color=#c0473a]O que é compartilhado[/color][/b][/size]
 [list]
@@ -349,7 +373,7 @@ Jogue como sempre: no esconderijo ou em uma missão o anfitrião aperta [b]F4 �
 [*]Recargas, golpes corpo a corpo, granadas, troca de arma, lanternas (T), câmera lenta (Q) e invisibilidade (E).
 [*]Escudos humanos (agarrar, segurar, arremessar um inimigo); o fogo dos parceiros queima os inimigos reais.
 [*]Desbloqueios (missões, alvos de alto valor, personalização de armas, duas armas) contam para cada jogador.
-[*]Caiu do mapa ou ficou preso? Você volta para o anfitrião (ou F4 → TO THE HOST).
+[*]Caiu do mapa ou ficou preso? Você volta para o anfitrião (ou F4 → IR AO HOST).
 [/list]
 
 [size=4][b][color=#c0473a]Problemas conhecidos[/color][/b][/size]
@@ -373,7 +397,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 
 [color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。[/color]
 
-[b]当前版本：v1.0.43[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
+[b]当前版本：v1.0.44[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
 
 [size=4][b][color=#c0473a]安装（每位玩家）[/color][/b][/size]
 [list=1]
@@ -389,18 +413,22 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 [size=4][b][color=#c0473a]玩法[/color][/b][/size]
 所有功能都在一个菜单里：[b]F4[/b]（主菜单或关卡中都可以）。
 [list]
-[*][b]HOST[/b] 创建游戏，[b]JOIN[/b] 连接到主机的地址（IP；Steam 模式下为 SteamID64 或好友代码），[b]LEAVE[/b] 退出；NEXT ARENA 选择部落模式竞技场。
-[*][b]网络模式：[/b] IP（房主开放 [b]UDP 端口 7777[/b]，或所有人使用 Porthole / Radmin VPN / ZeroTier）或 Steam（无需端口转发： 房主按 [b]INVITE (STEAM)[/b] 并在 Steam 界面中选择好友；好友接受邀请，或在 F4 菜单的 “Steam friends hosting” 中点击房主）。 切换模式后需要重启游戏。
-[*][b]ENEMY HEALTH：[/b] 玩家越多敌人越强（每多一名玩家 +0..200%，默认 +50%）。
-[*][b]PVP[/b]（v1.0.30 新增，由主机开启，默认关闭）：玩家的射击、近战、飞踢和手雷会伤到彼此（爆头有效）。被其他玩家击杀的人 5 秒后满血站起，无需救援、不会重开；击杀数显示在 F4 玩家列表中。关闭时完全没有友军伤害。也可在 config.txt 写 [font=Courier New]pvp=1[/font]。
-[*][b]LOOK：[/b] 别人看到的你的样子——安全屋服装，或 30 个阵营的 300 种敌人外观之一，可预览。
-[*][b]EXTRAS[/b]（每位玩家各自设置，关闭 = 原版游戏）：生命恢复、更多护甲、自动补给、击杀补给、处决回血、捡起的武器保留配件、 记住作弊设置、随机化。
+[*][b]创建游戏 (HOST)[/b] 由你主持游戏，[b]加入 (JOIN)[/b] 连接到主机的地址（IP；Steam 模式下为 SteamID64 或好友代码），[b]离开 (LEAVE)[/b] 退出；下一个竞技场 选择部落模式竞技场。
+[*][b]网络模式：[/b] IP（房主开放 [b]UDP 端口 7777[/b]，或所有人使用 Porthole / Radmin VPN / ZeroTier）或 Steam（无需端口转发：房主按 [b]邀请（STEAM）[/b] 并在 Steam 界面中选择好友；好友接受邀请，或在 F4 菜单的 “正在主持的 Steam 好友” 中点击房主）。切换模式后需要重启游戏。
+[*][b]敌人生命值 (ENEMY HEALTH)：[/b] 玩家越多敌人越强（每多一名玩家 +0..200%，默认 +50%）。
+[*][b]PVP[/b]（v1.0.30 新增，由主机开启，默认关闭）：玩家的射击、近战、飞踢和手雷会伤到彼此（爆头有效）。被其他玩家击杀的人5 秒后满血站起，无需救援、不会重开；击杀数显示在 F4 玩家列表中。关闭时完全没有友军伤害。也可在 config.txt 写 [font=Courier New]pvp=1[/font]。
+[*][b]比赛 (MATCH)[/b]（v1.0.44 新增，由主机开启）：最先取得 5、10、15、20 或 30 次击杀的玩家获胜，所有人都会看到结果；之后 10 秒内玩家之间不会受到伤害，然后从零开始新的一局。也可在 config.txt 中设置 [font=Courier New]pvp_limit=10[/font]。在部落模式竞技场的 PvP 中被击杀后，你会在远离对手的地方重生，而不是在他们面前。
+[*][b]组队 (TEAMS)[/b]（v1.0.44 新增，3–4 名玩家，由主机开启）：红队 为主机和他选择的玩家，蓝队 为其余玩家。队友之间不会互相伤害，全队击杀数合并计算。也可在 config.txt 中设置 [font=Courier New]pvp_teams=1[/font]。
+[*]模组的菜单和提示跟随游戏语言（v1.0.44 新增）：简体中文、英语、俄语、德语、西班牙语、波兰语、巴西葡萄牙语。其他语言：在 config.txt 中设置 [font=Courier New]lang=en[/font]。
+[*]有新版本时，模组会在主菜单和 F4 中提示（v1.0.44 新增）。只向 GitHub 查询版本号；在 config.txt 中设置 [font=Courier New]check_updates=0[/font] 可关闭。
+[*][b]外观 (LOOK)：[/b] 别人看到的你的样子——安全屋服装，或 30 个阵营的 300 种敌人外观之一，可预览。
+[*][b]附加 (EXTRAS)[/b]（每位玩家各自设置，关闭 = 原版游戏）：生命恢复、更多护甲、自动补给、击杀补给、处决回血、捡起的武器保留配件、记住作弊设置、随机化。
 [*][b]F6：[/b] 随时改装武器；在安全屋可选任务、服装、战斗模拟器、作弊；在部落模式中打开商店。
 [*][b]X：[/b] 给所有人的标记。[b]F7：[/b] 发送错误报告（见下文）。
 [/list]
 
 [size=4][b][color=#c0473a]战役[/color][/b][/size]
-照常游玩：在安全屋或任务中，房主按 [b]F4 → HOST[/b]（关卡从最近的检查点重新加载），好友加入。无论房主的游戏去往哪里 （开始任务、下一关、检查点、重开），好友都会跟随。剧情触发、门、终端、拉杆、电梯和脚本场景都是共享的，过场动画会等待所有 玩家并同时播放，所有人都能听到无线电和看到字幕，任务标记所有人可见。全员倒地则回到最近的检查点。结局在合作中同样可以完成。
+照常游玩：在安全屋或任务中，房主按 [b]F4 → 创建游戏[/b]（关卡从最近的检查点重新加载），好友加入。无论房主的游戏去往哪里 （开始任务、下一关、检查点、重开），好友都会跟随。剧情触发、门、终端、拉杆、电梯和脚本场景都是共享的，过场动画会等待所有 玩家并同时播放，所有人都能听到无线电和看到字幕，任务标记所有人可见。全员倒地则回到最近的检查点。结局在合作中同样可以完成。
 
 [size=4][b][color=#c0473a]共享内容[/color][/b][/size]
 [list]
@@ -411,7 +439,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 [*]换弹、近战、手雷、切换武器、手电（T）、慢动作（Q）和隐身（E）。
 [*]人肉盾牌（抓住、挟持、扔出敌人），队友的火焰会点燃真正的敌人。
 [*]解锁内容（任务、高价值目标、武器改装、双持）对每位玩家都有效。
-[*]掉出地图或卡住？会把你送回房主身边（或 F4 → TO THE HOST）。
+[*]掉出地图或卡住？会把你送回房主身边（或 F4 → 传送到主机）。
 [/list]
 
 [size=4][b][color=#c0473a]已知问题[/color][/b][/size]

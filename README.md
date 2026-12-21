@@ -18,7 +18,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.43** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.44** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
@@ -43,6 +43,11 @@ Everything is in one menu: **F4** (in the main menu or in a level).
 - **PVP** (new in v1.0.30, the host's switch, off by default): players' shots, melee, dropkicks and grenades hurt
   each other (headshots count). A player killed by another is back on their feet with full health 5 s later - no
   revive, no restart; kills show in the F4 player list. Off = no friendly fire at all. Also `pvp=1` in config.txt.
+- **MATCH** (new in v1.0.44, the host's switch): the first player with 5, 10, 15, 20 or 30 kills wins, everyone sees the
+  result, and after 10 seconds without PvP damage a new match starts from zero. Also `pvp_limit=10` in config.txt. After a PvP kill in a Horde arena you come back away from your opponents, not in front of them.
+- **TEAMS** (new in v1.0.44, 3-4 players, the host's switch): RED is the host and the player they pick, BLUE the rest. Teammates can't hurt each other, and a team's kills count together. Also `pvp_teams=1` in config.txt.
+- The mod's menu and messages follow the game's language (new in v1.0.44): English, Russian, German, Spanish, Polish, Brazilian Portuguese, Simplified Chinese. Another one: `lang=en` in config.txt.
+- When a newer version is out, the mod says so in the main menu and in F4 (new in v1.0.44). It only asks GitHub for the version number; `check_updates=0` in config.txt turns it off.
 - **LOOK:** how the others see you — your safehouse outfit or any of 300 enemy looks in 30 factions, with a preview.
 - **EXTRAS** (each player's own, off = the game as it is): health regen, more armour, auto resupply, resupply on kill,
   heal on execution, keep weapon mods on picked-up guns, remember cheats, randomizer.

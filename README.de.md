@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.43** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.44** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -36,16 +36,20 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 
 ## Spielen
 Alles ist in einem Menü: **F4** (im Hauptmenü oder in einem Level).
-- **HOST** startet ein Spiel, **JOIN** verbindet mit der Adresse des Hosts (IP; im Steam-Modus SteamID64 oder Freundescode), **LEAVE** verlässt es; NEXT ARENA wählt die Horde-Arena.
+- **HOSTEN (HOST)** startet ein Spiel, **JOIN** verbindet mit der Adresse des Hosts (IP; im Steam-Modus SteamID64 oder Freundescode), **RAUS (LEAVE)** verlässt es; NÄCHSTE ARENA wählt die Horde-Arena.
 - **Netzwerkmodus:** IP (der Host öffnet **UDP-Port 7777**, oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder
-  Steam (keine Portfreigabe: Der Host drückt **INVITE (STEAM)** und wählt einen Freund im Steam-Overlay; der Freund
-  nimmt an oder klickt im F4-Menü unter „Steam friends hosting“ auf den Host). Nach dem Wechsel das Spiel neu starten.
-- **ENEMY HEALTH:** zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
+  Steam (keine Portfreigabe: Der Host drückt **EINLADEN (STEAM)** und wählt einen Freund im Steam-Overlay; der Freund
+  nimmt an oder klickt im F4-Menü unter „Steam-Freunde, die hosten“ auf den Host). Nach dem Wechsel das Spiel neu starten.
+- **GEGNER-GESUNDHEIT (ENEMY HEALTH):** zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
 - **PVP** (neu in v1.0.30, schaltet der Host, standardmäßig aus): Schüsse, Nahkampf, Dropkicks und Granaten der Spieler
   verletzen sich gegenseitig (Kopftreffer zählen). Wer von einem Spieler getötet wird, steht 5 s später mit voller
   Gesundheit wieder auf – ohne Wiederbeleben, ohne Neustart; Kills stehen in der F4-Spielerliste. Aus = gar kein
   Eigenbeschuss. Auch `pvp=1` in config.txt.
-- **LOOK:** wie dich die anderen sehen — dein Safehouse-Outfit oder eines von 300 Gegner-Aussehen aus 30 Fraktionen, mit Vorschau.
+- **MATCH** (neu in v1.0.44, schaltet der Host): Wer zuerst 5, 10, 15, 20 oder 30 Kills hat, gewinnt. Alle sehen das Ergebnis, 10 Sekunden lang verletzen sich die Spieler nicht, dann beginnt ein neues Match bei null. Auch `pvp_limit=10` in config.txt. Nach einem PvP-Kill in einer Horde-Arena kommst du fern von deinen Gegnern zurück, nicht direkt vor ihnen.
+- **TEAMS** (neu in v1.0.44, 3–4 Spieler, schaltet der Host): ROT sind der Host und der Spieler, den er wählt, BLAU der Rest. Teamkollegen verletzen sich nicht, und die Kills eines Teams zählen zusammen. Auch `pvp_teams=1` in config.txt.
+- Menü und Meldungen der Mod folgen der Sprache des Spiels (neu in v1.0.44): Deutsch, Englisch, Russisch, Spanisch, Polnisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch. Andere: `lang=en` in config.txt.
+- Gibt es eine neue Version, sagt die Mod es im Hauptmenü und in F4 (neu in v1.0.44). Sie fragt GitHub nur nach der Versionsnummer; `check_updates=0` in config.txt schaltet es ab.
+- **AUSSEHEN (LOOK):** wie dich die anderen sehen — dein Safehouse-Outfit oder eines von 300 Gegner-Aussehen aus 30 Fraktionen, mit Vorschau.
 - **EXTRAS** (jeder Spieler für sich, aus = Spiel wie gewohnt): Gesundheitsregeneration, mehr Rüstung, automatisches
   Nachfüllen, Nachfüllen bei Kills, Heilung bei Exekutionen, Waffenmods auf aufgehobenen Waffen behalten, Cheats
   merken, Randomizer.
@@ -53,7 +57,7 @@ Alles ist in einem Menü: **F4** (im Hauptmenü oder in einem Level).
 - **X:** eine Markierung für alle. **F7:** Fehlerbericht senden (siehe unten).
 
 ## Kampagne
-Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host **F4 → HOST** (das Level lädt vom letzten
+Spiel wie gewohnt: Im Safehouse oder in einer Mission drückt der Host **F4 → HOSTEN** (das Level lädt vom letzten
 Checkpoint neu), und die Freunde treten bei. Wohin das Spiel des Hosts auch geht (Missionsstart, nächstes Level,
 Checkpoint, Neustart), die Freunde folgen. Story-Auslöser, Türen, Terminals, Hebel, Aufzüge und geskriptete Szenen sind
 gemeinsam, Zwischensequenzen warten auf alle und laufen bei allen gleichzeitig, Funksprüche und Untertitel hören alle,
@@ -67,7 +71,7 @@ Zielmarkierungen sehen alle. Sind alle am Boden — zurück zum letzten Checkpoi
 - Nachladen, Nahkampf, Granaten, Waffenwechsel, Taschenlampen (T), Zeitlupe (Q) und Unsichtbarkeit (E).
 - Menschliche Schilde (Gegner packen, halten, werfen), Feuer der Partner verbrennt die echten Gegner.
 - Freischaltungen (Missionen, HVTs, Waffenanpassungen, Dual Wield) zählen für jeden Spieler.
-- Von der Karte gefallen oder festgesteckt? Du kommst zurück zum Host (oder F4 → TO THE HOST).
+- Von der Karte gefallen oder festgesteckt? Du kommst zurück zum Host (oder F4 → ZUM HOST).
 
 ## Bekannte Probleme
 - Noch nicht geprüft: geskriptete Bossszenen von Anfang bis Ende im Koop und Steam-Beitritte zwischen zwei echten

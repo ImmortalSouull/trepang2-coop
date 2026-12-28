@@ -2,7 +2,7 @@ An unofficial mod that adds [b]co-op for up to 4 players[/b] to [b]Trepang2[/b]:
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17. No game files are stored or distributed here.[/color]
 
-[b]Current version: v1.0.46[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v1.0.47[/b] — download it from [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Install (every player)[/color][/b][/size]
 [list=1]
@@ -20,6 +20,7 @@ Everything is in one menu: [b]F4[/b] (in the main menu or in a level).
 [list]
 [*][b]HOST[/b] starts a game, [b]JOIN[/b] connects to the host's address (IP; in Steam mode SteamID64 or friend code), [b]LEAVE[/b] quits; NEXT ARENA picks the Horde arena.
 [*][b]Network mode:[/b] IP (the host opens [b]UDP port 7777[/b], or everyone uses Porthole / Radmin VPN / ZeroTier) or Steam (no port forwarding: the host presses [b]INVITE (STEAM)[/b] and picks a friend in the Steam overlay; the friend accepts, or clicks the host under "Steam friends hosting" in the F4 menu). Switching the mode needs a game restart.
+[*][b]SECOND PLAYER ON THIS PC[/b] (new in v1.0.47): two players on one computer. Connect a gamepad (Xbox, or one that Windows sees as that) and press this button in F4: the game opens a second window and each player gets half of the screen. You keep keyboard and mouse, player two has the gamepad; they join your game by themselves, and their window closes with yours. It needs IP mode and a PC that can run the game twice (the second window takes about 3 GB of memory). The second player's sound is off: both hear yours. Player two has their own save folder, a copy of yours, so nothing they do changes your progress.
 [*][b]ENEMY HEALTH:[/b] tougher enemies for more players (+0..200% per extra player, default +50%).
 [*][b]PVP[/b] (new in v1.0.30, the host's switch, off by default): players' shots, melee, dropkicks and grenades hurt each other (headshots count). A player killed by another is back on their feet with full health 5 s later - no revive, no restart; kills show in the F4 player list. Off = no friendly fire at all. Also [font=Courier New]pvp=1[/font] in config.txt.
 [*][b]MATCH[/b] (new in v1.0.44, the host's switch): the first player with 5, 10, 15, 20 or 30 kills wins, everyone sees the result, and after 10 seconds without PvP damage a new match starts from zero. Also [font=Courier New]pvp_limit=10[/font] in config.txt. After a PvP kill in a Horde arena you come back away from your opponents, not in front of them.
@@ -67,7 +68,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по замыслу игрока. Он не связан с Trepang Studios / Team17. Файлы игры здесь не хранятся и не распространяются.[/color]
 
-[b]Текущая версия: v1.0.46[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v1.0.47[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Установка (каждому игроку)[/color][/b][/size]
 [list=1]
@@ -85,6 +86,7 @@ The mod sends a report on its own errors, when a join doesn't get through within
 [list]
 [*][b]СОЗДАТЬ ИГРУ (HOST)[/b] начинает вашу игру, [b]ВОЙТИ (JOIN)[/b] подключается по адресу хоста (IP; в режиме Steam — SteamID64 или код друга), [b]ВЫЙТИ (LEAVE)[/b] — выход; ДРУГАЯ АРЕНА выбирает арену «Орды».
 [*][b]Режим сети:[/b] IP (хост открывает [b]UDP-порт 7777[/b], или все используют Porthole / Radmin VPN / ZeroTier) или Steam (порты не нужны: хост жмёт [b]ПОЗВАТЬ (STEAM)[/b] и выбирает друга в оверлее Steam; друг принимает приглашение или нажимает на хоста в списке «Друзья Steam с открытой игрой» в меню F4). После смены режима нужно перезапустить игру.
+[*][b]ВТОРОЙ ИГРОК НА ЭТОМ ПК (SECOND PLAYER ON THIS PC)[/b] (новое в v1.0.47): игра вдвоём за одним компьютером. Подключите геймпад (Xbox или такой, который Windows видит как Xbox) и нажмите эту кнопку в F4: игра откроет второе окно, и у каждого игрока будет половина экрана. У вас остаются клавиатура и мышь, у второго игрока - геймпад; он сам войдёт в вашу игру, а его окно закроется вместе с вашим. Нужны режим IP и компьютер, который потянет две игры сразу (второе окно занимает около 3 ГБ памяти). Звук у второго окна выключен: оба слышат ваш. У второго игрока своя папка сохранений, копия вашей, поэтому ваш прогресс он не меняет.
 [*][b]ЗДОРОВЬЕ ВРАГОВ (ENEMY HEALTH):[/b] враги крепче, когда игроков больше (+0..200% за каждого лишнего игрока, по умолчанию +50%).
 [*][b]PVP[/b] (новое в v1.0.30, включает хост, по умолчанию выключено): выстрелы, удары, пинки в прыжке и гранаты игроков ранят друг друга (хедшоты считаются). Убитый другим игроком через 5 с снова на ногах с полным здоровьем — без подъёма и без перезапуска; убийства видны в списке игроков F4. Выключено — урона по своим нет совсем. Также [font=Courier New]pvp=1[/font] в config.txt.
 [*][b]МАТЧ (MATCH)[/b] (новое в v1.0.44, включает хост): побеждает тот, кто первым наберёт 5, 10, 15, 20 или 30 убийств. Результат видят все, 10 секунд игроки не ранят друг друга, потом начинается новый матч с нуля. То же самое: [font=Courier New]pvp_limit=10[/font] в config.txt. После убийства в PvP на арене Орды вы возвращаетесь подальше от противников, а не прямо перед ними.
@@ -133,7 +135,7 @@ Nieoficjalny mod, który dodaje do [b]Trepang2[/b] [b]tryb kooperacji dla maksym
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie są tu przechowywane ani rozpowszechniane.[/color]
 
-[b]Aktualna wersja: v1.0.46[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v1.0.47[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalacja (każdy gracz)[/color][/b][/size]
 [list=1]
@@ -151,6 +153,7 @@ Wszystko jest w jednym menu: [b]F4[/b] (w menu głównym albo na poziomie).
 [list]
 [*][b]STWÓRZ GRĘ (HOST)[/b] uruchamia twoją grę, [b]DOŁĄCZ (JOIN)[/b] łączy z adresem hosta (IP; w trybie Steam SteamID64 lub kod znajomego), [b]WYJDŹ (LEAVE)[/b] wychodzi; INNA ARENA wybiera arenę Hordy.
 [*][b]Tryb sieci:[/b] IP (host otwiera [b]port UDP 7777[/b] albo wszyscy używają Porthole / Radmin VPN / ZeroTier) lub Steam (bez przekierowania portów: host klika [b]ZAPROŚ (STEAM)[/b] i wybiera znajomego w nakładce Steam; znajomy przyjmuje zaproszenie albo klika hosta na liście „Znajomi ze Steam z otwartą grą” w menu F4). Zmiana trybu wymaga restartu gry.
+[*][b]DRUGI GRACZ NA TYM PC (SECOND PLAYER ON THIS PC)[/b] (nowość w v1.0.47): dwóch graczy przy jednym komputerze. Podłącz pada (Xbox albo takiego, którego Windows widzi jako Xbox) i naciśnij ten przycisk w F4: gra otworzy drugie okno i każdy gracz dostanie połowę ekranu. Ty masz klawiaturę i mysz, drugi gracz pada; sam dołącza do twojej gry, a jego okno zamyka się razem z twoim. Wymaga trybu IP i komputera, który udźwignie grę dwa razy (drugie okno zajmuje około 3 GB pamięci). Dźwięk drugiego okna jest wyłączony: obaj słyszycie twój. Drugi gracz ma własny folder zapisów, kopię twojego, więc nie zmienia twoich postępów.
 [*][b]ZDROWIE WROGÓW (ENEMY HEALTH):[/b] twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
 [*][b]PVP[/b] (nowość w v1.0.30, włącza host, domyślnie wyłączone): strzały, ciosy, kopnięcia z wyskoku i granaty graczy ranią się nawzajem (strzały w głowę się liczą). Gracz zabity przez innego gracza po 5 s wstaje z pełnym zdrowiem — bez podnoszenia i bez restartu; zabójstwa widać na liście graczy F4. Wyłączone = żadnego ognia w swoich. Także [font=Courier New]pvp=1[/font] w config.txt.
 [*][b]MECZ (MATCH)[/b] (nowość w v1.0.44, włącza host): wygrywa ten, kto pierwszy zdobędzie 5, 10, 15, 20 lub 30 zabójstw. Wynik widzą wszyscy, przez 10 sekund gracze nie ranią się nawzajem, potem zaczyna się nowy mecz od zera. To samo: [font=Courier New]pvp_limit=10[/font] w config.txt. Po śmierci w PvP na arenie Hordy wracasz z dala od przeciwników, a nie tuż przed nimi.
@@ -199,7 +202,7 @@ Eine inoffizielle Mod, die [b]Trepang2[/b] einen [b]Koop-Modus für bis zu 4 Spi
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
 
-[b]Aktuelle Version: v1.0.46[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktuelle Version: v1.0.47[/b] — Download unter [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Hinweise zu jeder Version: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Installation (jeder Spieler)[/color][/b][/size]
 [list=1]
@@ -217,6 +220,7 @@ Alles ist in einem Menü: [b]F4[/b] (im Hauptmenü oder in einem Level).
 [list]
 [*][b]HOSTEN (HOST)[/b] startet ein Spiel, [b]JOIN[/b] verbindet mit der Adresse des Hosts (IP; im Steam-Modus SteamID64 oder Freundescode), [b]RAUS (LEAVE)[/b] verlässt es; NÄCHSTE ARENA wählt die Horde-Arena.
 [*][b]Netzwerkmodus:[/b] IP (der Host öffnet [b]UDP-Port 7777[/b], oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder Steam (keine Portfreigabe: Der Host drückt [b]EINLADEN (STEAM)[/b] und wählt einen Freund im Steam-Overlay; der Freund nimmt an oder klickt im F4-Menü unter „Steam-Freunde, die hosten“ auf den Host). Nach dem Wechsel das Spiel neu starten.
+[*][b]ZWEITER SPIELER AN DIESEM PC (SECOND PLAYER ON THIS PC)[/b] (neu in v1.0.47): zu zweit an einem Computer. Gamepad anschließen (Xbox oder eines, das Windows als solches erkennt) und diesen Knopf in F4 drücken: Das Spiel öffnet ein zweites Fenster, jeder Spieler bekommt die halbe Bildschirmfläche. Du behältst Tastatur und Maus, Spieler zwei hat das Gamepad; er tritt deinem Spiel von selbst bei, und sein Fenster schließt sich mit deinem. Nötig sind der IP-Modus und ein PC, der das Spiel zweimal schafft (das zweite Fenster braucht etwa 3 GB Speicher). Der Ton des zweiten Fensters ist aus: Beide hören deinen. Spieler zwei hat einen eigenen Speicherordner, eine Kopie von deinem, und ändert deinen Fortschritt nicht.
 [*][b]GEGNER-GESUNDHEIT (ENEMY HEALTH):[/b] zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
 [*][b]PVP[/b] (neu in v1.0.30, schaltet der Host, standardmäßig aus): Schüsse, Nahkampf, Dropkicks und Granaten der Spieler verletzen sich gegenseitig (Kopftreffer zählen). Wer von einem Spieler getötet wird, steht 5 s später mit voller Gesundheit wieder auf – ohne Wiederbeleben, ohne Neustart; Kills stehen in der F4-Spielerliste. Aus = gar kein Eigenbeschuss. Auch [font=Courier New]pvp=1[/font] in config.txt.
 [*][b]MATCH[/b] (neu in v1.0.44, schaltet der Host): Wer zuerst 5, 10, 15, 20 oder 30 Kills hat, gewinnt. Alle sehen das Ergebnis, 10 Sekunden lang verletzen sich die Spieler nicht, dann beginnt ein neues Match bei null. Auch [font=Courier New]pvp_limit=10[/font] in config.txt. Nach einem PvP-Kill in einer Horde-Arena kommst du fern von deinen Gegnern zurück, nicht direkt vor ihnen.
@@ -265,7 +269,7 @@ Un mod no oficial que añade a [b]Trepang2[/b] un [b]modo cooperativo para hasta
 
 [color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
 
-[b]Versión actual: v1.0.46[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versión actual: v1.0.47[/b] — descárgala en [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalación (cada jugador)[/color][/b][/size]
 [list=1]
@@ -283,6 +287,7 @@ Todo está en un menú: [b]F4[/b] (en el menú principal o en un nivel).
 [list]
 [*][b]CREAR PARTIDA (HOST)[/b] inicia tu partida, [b]UNIRSE (JOIN)[/b] se conecta a la dirección del anfitrión (IP; en modo Steam, SteamID64 o código de amigo), [b]SALIR (LEAVE)[/b] sale; OTRA ARENA elige la arena de Horda.
 [*][b]Modo de red:[/b] IP (el anfitrión abre el [b]puerto UDP 7777[/b], o todos usan Porthole / Radmin VPN / ZeroTier) o Steam (sin abrir puertos: el anfitrión pulsa [b]INVITAR (STEAM)[/b] y elige a un amigo en la interfaz de Steam; el amigo acepta o hace clic en el anfitrión en «Amigos de Steam con partida» del menú F4). Cambiar el modo requiere reiniciar el juego.
+[*][b]SEGUNDO JUGADOR EN ESTE PC (SECOND PLAYER ON THIS PC)[/b] (nuevo en v1.0.47): dos jugadores en un mismo ordenador. Conecta un mando (de Xbox, o uno que Windows reconozca como tal) y pulsa este botón en F4: el juego abre una segunda ventana y cada jugador tiene media pantalla. Tú sigues con teclado y ratón, el segundo jugador usa el mando; entra solo en tu partida y su ventana se cierra con la tuya. Hacen falta el modo IP y un PC capaz de mover el juego dos veces (la segunda ventana ocupa unos 3 GB de memoria). El sonido de la segunda ventana está apagado: los dos oís el tuyo. El segundo jugador tiene su propia carpeta de guardado, una copia de la tuya, así que no cambia tu progreso.
 [*][b]VIDA DE LOS ENEMIGOS (ENEMY HEALTH):[/b] enemigos más duros con más jugadores (+0..200 % por jugador extra, +50 % por defecto).
 [*][b]PVP[/b] (nuevo en v1.0.30, lo activa el anfitrión, desactivado por defecto): los disparos, golpes, patadas voladoras y granadas de los jugadores se hieren entre sí (los disparos a la cabeza cuentan). Quien muere a manos de otro jugador vuelve a estar de pie con la salud completa 5 s después, sin reanimar ni reiniciar; las bajas aparecen en la lista de jugadores de F4. Desactivado = nada de fuego amigo. También [font=Courier New]pvp=1[/font] en config.txt.
 [*][b]PARTIDA (MATCH)[/b] (nuevo en v1.0.44, lo activa el anfitrión): gana quien llegue primero a 5, 10, 15, 20 o 30 bajas. Todos ven el resultado, durante 10 segundos los jugadores no se hieren entre sí y luego empieza una partida nueva desde cero. También [font=Courier New]pvp_limit=10[/font] en config.txt. Tras una muerte PvP en una arena de Horda vuelves lejos de tus rivales, no delante de ellos.
@@ -331,7 +336,7 @@ Um mod não oficial que adiciona ao [b]Trepang2[/b] um [b]modo cooperativo para 
 
 [color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17. Nenhum arquivo do jogo é guardado ou distribuído aqui.[/color]
 
-[b]Versão atual: v1.0.46[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versão atual: v1.0.47[/b] — baixe em [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url]. Notas de cada versão: [url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Instalação (cada jogador)[/color][/b][/size]
 [list=1]
@@ -349,6 +354,7 @@ Tudo fica em um menu: [b]F4[/b] (no menu principal ou em uma fase).
 [list]
 [*][b]CRIAR JOGO (HOST)[/b] cria uma partida, [b]ENTRAR (JOIN)[/b] conecta ao endereço do anfitrião (IP; no modo Steam, SteamID64 ou código de amigo), [b]SAIR (LEAVE)[/b] sai; OUTRA ARENA escolhe a arena da Horda.
 [*][b]Modo de rede:[/b] IP (o anfitrião abre a [b]porta UDP 7777[/b], ou todos usam Porthole / Radmin VPN / ZeroTier) ou Steam (sem abrir portas: o anfitrião aperta [b]CONVIDAR (STEAM)[/b] e escolhe um amigo na sobreposição da Steam; o amigo aceita ou clica no anfitrião em "Amigos do Steam com jogo aberto" no menu F4). Trocar o modo exige reiniciar o jogo.
+[*][b]SEGUNDO JOGADOR NESTE PC (SECOND PLAYER ON THIS PC)[/b] (novo na v1.0.47): dois jogadores no mesmo computador. Conecte um controle (de Xbox, ou um que o Windows reconheça como tal) e aperte este botão no F4: o jogo abre uma segunda janela e cada jogador fica com metade da tela. Você continua com teclado e mouse, o segundo jogador usa o controle; ele entra sozinho no seu jogo e a janela dele fecha junto com a sua. Precisa do modo IP e de um PC que aguente o jogo duas vezes (a segunda janela ocupa cerca de 3 GB de memória). O som da segunda janela fica desligado: os dois ouvem o seu. O segundo jogador tem a própria pasta de saves, uma cópia da sua, então não muda o seu progresso.
 [*][b]VIDA DOS INIMIGOS (ENEMY HEALTH):[/b] inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
 [*][b]PVP[/b] (novo na v1.0.30, o anfitrião liga, desligado por padrão): tiros, golpes, voadoras e granadas dos jogadores ferem uns aos outros (tiros na cabeça contam). Quem é morto por outro jogador volta de pé com a vida cheia 5 s depois, sem reviver e sem reiniciar; as mortes aparecem na lista de jogadores do F4. Desligado = nada de fogo amigo. Também [font=Courier New]pvp=1[/font] no config.txt.
 [*][b]PARTIDA (MATCH)[/b] (novo na v1.0.44, o anfitrião liga): vence quem chegar primeiro a 5, 10, 15, 20 ou 30 abates. Todos veem o resultado, por 10 segundos os jogadores não se ferem e depois começa uma nova partida do zero. Também [font=Courier New]pvp_limit=10[/font] no config.txt. Depois de uma morte PvP numa arena de Horda você volta longe dos adversários, não na frente deles.
@@ -397,7 +403,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 
 [color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与 Trepang Studios / Team17 无关。这里不存放、不分发任何游戏文件。[/color]
 
-[b]当前版本：v1.0.46[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
+[b]当前版本：v1.0.47[/b] — 在 [url=https://github.com/ImmortalSouull/trepang2-coop/releases]Releases[/url] 下载。每个版本的说明：[url=https://github.com/ImmortalSouull/trepang2-coop/blob/main/docs/releases]docs/releases[/url]。
 
 [size=4][b][color=#c0473a]安装（每位玩家）[/color][/b][/size]
 [list=1]
@@ -415,6 +421,7 @@ O mod envia um relatório sozinho quando tem um erro, quando uma conexão não a
 [list]
 [*][b]创建游戏 (HOST)[/b] 由你主持游戏，[b]加入 (JOIN)[/b] 连接到主机的地址（IP；Steam 模式下为 SteamID64 或好友代码），[b]离开 (LEAVE)[/b] 退出；下一个竞技场 选择部落模式竞技场。
 [*][b]网络模式：[/b] IP（房主开放 [b]UDP 端口 7777[/b]，或所有人使用 Porthole / Radmin VPN / ZeroTier）或 Steam（无需端口转发：房主按 [b]邀请（STEAM）[/b] 并在 Steam 界面中选择好友；好友接受邀请，或在 F4 菜单的 “正在主持的 Steam 好友” 中点击房主）。切换模式后需要重启游戏。
+[*][b]本机第二位玩家 (SECOND PLAYER ON THIS PC)[/b]（v1.0.47 新增）：两个人用一台电脑一起玩。接上手柄（Xbox 手柄，或被 Windows 识别为 Xbox 的手柄），在 F4 菜单里按这个按钮：游戏会打开第二个窗口，每位玩家各占半个屏幕。你继续用键盘和鼠标，第二位玩家用手柄；他会自动加入你的游戏，他的窗口也会随你的游戏一起关闭。需要 IP 模式，电脑也要能同时运行两个游戏（第二个窗口约占 3 GB 内存）。第二个窗口没有声音：两个人都听你这边的声音。第二位玩家有自己的存档文件夹（从你的存档复制而来），不会改动你的进度。
 [*][b]敌人生命值 (ENEMY HEALTH)：[/b] 玩家越多敌人越强（每多一名玩家 +0..200%，默认 +50%）。
 [*][b]PVP[/b]（v1.0.30 新增，由主机开启，默认关闭）：玩家的射击、近战、飞踢和手雷会伤到彼此（爆头有效）。被其他玩家击杀的人5 秒后满血站起，无需救援、不会重开；击杀数显示在 F4 玩家列表中。关闭时完全没有友军伤害。也可在 config.txt 写 [font=Courier New]pvp=1[/font]。
 [*][b]比赛 (MATCH)[/b]（v1.0.44 新增，由主机开启）：最先取得 5、10、15、20 或 30 次击杀的玩家获胜，所有人都会看到结果；之后 10 秒内玩家之间不会受到伤害，然后从零开始新的一局。也可在 config.txt 中设置 [font=Courier New]pvp_limit=10[/font]。在部落模式竞技场的 PvP 中被击杀后，你会在远离对手的地方重生，而不是在他们面前。

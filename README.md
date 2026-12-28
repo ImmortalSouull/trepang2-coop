@@ -18,7 +18,7 @@ An unofficial mod that adds **co-op for up to 4 players** to **Trepang2**: the *
 > The mod was made with AI (Claude) to the player's design. It is not affiliated with Trepang Studios / Team17.
 > No game files are stored or distributed here.
 
-**Current version: v1.0.46** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
+**Current version: v1.0.47** — download it from [Releases](../../releases). Notes for every version: [docs/releases](docs/releases).
 
 ![Host sees the partner](screenshots/host_sees_client.png)
 
@@ -39,6 +39,11 @@ Everything is in one menu: **F4** (in the main menu or in a level).
 - **Network mode:** IP (the host opens **UDP port 7777**, or everyone uses Porthole / Radmin VPN / ZeroTier) or
   Steam (no port forwarding: the host presses **INVITE (STEAM)** and picks a friend in the Steam overlay; the friend
   accepts, or clicks the host under "Steam friends hosting" in the F4 menu). Switching the mode needs a game restart.
+- **SECOND PLAYER ON THIS PC** (new in v1.0.47): two players on one computer. Connect a gamepad (Xbox, or one that Windows sees
+  as that) and press this button in F4: the game opens a second window and each player gets half of the screen. You keep keyboard and mouse, player two has the gamepad; they join your
+  game by themselves, and their window closes with yours. It needs IP mode and a PC that can run the game twice (the second window takes
+  about 3 GB of memory). The second player's sound is off: both hear yours. Player two
+  has their own save folder, a copy of yours, so nothing they do changes your progress.
 - **ENEMY HEALTH:** tougher enemies for more players (+0..200% per extra player, default +50%).
 - **PVP** (new in v1.0.30, the host's switch, off by default): players' shots, melee, dropkicks and grenades hurt
   each other (headshots count). A player killed by another is back on their feet with full health 5 s later - no

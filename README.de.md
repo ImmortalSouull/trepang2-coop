@@ -18,7 +18,7 @@ den Mod-Loader [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS).
 > Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu Trepang
 > Studios / Team17. Hier werden keine Spieldateien gespeichert oder verbreitet.
 
-**Aktuelle Version: v1.0.46** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
+**Aktuelle Version: v1.0.47** — Download unter [Releases](../../releases). Hinweise zu jeder Version: [docs/releases](docs/releases).
 
 ![Der Host sieht den Partner](screenshots/host_sees_client.png)
 
@@ -40,6 +40,12 @@ Alles ist in einem Menü: **F4** (im Hauptmenü oder in einem Level).
 - **Netzwerkmodus:** IP (der Host öffnet **UDP-Port 7777**, oder alle nutzen Porthole / Radmin VPN / ZeroTier) oder
   Steam (keine Portfreigabe: Der Host drückt **EINLADEN (STEAM)** und wählt einen Freund im Steam-Overlay; der Freund
   nimmt an oder klickt im F4-Menü unter „Steam-Freunde, die hosten“ auf den Host). Nach dem Wechsel das Spiel neu starten.
+- **ZWEITER SPIELER AN DIESEM PC (SECOND PLAYER ON THIS PC)** (neu in v1.0.47): zu zweit an einem Computer. Gamepad anschließen (Xbox
+  oder eines, das Windows als solches erkennt) und diesen Knopf in F4 drücken: Das Spiel öffnet ein zweites Fenster, jeder Spieler bekommt die halbe Bildschirmfläche. Du behältst
+  Tastatur und Maus, Spieler zwei hat das Gamepad; er tritt deinem Spiel von selbst bei, und sein Fenster schließt sich mit deinem.
+  Nötig sind der IP-Modus und ein PC, der das Spiel zweimal schafft (das zweite Fenster braucht etwa 3 GB Speicher). Der Ton des
+  zweiten Fensters ist aus: Beide hören deinen. Spieler zwei hat einen eigenen Speicherordner, eine Kopie von deinem, und ändert
+  deinen Fortschritt nicht.
 - **GEGNER-GESUNDHEIT (ENEMY HEALTH):** zähere Gegner bei mehr Spielern (+0..200 % pro zusätzlichem Spieler, Standard +50 %).
 - **PVP** (neu in v1.0.30, schaltet der Host, standardmäßig aus): Schüsse, Nahkampf, Dropkicks und Granaten der Spieler
   verletzen sich gegenseitig (Kopftreffer zählen). Wer von einem Spieler getötet wird, steht 5 s später mit voller

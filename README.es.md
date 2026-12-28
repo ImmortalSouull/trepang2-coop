@@ -18,7 +18,7 @@ y toda la **campaña**, con las misiones secundarias. Usa la red propia de Unrea
 > El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a Trepang Studios / Team17. Aquí no se
 > guardan ni se distribuyen archivos del juego.
 
-**Versión actual: v1.0.46** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
+**Versión actual: v1.0.47** — descárgala en [Releases](../../releases). Notas de cada versión: [docs/releases](docs/releases).
 
 ![El anfitrión ve al compañero](screenshots/host_sees_client.png)
 
@@ -40,6 +40,11 @@ Todo está en un menú: **F4** (en el menú principal o en un nivel).
 - **Modo de red:** IP (el anfitrión abre el **puerto UDP 7777**, o todos usan Porthole / Radmin VPN / ZeroTier) o Steam
   (sin abrir puertos: el anfitrión pulsa **INVITAR (STEAM)** y elige a un amigo en la interfaz de Steam; el amigo acepta
   o hace clic en el anfitrión en «Amigos de Steam con partida» del menú F4). Cambiar el modo requiere reiniciar el juego.
+- **SEGUNDO JUGADOR EN ESTE PC (SECOND PLAYER ON THIS PC)** (nuevo en v1.0.47): dos jugadores en un mismo ordenador. Conecta un mando (de Xbox, o
+  uno que Windows reconozca como tal) y pulsa este botón en F4: el juego abre una segunda ventana y cada jugador tiene media pantalla. Tú sigues con teclado y ratón, el
+  segundo jugador usa el mando; entra solo en tu partida y su ventana se cierra con la tuya. Hacen falta el modo IP y un PC capaz de
+  mover el juego dos veces (la segunda ventana ocupa unos 3 GB de memoria). El sonido de la segunda ventana está apagado: los dos oís el tuyo.
+  El segundo jugador tiene su propia carpeta de guardado, una copia de la tuya, así que no cambia tu progreso.
 - **VIDA DE LOS ENEMIGOS (ENEMY HEALTH):** enemigos más duros con más jugadores (+0..200 % por jugador extra, +50 % por defecto).
 - **PVP** (nuevo en v1.0.30, lo activa el anfitrión, desactivado por defecto): los disparos, golpes, patadas voladoras
   y granadas de los jugadores se hieren entre sí (los disparos a la cabeza cuentan). Quien muere a manos de otro jugador

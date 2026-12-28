@@ -18,7 +18,7 @@ e toda a **campanha**, com as missões secundárias. Usa a rede própria da Unre
 > O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com a Trepang Studios / Team17.
 > Nenhum arquivo do jogo é guardado ou distribuído aqui.
 
-**Versão atual: v1.0.46** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
+**Versão atual: v1.0.47** — baixe em [Releases](../../releases). Notas de cada versão: [docs/releases](docs/releases).
 
 ![O anfitrião vê o parceiro](screenshots/host_sees_client.png)
 
@@ -40,6 +40,11 @@ Tudo fica em um menu: **F4** (no menu principal ou em uma fase).
 - **Modo de rede:** IP (o anfitrião abre a **porta UDP 7777**, ou todos usam Porthole / Radmin VPN / ZeroTier) ou Steam
   (sem abrir portas: o anfitrião aperta **CONVIDAR (STEAM)** e escolhe um amigo na sobreposição da Steam; o amigo aceita ou
   clica no anfitrião em "Amigos do Steam com jogo aberto" no menu F4). Trocar o modo exige reiniciar o jogo.
+- **SEGUNDO JOGADOR NESTE PC (SECOND PLAYER ON THIS PC)** (novo na v1.0.47): dois jogadores no mesmo computador. Conecte um controle (de Xbox, ou
+  um que o Windows reconheça como tal) e aperte este botão no F4: o jogo abre uma segunda janela e cada jogador fica com metade da tela. Você continua com teclado e mouse, o
+  segundo jogador usa o controle; ele entra sozinho no seu jogo e a janela dele fecha junto com a sua. Precisa do modo IP e de um PC que
+  aguente o jogo duas vezes (a segunda janela ocupa cerca de 3 GB de memória). O som da segunda janela fica desligado: os dois ouvem o seu.
+  O segundo jogador tem a própria pasta de saves, uma cópia da sua, então não muda o seu progresso.
 - **VIDA DOS INIMIGOS (ENEMY HEALTH):** inimigos mais resistentes com mais jogadores (+0..200% por jogador extra, padrão +50%).
 - **PVP** (novo na v1.0.30, o anfitrião liga, desligado por padrão): tiros, golpes, voadoras e granadas dos jogadores
   ferem uns aos outros (tiros na cabeça contam). Quem é morto por outro jogador volta de pé com a vida cheia 5 s depois,

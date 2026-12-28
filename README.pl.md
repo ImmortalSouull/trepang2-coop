@@ -18,7 +18,7 @@ i całą **kampanię fabularną** razem z misjami pobocznymi. Działa na wbudowa
 > Mod powstał z pomocą AI (Claude) według pomysłu gracza. Nie jest powiązany z Trepang Studios / Team17. Pliki gry nie
 > są tu przechowywane ani rozpowszechniane.
 
-**Aktualna wersja: v1.0.46** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
+**Aktualna wersja: v1.0.47** — do pobrania w sekcji [Releases](../../releases). Opis każdej wersji: [docs/releases](docs/releases).
 
 ![Host widzi partnera](screenshots/host_sees_client.png)
 
@@ -40,6 +40,11 @@ Wszystko jest w jednym menu: **F4** (w menu głównym albo na poziomie).
 - **Tryb sieci:** IP (host otwiera **port UDP 7777** albo wszyscy używają Porthole / Radmin VPN / ZeroTier) lub Steam
   (bez przekierowania portów: host klika **ZAPROŚ (STEAM)** i wybiera znajomego w nakładce Steam; znajomy przyjmuje
   zaproszenie albo klika hosta na liście „Znajomi ze Steam z otwartą grą” w menu F4). Zmiana trybu wymaga restartu gry.
+- **DRUGI GRACZ NA TYM PC (SECOND PLAYER ON THIS PC)** (nowość w v1.0.47): dwóch graczy przy jednym komputerze. Podłącz pada (Xbox albo takiego,
+  którego Windows widzi jako Xbox) i naciśnij ten przycisk w F4: gra otworzy drugie okno i każdy gracz dostanie połowę ekranu. Ty masz klawiaturę i mysz, drugi gracz pada; sam
+  dołącza do twojej gry, a jego okno zamyka się razem z twoim. Wymaga trybu IP i komputera, który udźwignie grę dwa razy (drugie okno
+  zajmuje około 3 GB pamięci). Dźwięk drugiego okna jest wyłączony: obaj słyszycie twój. Drugi gracz ma
+  własny folder zapisów, kopię twojego, więc nie zmienia twoich postępów.
 - **ZDROWIE WROGÓW (ENEMY HEALTH):** twardsi wrogowie przy większej liczbie graczy (+0..200% za każdego dodatkowego, domyślnie +50%).
 - **PVP** (nowość w v1.0.30, włącza host, domyślnie wyłączone): strzały, ciosy, kopnięcia z wyskoku i granaty graczy
   ranią się nawzajem (strzały w głowę się liczą). Gracz zabity przez innego gracza po 5 s wstaje z pełnym zdrowiem —
